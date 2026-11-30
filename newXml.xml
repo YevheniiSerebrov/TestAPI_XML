@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-11-29 05:41">
+<yml_catalog date="2026-11-30 06:16">
   <shop>
     <name>O&amp;L</name>
     <company>O&amp;L</company>
@@ -8,6 +8,12 @@
       <currency id="UAH" rate="1" />
     </currencies>
     <categories>
+      <category id="98cef2a4-d106-4da2-9b4c-f8e66696fd13">Аксесуари для ванної кімнати</category>
+      <category id="a59d495b-5fb4-4af1-b91a-86d0b2bdaaf9" parentId="98cef2a4-d106-4da2-9b4c-f8e66696fd13">Тримачі</category>
+      <category id="c84a9fe7-b122-4b70-abc7-055caa32e5a0" parentId="a59d495b-5fb4-4af1-b91a-86d0b2bdaaf9">Тримач для туалетного паперу</category>
+      <category id="152e300a-4c1c-45f1-8870-af93bff0c7f4">Душові перегородки та кабіни</category>
+      <category id="6487f110-d4f5-4ea3-aa9f-21cecd48fc75" parentId="152e300a-4c1c-45f1-8870-af93bff0c7f4">Піддони для душових кабін</category>
+      <category id="de45687f-2e2d-48c6-857f-3cc2dd19d5b6" parentId="6487f110-d4f5-4ea3-aa9f-21cecd48fc75">Піддон для душової кабіни із сифоном</category>
       <category id="23c6d203-11f7-4053-af59-6b254d5b6662">Змішувачі та комплектуючі</category>
       <category id="11f01a80-c6dd-43f1-ae13-1feb3af842e4" parentId="23c6d203-11f7-4053-af59-6b254d5b6662">Змішувачі</category>
       <category id="b1565b1d-de59-44ad-bf23-5ab90a496ef0" parentId="11f01a80-c6dd-43f1-ae13-1feb3af842e4">Змішувачі для гігієнічного душу</category>
@@ -67,12 +73,9 @@
       <category id="c6ca9e22-29a6-4937-a3e2-fa7e3c17a559" parentId="2e53263c-eb2d-4e24-80ae-a2a492d1a63a">Комплектуючі та запчастини для кераміки</category>
       <category id="2059cebc-8771-422a-a51f-890bf70205e8" parentId="c6ca9e22-29a6-4937-a3e2-fa7e3c17a559">Бачок до унітазу-компакту</category>
       <category id="67701bd2-6370-4917-8b65-32cc2ad0097f" parentId="b9696443-880a-406d-ab63-e95a71fe1fda">Вентель балансувальний радіатора</category>
-      <category id="152e300a-4c1c-45f1-8870-af93bff0c7f4">Душові перегородки та кабіни</category>
       <category id="088b2ba6-de21-4b90-8dab-bdd96637df40" parentId="152e300a-4c1c-45f1-8870-af93bff0c7f4">Двері в нішу</category>
       <category id="371fe4c2-ebd7-4020-8ff3-8ebdd8b35d0d" parentId="088b2ba6-de21-4b90-8dab-bdd96637df40">Двері в нішу  розсувні / Душова перегородка Walk-In</category>
       <category id="2f9e3fef-d7eb-4e20-bff8-96544e5f9157" parentId="bc966786-d710-4c2e-a398-d474605753ca">Змішувачі для кухні низькі</category>
-      <category id="98cef2a4-d106-4da2-9b4c-f8e66696fd13">Аксесуари для ванної кімнати</category>
-      <category id="a59d495b-5fb4-4af1-b91a-86d0b2bdaaf9" parentId="98cef2a4-d106-4da2-9b4c-f8e66696fd13">Тримачі</category>
       <category id="1a487add-4530-4b96-a7dc-f9798d5cae87" parentId="a59d495b-5fb4-4af1-b91a-86d0b2bdaaf9">Тримач для паперових рушників</category>
       <category id="af8966a0-84c4-4c16-bea9-4af4b56dfd6e" parentId="4b1ed2a0-7372-49d4-8570-7be730b86a84">Гранітні мийки для кухні</category>
       <category id="bae524de-6825-4762-bea5-e2c2373606ee">Інсталяційні системи та зливна арматура</category>
@@ -147,7 +150,6 @@
       <category id="11f5f583-cbdf-48a9-bfc8-e5eeabe1e1e6" parentId="662fe3ec-70ee-41c2-bda3-2fcb86329f22">Труби PERT</category>
       <category id="04ebd2b1-579d-413c-998b-18592782a929" parentId="cccd3e1f-6b84-49c8-b342-dee61a5caf10">Система з натяжною гільзою</category>
       <category id="a2dc0e60-98f3-40b6-8145-35c9a32ff0fe" parentId="04ebd2b1-579d-413c-998b-18592782a929">Трійник</category>
-      <category id="c84a9fe7-b122-4b70-abc7-055caa32e5a0" parentId="a59d495b-5fb4-4af1-b91a-86d0b2bdaaf9">Тримач для туалетного паперу</category>
       <category id="8b068471-093c-41e9-af3b-1e1ae85653f8" parentId="85089059-b2ea-414c-a0f0-0cb7187f4e74">Клапан зворотній</category>
       <category id="a6d189c6-7747-4b34-b960-2af06f1501e7" parentId="152e300a-4c1c-45f1-8870-af93bff0c7f4">Шторки на ванну</category>
       <category id="647bb624-1f99-4512-8fcf-fe7d88377d6e" parentId="a6d189c6-7747-4b34-b960-2af06f1501e7">Шторки на ванну розпашні</category>
@@ -234,8 +236,6 @@
       <category id="6ef2cc5e-1979-45a9-a767-715fbb427c79" parentId="2e53263c-eb2d-4e24-80ae-a2a492d1a63a">Пісуари</category>
       <category id="7036ca22-b18b-48f2-930a-d745c00c7211" parentId="6ef2cc5e-1979-45a9-a767-715fbb427c79">Пісуар підвісний</category>
       <category id="e8f9b1ac-fa1f-42c5-8057-b2076ef8afb2" parentId="402e7165-7c17-419f-880d-eb345fd9434a">Кільце PRESS-INOX</category>
-      <category id="6487f110-d4f5-4ea3-aa9f-21cecd48fc75" parentId="152e300a-4c1c-45f1-8870-af93bff0c7f4">Піддони для душових кабін</category>
-      <category id="de45687f-2e2d-48c6-857f-3cc2dd19d5b6" parentId="6487f110-d4f5-4ea3-aa9f-21cecd48fc75">Піддон для душової кабіни із сифоном</category>
       <category id="1f055df4-96c1-48ee-bcbd-fe8b96831729" parentId="b01d55cc-93ad-4441-9311-5912625a743b">Обтискний трійник</category>
       <category id="237e2c8e-8ed4-4057-9dac-823de62b807f">Котли</category>
       <category id="16f0fb86-614c-4758-8023-055cd0c6a6ad" parentId="237e2c8e-8ed4-4057-9dac-823de62b807f">Аксесуари для котлів</category>
@@ -473,7 +473,109 @@
       <category id="574f98ff-e505-41f8-9d42-19eee562bdc2" parentId="811a6a27-acf9-419b-b8ec-54f5c66acdd7">Обробні дошки</category>
       <category id="3b9752b0-cb2e-4169-a8a7-9732c7021d24" parentId="ee818148-9db1-43e0-8bb4-45b8bb9e618f">Ножиці</category>
     </categories>
-    <offers count="10937">
+    <offers count="10936">
+      <offer id="KR6185" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/paperotrimach/trimach-dlya-tualetnogo-paperu-koer-as010701-kolir-khrom-glyanets-kr6185</url>
+        <price>1224.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c84a9fe7-b122-4b70-abc7-055caa32e5a0</categoryId>
+        <picture>https://ol.partners/Products/Photo/21DE0C4F-922D-4895-9CF8-F17FC4DDE650</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_07.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_10.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_08.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_14.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_09.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_11.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_13.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_12.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Тримач для туалетного паперу KOER AS-0107-01 (колір хром глянець) (KR6185)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR6185</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.016</param>
+        <param name="Вага ящ.">3.7</param>
+        <param name="Висота (мм)">83</param>
+        <param name="Розміри виробу (ВхШхГ)">83x141x80</param>
+        <param name="Ширина (мм)">141</param>
+        <param name="Глибина (мм)">80</param>
+        <param name="Серія">AS-01</param>
+        <param name="Вид виробу">Тримач для туалетного паперу</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Модель">AS-0107-01</param>
+        <param name="Тип виробу">Тримачі</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип монтажу">Настінний</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Призначення">Для туалетного паперу</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Комплектація">Тримач для туалетного паперу, кріплення</param>
+        <param name="Тип фіксації до поверхні">Гвинтове кріплення (на дюбелі)</param>
+        <param name="Тип конструкції">Форма тримача півкільце</param>
+        <param name="Матеріал">Нержавіюча сталь SUS 304</param>
+        <param name="Матеріал комплектуючих">Нержавіюча сталь SUS304, цинковий сплав</param>
+        <param name="Поверхня">Глянцева</param>
+        <param name="Колір">Хром</param>
+        <param name="Форма">Півкільце</param>
+      </offer>
+      <offer id="MI8431" available="false">
+        <url>https://ol.partners/products/dushovi-peregorodki-ta-kabini/piddoni-dlya-dushovikh-kabin/dushoviy-piddon-z-sifonom-pryamokutniy-mixxus-hard-st01120x80x13-diametr-zlivu-52-mm-new-mi8431</url>
+        <price>6696.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>de45687f-2e2d-48c6-857f-3cc2dd19d5b6</categoryId>
+        <picture>https://ol.partners/Products/Photo/5014A888-5079-446A-9896-9FA0CB45F801</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_07.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_08.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_09.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Душовий піддон з сифоном прямокутний MIXXUS HARD ST01-120x80x13 діаметр зливу 52 мм NEW (MI8431)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI8431</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0.163</param>
+        <param name="Вага ящ.">14</param>
+        <param name="Вид виробу">Душевий піддон з сифоном</param>
+        <param name="Торгова марка">MIXXUS</param>
+        <param name="Тип виробу">Піддони для душових кабін</param>
+        <param name="Модель">ST01-120x80x13</param>
+        <param name="Установка">На підлогу</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Серія">HARD</param>
+        <param name="Тип монтажу">Від кута</param>
+        <param name="Розташування (орієнтація)">Універсальне</param>
+        <param name="Форма">Кутова прямокутна</param>
+        <param name="Колір піддону">Білий</param>
+        <param name="Комплектація">Упаковка 1/1 (121x81x14см.) Піддон: 1шт. Сифон: 1шт.</param>
+        <param name="Кількість вантажних місць">1</param>
+        <param name="Вага нетто, кг">14,00</param>
+        <param name="Гарантія на комплектуючі (міс)">12</param>
+        <param name="Вага брутто, кг">16,00</param>
+        <param name="Гарантійний період (міс)">24</param>
+        <param name="Матеріал">ABS-пластик</param>
+        <param name="Сифон">Ø 50 мм</param>
+        <param name="Панель до піддона">Суцільнолита з піддоном</param>
+        <param name="Висота (мм)">130</param>
+        <param name="Регулювання ширини встановлення">Фіксований розмір</param>
+        <param name="Довжина (мм)">800</param>
+        <param name="Габарити виробу (см)">120x80</param>
+        <param name="Ширина (мм)">1200</param>
+      </offer>
       <offer id="MI8249" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/zmishuvach-dlya-gigiyenichnogo-dushu-z-liykoyu-mixxus-premium-degas-024-mi8249</url>
         <price>2650.00</price>
@@ -10846,6 +10948,35 @@
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Гнучка підводка, аератор, кріпильний елемент</param>
       </offer>
+      <offer id="HO0020" available="true">
+        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/shlangi-dlya-dushu/shlang-dlya-liyki-dusha-haiba-lumif04-150sm-ho0020</url>
+        <price>216.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>08092e11-4afe-4945-8894-0917477192cf</categoryId>
+        <picture>https://ol.partners/Products/Photo/80BE2885-A2BD-4D68-8E40-B9DB7B975970</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/ece3bc66-3a39-4831-93b8-264df6212242/image_01.jpg</picture>
+        <vendor>HAIBA</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шланг для лійки душа Haiba Lumi.F04, 150см (HO0020)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>HO0020</vendorCode>
+        <param name="Од. в упак.">40</param>
+        <param name="Об'єм ящ.">0.044</param>
+        <param name="Вага ящ.">9.5</param>
+        <param name="Особливості">Шланг - PVC</param>
+        <param name="Розтяжний шланг">Ні</param>
+        <param name="Матеріал виробу">Нержавіюча сталь</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Колір">Хром</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Торгова марка">HAIBA</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
+        <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Вид виробу">Шланги для душу</param>
+      </offer>
       <offer id="HB0662" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-haiba-magic-001-blue-kolir-khrom-hb0662</url>
         <price>1690.00</price>
@@ -10899,35 +11030,6 @@
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Комплектація">Аератор Neoperl, гнучка підводка з нержавіючої сталі (450 мм, 1/2"), кріпильна шпилька, гумові прокладки</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
-      </offer>
-      <offer id="HO0020" available="true">
-        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/shlangi-dlya-dushu/shlang-dlya-liyki-dusha-haiba-lumif04-150sm-ho0020</url>
-        <price>216.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>08092e11-4afe-4945-8894-0917477192cf</categoryId>
-        <picture>https://ol.partners/Products/Photo/80BE2885-A2BD-4D68-8E40-B9DB7B975970</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/ece3bc66-3a39-4831-93b8-264df6212242/image_01.jpg</picture>
-        <vendor>HAIBA</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Шланг для лійки душа Haiba Lumi.F04, 150см (HO0020)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>HO0020</vendorCode>
-        <param name="Од. в упак.">40</param>
-        <param name="Об'єм ящ.">0.044</param>
-        <param name="Вага ящ.">9.5</param>
-        <param name="Особливості">Шланг - PVC</param>
-        <param name="Розтяжний шланг">Ні</param>
-        <param name="Матеріал виробу">Нержавіюча сталь</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Колір">Хром</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Торгова марка">HAIBA</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Група товару">Комплектуючі для змішувачів</param>
-        <param name="Тип виробу">Комплектуючі для змішувачів</param>
-        <param name="Вид виробу">Шланги для душу</param>
       </offer>
       <offer id="MI8489" available="true">
         <url>https://ol.partners/products/keramika/unitazi/unitazkompakt-mixxus-wave0404t1-komplv-2-yasch-625kh360kh800mm-sistema-zmivu-tornado-10-mi8489</url>
@@ -12645,8 +12747,8 @@
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI8251</vendorCode>
         <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.03</param>
+        <param name="Вага ящ.">11.1</param>
         <param name="Довжина виливу (мм)">118</param>
         <param name="Висота до виливу (мм)">100</param>
         <param name="Висота змішувача (см)">10-15</param>
@@ -21383,7 +21485,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/60595565-8242-4869-b6d8-197d592941f0/image_01.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Фільтр грубої очистки Koer KR.F03-3/4.N - 3/4" універсальний нікельований (KR5472)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5472</vendorCode>
@@ -41943,6 +42045,56 @@
         <param name="Гарантійний період (міс)">24</param>
         <param name="Максимальна температура робочої рідини (°C)">130</param>
       </offer>
+      <offer id="MI8336" available="false">
+        <url>https://ol.partners/products/keramika/bachki-dlya-unitazu/bachok-do-unitazukompaktu-mixxus-wave0405r-tank-400x350x140-u-komplekti-zi-zlivnoyu-armaturoyu-mi8336</url>
+        <price>3274.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>2059cebc-8771-422a-a51f-890bf70205e8</categoryId>
+        <picture>https://ol.partners/Products/Photo/ED7DCC6F-78F4-437D-A9F3-7C14A6EF91C9</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_07.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Бачок до унітазу-компакту MIXXUS WAVE-0405-R TANK 400x350x140 у комплекті зі зливною арматурою (MI8336)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI8336</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
+        <param name="Модель">WAVE-0405-R TANK</param>
+        <param name="Тип монтажу">На чашу унітазу</param>
+        <param name="Вид виробу">Бачок до унітазу-компакту</param>
+        <param name="Тип виробу">Комплектуючі та запчастини для кераміки</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Серія">WAVE</param>
+        <param name="Глибина (мм)">140</param>
+        <param name="Розміри виробу (ВхШхГ)">400x350x140</param>
+        <param name="Висота (мм)">400</param>
+        <param name="Ширина (мм)">350</param>
+        <param name="Гарантійний період (міс)">120</param>
+        <param name="Сумісність з комплектуючою">Сумісний з: 1. MIXXUS WAVE-0405-R BOWL Чаша унітазу-компакту без сидіння 630х350х795 система змиву RIMLESS (MI8363). 2.MIXXUS BUTTON-1808-1/2" Комплект арматури: СПУСКНА 2-х кнопочна + НАПОВНЮВАЛЬНА з НИЖНІМ підведенням, пластикове різьблення 1/2" (MI8477).</param>
+        <param name="Кількість вантажних місць">1</param>
+        <param name="Комплектація">Бачок, зливна та наповнювальна арматура</param>
+        <param name="Гарантія на комплектуючі (міс)">24</param>
+        <param name="Запчастина до цілого товару">Mixxus Wave-0405-R Унітаз-компакт 630х350х795mm система змиву Rimless (MI6694)</param>
+        <param name="Поверхня">Глянцева</param>
+        <param name="Колір">Білий</param>
+        <param name="Розташування (орієнтація)">Універсальне</param>
+        <param name="Форма">Прямокутна</param>
+        <param name="Метод установки зливного бачка">Поверх унітазу</param>
+        <param name="Кількість режимів зливу води">2</param>
+        <param name="Керування">Механічне</param>
+        <param name="Об'єм бачка, л">8,00</param>
+        <param name="Матеріал">Санфарфор</param>
+        <param name="Підведення води">Знизу</param>
+      </offer>
       <offer id="MI5828" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-benedict-009-button-kolir-khrom-mi5828</url>
         <price>2765.00</price>
@@ -42020,56 +42172,6 @@
         <param name="Шар">Латунний</param>
         <param name="Колір">Сталевий</param>
         <param name="Тип ручки">Вентиль</param>
-      </offer>
-      <offer id="MI8336" available="false">
-        <url>https://ol.partners/products/keramika/bachki-dlya-unitazu/bachok-do-unitazukompaktu-mixxus-wave0405r-tank-400x350x140-u-komplekti-zi-zlivnoyu-armaturoyu-mi8336</url>
-        <price>3274.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>2059cebc-8771-422a-a51f-890bf70205e8</categoryId>
-        <picture>https://ol.partners/Products/Photo/ED7DCC6F-78F4-437D-A9F3-7C14A6EF91C9</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/37aba79d-18ae-420e-be13-9df6196f4538/image_07.jpg</picture>
-        <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Бачок до унітазу-компакту MIXXUS WAVE-0405-R TANK 400x350x140 у комплекті зі зливною арматурою (MI8336)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI8336</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Торгова марка">MIXXUS</param>
-        <param name="Модель">WAVE-0405-R TANK</param>
-        <param name="Тип монтажу">На чашу унітазу</param>
-        <param name="Вид виробу">Бачок до унітазу-компакту</param>
-        <param name="Тип виробу">Комплектуючі та запчастини для кераміки</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Серія">WAVE</param>
-        <param name="Глибина (мм)">140</param>
-        <param name="Розміри виробу (ВхШхГ)">400x350x140</param>
-        <param name="Висота (мм)">400</param>
-        <param name="Ширина (мм)">350</param>
-        <param name="Гарантійний період (міс)">120</param>
-        <param name="Сумісність з комплектуючою">Сумісний з: 1. MIXXUS WAVE-0405-R BOWL Чаша унітазу-компакту без сидіння 630х350х795 система змиву RIMLESS (MI8363). 2.MIXXUS BUTTON-1808-1/2" Комплект арматури: СПУСКНА 2-х кнопочна + НАПОВНЮВАЛЬНА з НИЖНІМ підведенням, пластикове різьблення 1/2" (MI8477).</param>
-        <param name="Кількість вантажних місць">1</param>
-        <param name="Комплектація">Бачок, зливна та наповнювальна арматура</param>
-        <param name="Гарантія на комплектуючі (міс)">24</param>
-        <param name="Запчастина до цілого товару">Mixxus Wave-0405-R Унітаз-компакт 630х350х795mm система змиву Rimless (MI6694)</param>
-        <param name="Поверхня">Глянцева</param>
-        <param name="Колір">Білий</param>
-        <param name="Розташування (орієнтація)">Універсальне</param>
-        <param name="Форма">Прямокутна</param>
-        <param name="Метод установки зливного бачка">Поверх унітазу</param>
-        <param name="Кількість режимів зливу води">2</param>
-        <param name="Керування">Механічне</param>
-        <param name="Об'єм бачка, л">8,00</param>
-        <param name="Матеріал">Санфарфор</param>
-        <param name="Підведення води">Знизу</param>
       </offer>
       <offer id="MI6771" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-mone-009-euro-kolir-khrom-mi6771</url>
@@ -117082,7 +117184,7 @@
         <param name="Довжина (мм)">695</param>
         <param name="Колір">Сталевий</param>
       </offer>
-      <offer id="23324003" available="true">
+      <offer id="23324003" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-rakovini-mrozmiru-grohe-eurosmart-new-23324003</url>
         <price>4482.00</price>
         <currencyId>UAH</currencyId>
@@ -117093,7 +117195,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/462cef04-9a70-4d2f-89e3-b03249dc53c8/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/462cef04-9a70-4d2f-89e3-b03249dc53c8/image_04.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для раковини M-розміру Grohe Eurosmart New (23324003)</name>
         <description>&lt;![CDATA[]]&gt;</description>
@@ -177450,7 +177552,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/4f91dad8-8bcb-44a2-aac3-15982c797c82/image_03_KF0064.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Трійник редукційний 1"х1/2"х1 "ВВВ Koer KF.T100610F (KF0064)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KF0064</vendorCode>
@@ -236651,8 +236753,8 @@
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR6639</vendorCode>
         <param name="Од. в упак.">70</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.01</param>
+        <param name="Вага ящ.">11.2</param>
         <param name="Діапазон температури робочого середовища Тр (°С)">від -20 до +120</param>
         <param name="Робоче середовище">Вода, теплоносій та інші рідини, сумісні з PEX і матеріалом фітинга</param>
         <param name="Середній термін служби (років)">50</param>
@@ -238779,8 +238881,8 @@
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR6637</vendorCode>
         <param name="Од. в упак.">70</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.01</param>
+        <param name="Вага ящ.">11.2</param>
         <param name="Призначення">Створення відгалуження у трубопроводі PEX</param>
         <param name="Тип виробу">Система з натяжною гільзою</param>
         <param name="Країна бренду">Чехія</param>
@@ -261328,7 +261430,7 @@
         <param name="Вид виробу">Пакля</param>
         <param name="Торгова марка">UNIPAK</param>
       </offer>
-      <offer id="KP0180" available="true">
+      <offer id="KP0180" available="false">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/zyednannya-dlya-trub-z-polipropilenu/mufta-z-nakidnoyu-gaykoyu-32x1f-ppr-koer-k0143pro-kp0180</url>
         <price>199.00</price>
         <currencyId>UAH</currencyId>
@@ -261336,8 +261438,8 @@
         <picture>https://ol.partners/Products/Photo/0D6FCEA4-1B2E-4D21-B4D6-7960C8F5D607</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/6fdfc4cc-585e-4a1a-b3ec-53d601a984b2/image_03_KP0180.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Муфта з накидною гайкою 32x1F PPR Koer K0143.PRO (KP0180)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KP0180</vendorCode>
@@ -331155,7 +331257,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/2919af21-0ab3-4d3d-8065-088f5f574859/image_04.jpg</picture>
         <vendor>HAIBA</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душова колона зі змішувачем HAIBA ALEX 003-J GRAPHITE (Колір графіт) (HB3996)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>HB3996</vendorCode>
@@ -335587,108 +335689,6 @@
         <param name="Модель">KQ.I1815</param>
         <param name="Торгова марка">KOER</param>
         <param name="Розміри (мм)">18x15</param>
-      </offer>
-      <offer id="MI8431" available="false">
-        <url>https://ol.partners/products/dushovi-peregorodki-ta-kabini/piddoni-dlya-dushovikh-kabin/dushoviy-piddon-z-sifonom-pryamokutniy-mixxus-hard-st01120x80x13-diametr-zlivu-52-mm-new-mi8431</url>
-        <price>6696.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>de45687f-2e2d-48c6-857f-3cc2dd19d5b6</categoryId>
-        <picture>https://ol.partners/Products/Photo/5014A888-5079-446A-9896-9FA0CB45F801</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_07.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_08.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dbacde0b-6698-4dde-99a7-3ada9749cf32/image_09.jpg</picture>
-        <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Душовий піддон з сифоном прямокутний MIXXUS HARD ST01-120x80x13 діаметр зливу 52 мм NEW (MI8431)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI8431</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0.163</param>
-        <param name="Вага ящ.">14</param>
-        <param name="Вид виробу">Душевий піддон з сифоном</param>
-        <param name="Торгова марка">MIXXUS</param>
-        <param name="Тип виробу">Піддони для душових кабін</param>
-        <param name="Модель">ST01-120x80x13</param>
-        <param name="Установка">На підлогу</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Серія">HARD</param>
-        <param name="Тип монтажу">Від кута</param>
-        <param name="Розташування (орієнтація)">Універсальне</param>
-        <param name="Форма">Кутова прямокутна</param>
-        <param name="Колір піддону">Білий</param>
-        <param name="Комплектація">Упаковка 1/1 (121x81x14см.) Піддон: 1шт. Сифон: 1шт.</param>
-        <param name="Кількість вантажних місць">1</param>
-        <param name="Вага нетто, кг">14,00</param>
-        <param name="Гарантія на комплектуючі (міс)">12</param>
-        <param name="Вага брутто, кг">16,00</param>
-        <param name="Гарантійний період (міс)">24</param>
-        <param name="Матеріал">ABS-пластик</param>
-        <param name="Сифон">Ø 50 мм</param>
-        <param name="Панель до піддона">Суцільнолита з піддоном</param>
-        <param name="Висота (мм)">130</param>
-        <param name="Регулювання ширини встановлення">Фіксований розмір</param>
-        <param name="Довжина (мм)">800</param>
-        <param name="Габарити виробу (см)">120x80</param>
-        <param name="Ширина (мм)">1200</param>
-      </offer>
-      <offer id="KR6185" available="true">
-        <url>https://ol.partners/products/aksesuari-dlya-vannoi/paperotrimach/trimach-dlya-tualetnogo-paperu-koer-as010701-kolir-khrom-glyanets-kr6185</url>
-        <price>1224.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c84a9fe7-b122-4b70-abc7-055caa32e5a0</categoryId>
-        <picture>https://ol.partners/Products/Photo/21DE0C4F-922D-4895-9CF8-F17FC4DDE650</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_07.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_10.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_08.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_14.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_09.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_11.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_13.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/68ccf3e8-2309-40dc-842a-b8fb5efba99e/image_12.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Тримач для туалетного паперу KOER AS-0107-01 (колір хром глянець) (KR6185)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR6185</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.016</param>
-        <param name="Вага ящ.">3.7</param>
-        <param name="Висота (мм)">83</param>
-        <param name="Розміри виробу (ВхШхГ)">83x141x80</param>
-        <param name="Ширина (мм)">141</param>
-        <param name="Глибина (мм)">80</param>
-        <param name="Серія">AS-01</param>
-        <param name="Вид виробу">Тримач для туалетного паперу</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Модель">AS-0107-01</param>
-        <param name="Тип виробу">Тримачі</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип монтажу">Настінний</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Призначення">Для туалетного паперу</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Комплектація">Тримач для туалетного паперу, кріплення</param>
-        <param name="Тип фіксації до поверхні">Гвинтове кріплення (на дюбелі)</param>
-        <param name="Тип конструкції">Форма тримача півкільце</param>
-        <param name="Матеріал">Нержавіюча сталь SUS 304</param>
-        <param name="Матеріал комплектуючих">Нержавіюча сталь SUS304, цинковий сплав</param>
-        <param name="Поверхня">Глянцева</param>
-        <param name="Колір">Хром</param>
-        <param name="Форма">Півкільце</param>
       </offer>
       <offer id="34488000" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/termostatichni-zmishuvachi/termostat-dlya-dushu-grohe-grohtherm-cube-34488000</url>
@@ -347942,50 +347942,6 @@
         <param name="Особливості">Захист від замерзання. Можна встановлювати як горизонтально, так і вертикально.</param>
         <param name="Додаткові характеристики">Діаметр трубки 12 мм. Сенсорний блок керування 70х70 мм.</param>
         <param name="Гарантійний період (міс)">12</param>
-      </offer>
-      <offer id="31615DC0" available="false">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-z-visuvnim-vilivom-dlya-kukhni/-zmishuvach-dlya-miyki-grohe-essence-smartcontrol-31615dc0</url>
-        <price>37746.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>7fb7a429-164f-4884-8697-8d90e6a5b1a1</categoryId>
-        <picture>https://ol.partners/Products/Photo/3165554A-DCB4-4BD9-94B0-2B3FBF120B5C</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/2c4ba306-f2b5-4ebc-8d36-19c1ee8050fb/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/2c4ba306-f2b5-4ebc-8d36-19c1ee8050fb/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/2c4ba306-f2b5-4ebc-8d36-19c1ee8050fb/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/2c4ba306-f2b5-4ebc-8d36-19c1ee8050fb/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/2c4ba306-f2b5-4ebc-8d36-19c1ee8050fb/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/2c4ba306-f2b5-4ebc-8d36-19c1ee8050fb/image_05.jpg</picture>
-        <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>!!! Змішувач для мийки Grohe Essence SmartControl (31615DC0)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>31615DC0</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Колір">Нержавіюча сталь</param>
-        <param name="Торгова марка">GROHE</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Країна виробник">Німеччина</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Вид виробу">Змішувачі для кухні з висувною лійкою</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Тип виробу">Змішувачі для кухні</param>
-        <param name="Серія">ESSENCE</param>
-        <param name="Висота змішувача (см)">31-35</param>
-        <param name="Висота до виливу (мм)">366</param>
-        <param name="Довжина виливу (мм)">199</param>
-        <param name="Висота змішувача (мм)">314</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Тип керування">Поворотні</param>
-        <param name="Діаметр шланга підключення">3/8</param>
-        <param name="Довжина шланга підключення">45 см</param>
-        <param name="Тип кріплення">Гайка</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
       <offer id="KR5435" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-visokiy-koer-kb1103107-kolir-grafit-kr5435</url>
@@ -365892,8 +365848,8 @@
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI8252</vendorCode>
         <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.087</param>
+        <param name="Вага ящ.">20</param>
         <param name="Торгова марка">MIXXUS PREMIUM</param>
         <param name="Серія">RUBENS</param>
         <param name="Країна бренду">Німеччина</param>
