@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-03 23:50">
+<yml_catalog date="2026-12-04 12:59">
   <shop>
     <name>O&amp;L</name>
     <company>O&amp;L</company>
@@ -5722,7 +5722,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/166fb7b3-dc6d-4b71-aca8-a72869ee9f84/image_01.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Дозатор для мийного засобу KOER SDB-01-12 врізний (колір матове золото) (300 мл) (KR5628)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5628</vendorCode>
@@ -34337,7 +34337,7 @@
         <param name="Колір">Хром</param>
         <param name="Стиль">Класичний</param>
       </offer>
-      <offer id="KR2801" available="false">
+      <offer id="KR2801" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/ustatkuvannya-dlya-montazhu/khomuti-na-trubi/khomut-trubniy-otsinkovaniy-koer-kcb20-4-110118-chorniy-kr2801</url>
         <price>108.00</price>
         <currencyId>UAH</currencyId>
@@ -34345,8 +34345,8 @@
         <picture>https://ol.partners/Products/Photo/5B06D8C2-E570-41FF-A6E9-C3E6F9C9E2EE</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/84e7982c-4c04-4e63-9f1d-b79a3bfaafa0/image_03_KR2801.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Хомут трубний оцинкований Koer KCB.20 4 "(110-118) чорний (KR2801)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR2801</vendorCode>
@@ -65391,7 +65391,7 @@
         <param name="Комплектація">Гнучка підводка, аератор, кріпильна гайка</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
-      <offer id="KF0036" available="false">
+      <offer id="KF0036" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/rizbovi-zyednannya/nipel-reduktsiyniy-3-4x1-koer-kfn0810-kf0036</url>
         <price>152.00</price>
         <currencyId>UAH</currencyId>
@@ -65399,8 +65399,8 @@
         <picture>https://ol.partners/Products/Photo/FC2C3B3B-80B1-4DAB-964B-1806C04502B4</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/8ff78a49-5416-4d3c-ba28-db139c14ec95/image_03_KF0036.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Ніпель редукційний 3 / 4''x1 "Koer KF.N0810 (KF0036)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KF0036</vendorCode>
@@ -70987,7 +70987,7 @@
         <param name="Об'єм (л)">0,30</param>
         <param name="Матеріал виробу">Нержавіюча сталь</param>
       </offer>
-      <offer id="AC3591" available="false">
+      <offer id="AC3591" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtangi-teleskopichni/shtanga-dlya-shtorki-kutova-mixxus-craa90x90-90x90cm-alyuminiy-ac3591</url>
         <price>384.00</price>
         <currencyId>UAH</currencyId>
@@ -71007,8 +71007,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/299ab265-71ba-44f7-b4ce-6da42f660ddf/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/299ab265-71ba-44f7-b4ce-6da42f660ddf/image_10.jpg</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Штанга для шторки кутова MIXXUS CRA-A-90x90 90x90cm (алюміній) (AC3591)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC3591</vendorCode>
@@ -73418,15 +73418,15 @@
         <param name="Ширина (мм)">450</param>
         <param name="Висота (мм)">600</param>
       </offer>
-      <offer id="EP4065" available="true">
+      <offer id="EP4065" available="false">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/zyednannya-dlya-trub-z-polipropilenu/kut-90-20x20-ppr-europroduct-ep0014-ep4065</url>
         <price>4.17</price>
         <currencyId>UAH</currencyId>
         <categoryId>ff9028be-fa80-48ee-aa36-379952d8430e</categoryId>
         <picture>https://ol.partners/Products/Photo/4C1A7D10-B4FF-4A01-91A4-150AD152C8B4</picture>
         <vendor>EUROPRODUCT</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Кут 90 20x20 PPR Europroduct EP.0014 (EP4065)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP4065</vendorCode>
@@ -84380,7 +84380,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/40544635-4a16-4e22-a368-e11becbd9d71/image_06.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для умивальника KOER KB-10007-01 (Колір хром) (KR3438)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR3438</vendorCode>
@@ -121464,7 +121464,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/1d5cc17a-57ef-4409-ada0-afe2d296cd1e/image_03_KR0205.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Манометр радіальний (KOER KM.610R) (0-10 bar), D 63мм, 1/4'' (KR0205)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR0205</vendorCode>
@@ -135711,7 +135711,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a5ba8aa7-5808-496f-bc30-34e4fe512d38/image_02.jpg</picture>
         <vendor>CHAMPION</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Монокран на одну воду Champion Mono (35) 15 CM (CH0078)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>CH0078</vendorCode>
@@ -151940,7 +151940,7 @@
         <param name="Форма">Планка</param>
         <param name="Гарантійний період (міс)">12</param>
       </offer>
-      <offer id="233222433" available="true">
+      <offer id="233222433" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-rakovini-grohe-eurosmart-msize-233222433</url>
         <price>6750.00</price>
         <currencyId>UAH</currencyId>
@@ -151952,8 +151952,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/582456e4-5e90-4f39-bd41-a2b34aa1bb5e/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/582456e4-5e90-4f39-bd41-a2b34aa1bb5e/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для раковини Grohe Eurosmart M-Size (233222433)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>233222433</vendorCode>
@@ -188662,15 +188662,15 @@
         <param name="Довжина виливу (мм)">330</param>
         <param name="Довжина виливу (см)">31-35</param>
       </offer>
-      <offer id="VO0014" available="true">
+      <offer id="VO0014" available="false">
         <url>https://ol.partners/products/nasosi-ta-aksesuari/zapchastini-ta-aksesuari-dlya-nasosiv/antivibratsiyniy-shlang-vodomet-ds5207100-nerzh-stal-vo0014</url>
         <price>430.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>00bf7fe7-6847-47ea-a5cb-a30d543aefc0</categoryId>
         <picture>https://ol.partners/Products/Photo/0EC44CAC-6565-4CC9-9E7B-EF29B7A5D5DC</picture>
         <vendor>VODOMET</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Антивібраційний шланг Vodomet DS-5207-100 нерж. сталь (VO0014)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>VO0014</vendorCode>
@@ -193053,7 +193053,7 @@
         <param name="Матеріал виробу">ABS-пластик</param>
         <param name="З'єднувальний діаметр (дюйм)">1/2</param>
       </offer>
-      <offer id="AC3593" available="false">
+      <offer id="AC3593" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtangi-teleskopichni/shtanga-dlya-shtorki-ppodibna-universalna-mixxus-crau90x90x90-90x90x90cm-90x180cm-270cm-alyuminiy-ac3593</url>
         <price>480.00</price>
         <currencyId>UAH</currencyId>
@@ -193073,8 +193073,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/f7e6ec2b-2933-42bb-b431-7912522f67dc/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/f7e6ec2b-2933-42bb-b431-7912522f67dc/image_09.jpg</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Штанга для шторки П-подібна універсальна MIXXUS CRA-U-90x90x90 90x90x90cm, 90x180cm, 270cm (алюміній) (AC3593)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC3593</vendorCode>
@@ -221036,15 +221036,15 @@
         <param name="Торгова марка">MIXXUS</param>
         <param name="Матеріал виробу">Цинковий сплав</param>
       </offer>
-      <offer id="SM0002" available="false">
+      <offer id="SM0002" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-sumi-141-sm0002</url>
         <price>1257.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c2f36242-64cb-47db-b8a9-e32c00e667c8</categoryId>
         <picture>https://ol.partners/Products/Photo/C2E24C8C-909B-4D0A-AF3B-CD5649B48D24</picture>
         <vendor>СУМЫ</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для ванни Суми 141 (SM0002)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>SM0002</vendorCode>
@@ -228823,7 +228823,7 @@
         <param name="Колір">Латунний</param>
         <param name="Гарантійний період (міс)">84</param>
       </offer>
-      <offer id="AC3579" available="false">
+      <offer id="AC3579" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct009180x180-z-poliesteru-vizerunok-marmur-ac3579</url>
         <price>461.00</price>
         <currencyId>UAH</currencyId>
@@ -228834,8 +228834,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/9b4122ca-7ba9-4c90-85fe-6a086d1dea28/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/9b4122ca-7ba9-4c90-85fe-6a086d1dea28/image_05.jpg</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Шторка для ванної MIXXUS SCT-009-180x180 з поліестеру (візерунок "Мармур") (AC3579)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC3579</vendorCode>
@@ -242761,7 +242761,7 @@
         <param name="Вид виробу">Змішувачі для кухні високі</param>
         <param name="Країна бренду">Чехія</param>
       </offer>
-      <offer id="ZX4580" available="true">
+      <offer id="ZX4580" available="false">
         <url>https://ol.partners/products/miyki-dlya-kukhni/vrizni-miyki/miyka-kukhonna-zerix-zs7950s03-chorna-zx4580</url>
         <price>5343.00</price>
         <currencyId>UAH</currencyId>
@@ -242771,8 +242771,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/f2919e71-8690-487a-a074-0bef9e5b7afc/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/f2919e71-8690-487a-a074-0bef9e5b7afc/image_03.jpg</picture>
         <vendor>ZERIX</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Мийка кухонна Zerix ZS-7950S-03 Чорна (ZX4580)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX4580</vendorCode>
@@ -254514,7 +254514,7 @@
         <param name="Кількість режимів струменя">1</param>
         <param name="Матеріал виробу">ABS-пластик</param>
       </offer>
-      <offer id="ZM5555" available="true">
+      <offer id="ZM5555" available="false">
         <url>https://ol.partners/products/miyki-dlya-kukhni/integrovani-miyki/miyka-zerix-zh4843b215-3010-pvdblack-zm5555</url>
         <price>3311.00</price>
         <currencyId>UAH</currencyId>
@@ -254524,8 +254524,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/071f8867-e759-4314-b63a-3eacb73d5188/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/071f8867-e759-4314-b63a-3eacb73d5188/image_01.jpg</picture>
         <vendor>ZERIX</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Мийка Zerix ZH4843B-215 (3.0/1.0) PVD-Black (ZM5555)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZM5555</vendorCode>
@@ -273349,7 +273349,7 @@
         <param name="Розміри виробу (ВхШхГ)">835x640x360</param>
         <param name="Ширина (мм)">640</param>
       </offer>
-      <offer id="ZX4537" available="true">
+      <offer id="ZX4537" available="false">
         <url>https://ol.partners/products/miyki-dlya-kukhni/vrizni-miyki/miyka-kukhonna-zerix-zs510r13-grafitnaya-zx4537</url>
         <price>3092.00</price>
         <currencyId>UAH</currencyId>
@@ -273359,8 +273359,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/3ca1b453-0965-4801-8d5d-e5196672e954/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/3ca1b453-0965-4801-8d5d-e5196672e954/image_02.jpg</picture>
         <vendor>ZERIX</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Мийка кухонна ZERIX ZS-510R-13 Графитная (ZX4537)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX4537</vendorCode>
@@ -289488,7 +289488,7 @@
         <param name="Колір">Білий глянцевий</param>
         <param name="Покриття">Без покриття</param>
       </offer>
-      <offer id="KR5283" available="false">
+      <offer id="KR5283" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/komplekt-radiatorniy/komplekt-dlya-pidklyuchennya-radiatora-koer-set24black-12-kutoviy-z-termogolovkoyu-kr5283</url>
         <price>884.00</price>
         <currencyId>UAH</currencyId>
@@ -289500,8 +289500,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/1d428aad-8242-4728-87a5-aea8e6db8592/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/1d428aad-8242-4728-87a5-aea8e6db8592/image_02.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Комплект для підключення радіатора Koer SET-24.Black - 1/2'' кутовий з термоголовкою (KR5283)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5283</vendorCode>
@@ -303324,7 +303324,7 @@
         <param name="Тип з'єднання">Пайка</param>
         <param name="Матеріал">Поліпропілен</param>
       </offer>
-      <offer id="EP3987" available="true">
+      <offer id="EP3987" available="false">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/zyednannya-dlya-trub-z-polipropilenu/zyednuvalna-mufta-32x1m-zr-europroduct-ep0062-ep3987</url>
         <price>78.00</price>
         <currencyId>UAH</currencyId>
@@ -303332,8 +303332,8 @@
         <picture>https://ol.partners/Products/Photo/91003550-A569-411C-8EBE-C8FB1A400E40</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/40d699f4-8c37-45fd-8af2-378e6b18f9d1/image_01.jpg</picture>
         <vendor>EUROPRODUCT</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>З'єднувальна муфта 32x1M" ЗР Europroduct EP.0062 (EP3987)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP3987</vendorCode>
@@ -326963,7 +326963,7 @@
         <param name="Покриття">Без покриття</param>
         <param name="Розміри (мм)">28x1"x28</param>
       </offer>
-      <offer id="KR5812" available="true">
+      <offer id="KR5812" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-na-dvi-vodi/zmishuvach-dlya-kukhni-koer-kb7203607-z-vikhodom-dlya-pitnoi-vodi-kolir-grafitsilikonoviy-viliv-chorniy-kr5812</url>
         <price>6896.00</price>
         <currencyId>UAH</currencyId>
@@ -326977,8 +326977,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/2fd4eac5-8979-437d-b26a-5c73165339f0/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/2fd4eac5-8979-437d-b26a-5c73165339f0/image_07.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для кухні KOER KB-72036-07 з виходом для питної води (Колір графіт+силіконовий вилив чорний) (KR5812)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5812</vendorCode>
@@ -335507,7 +335507,7 @@
         <param name="Розташування (орієнтація)">Універсальне</param>
         <param name="Форма">Заокруглена</param>
       </offer>
-      <offer id="AC0656" available="false">
+      <offer id="AC0656" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtangi-teleskopichni/shtanga-dlya-shtorki-teleskopichna-pryama-mixxus-cra140x260-140cm260cm-alyuminiy-ac0656</url>
         <price>404.00</price>
         <currencyId>UAH</currencyId>
@@ -335526,8 +335526,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/dc341fb7-a976-4733-92e3-017bb729a482/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/dc341fb7-a976-4733-92e3-017bb729a482/image_10.jpg</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Штанга для шторки телескопічна пряма MIXXUS CRA-140x260 140cm-260cm (алюміній) (AC0656)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC0656</vendorCode>
@@ -345085,15 +345085,15 @@
         <param name="Діаметр основної труби (мм)">32</param>
         <param name="Висота (мм)">1200</param>
       </offer>
-      <offer id="MI6365" available="true">
+      <offer id="MI6365" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-champion-rama-006-euro-mi6365</url>
         <price>1277.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c2f36242-64cb-47db-b8a9-e32c00e667c8</categoryId>
         <picture>https://ol.partners/Products/Photo/E8F3105A-57BA-441F-B13A-7EABBB4C3105</picture>
         <vendor>CHAMPION</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для ванни Champion Rama 006 (EURO) (MI6365)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI6365</vendorCode>
@@ -350401,7 +350401,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/5a51676f-a917-4fe3-b688-1c9af10f2c91/image_01.jpg</picture>
         <vendor>ARMATA</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для ванни Armata Hansberg 006 (CH0259)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>CH0259</vendorCode>
@@ -353912,7 +353912,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a43ee607-2921-4c02-ade9-e835a558bfd5/image_01.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для кухні MIXXUS PREMIUM RIO 011 REFL.GRAY з гнучким виливом (Колір нерж+вилив сірий) (MI5816)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI5816</vendorCode>
@@ -358671,7 +358671,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/9bf8f88d-24c6-4b78-baca-9239dd3bd71e/image_03_KF0077.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Кут 1'' НВ Koer KF.L10MF (KF0077)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KF0077</vendorCode>
@@ -362940,7 +362940,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a857760f-34d8-4686-a743-698b599302f0/image_03_KF0062.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Трійник 1'' ВВВ Koer KF.T10F (KF0062)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KF0062</vendorCode>
@@ -383380,7 +383380,7 @@
         <param name="Покриття">Без покриття</param>
         <param name="Колір">Нержавіюча сталь</param>
       </offer>
-      <offer id="AC0655" available="false">
+      <offer id="AC0655" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtangi-teleskopichni/shtanga-dlya-shtorki-teleskopichna-pryama-mixxus-cra110x200-110cm200cm-alyuminiy-ac0655</url>
         <price>327.00</price>
         <currencyId>UAH</currencyId>
@@ -383399,8 +383399,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/44f8a43b-6850-4129-b38c-c7bd274ac177/image_13.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/44f8a43b-6850-4129-b38c-c7bd274ac177/image_04.jpg</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Штанга для шторки телескопічна пряма MIXXUS CRA-110x200 110cm-200cm (алюміній) (AC0655)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC0655</vendorCode>
@@ -392321,7 +392321,7 @@
         <param name="Комплектація">Гнучка підводка, шланг 150 см, стоп-лійка 125 мм, тримач для лійки</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
-      <offer id="AC0653" available="false">
+      <offer id="AC0653" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtangi-teleskopichni/shtanga-dlya-shtorki-teleskopichna-pryama-mixxus-crs110x200-110cm200cm-nerzhaviyucha-stal-ac0653</url>
         <price>308.00</price>
         <currencyId>UAH</currencyId>
@@ -392340,8 +392340,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/fcf57816-716a-4a85-8832-fc37e6b7b0b8/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/fcf57816-716a-4a85-8832-fc37e6b7b0b8/image_12.jpg</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Штанга для шторки телескопічна пряма MIXXUS CRS-110x200 110cm-200cm (нержавіюча сталь) (AC0653)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC0653</vendorCode>
@@ -393426,7 +393426,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_06.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Штанга для шторки телескопічна пряма MIXXUS CRS-140x260 140cm-260cm (нержавіюча сталь) (AC0654)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC0654</vendorCode>
@@ -410084,7 +410084,7 @@
         <param name="Гарантійний період (міс)">12</param>
         <param name="Комплектація">Корпус відра з кришкою, внутрішнє відро</param>
       </offer>
-      <offer id="MP6467" available="true">
+      <offer id="MP6467" available="false">
         <url>https://ol.partners/products/keramika/unitazi/unitazkompakt-mixxus-premium-ellipse0401t1-630kh390kh840mm-sistema-zmivu-tornado-10-mp6467</url>
         <price>11160.00</price>
         <currencyId>UAH</currencyId>
@@ -410095,8 +410095,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/3edb17cf-a3bd-46ba-92c9-6d3c512ea7a4/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/3edb17cf-a3bd-46ba-92c9-6d3c512ea7a4/image_02.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Унітаз-компакт MIXXUS PREMIUM ELLIPSE-0401-T1 630х390х840mm система змиву TORNADO 1.0 (MP6467)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6467</vendorCode>
@@ -442981,7 +442981,7 @@
         <picture>https://ol.partners/Products/Photo/E727F2FD-7EAA-419B-B942-A890317216E3</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для ванни MIXXUS STELLAR 006 EURO (Колір хром) (MI1617)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI1617</vendorCode>
