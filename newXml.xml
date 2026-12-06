@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-05 06:04">
+<yml_catalog date="2026-12-06 05:53">
   <shop>
     <name>O&amp;L</name>
     <company>O&amp;L</company>
@@ -23478,7 +23478,7 @@
         <param name="Колір">Латунний</param>
         <param name="Покриття">Без покриття</param>
       </offer>
-      <offer id="EP3987" available="false">
+      <offer id="EP3987" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/zyednannya-dlya-trub-z-polipropilenu/zyednuvalna-mufta-32x1m-zr-europroduct-ep0062-ep3987</url>
         <price>78.00</price>
         <currencyId>UAH</currencyId>
@@ -23486,8 +23486,8 @@
         <picture>https://ol.partners/Products/Photo/91003550-A569-411C-8EBE-C8FB1A400E40</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/40d699f4-8c37-45fd-8af2-378e6b18f9d1/image_01.jpg</picture>
         <vendor>EUROPRODUCT</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>З'єднувальна муфта 32x1M" ЗР Europroduct EP.0062 (EP3987)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP3987</vendorCode>
@@ -90061,7 +90061,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/0e6efe84-6713-45d0-88c0-9846eaf3a3f1/image_01.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Розмотувач для труб (сталь оцинкована) (KR2965)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR2965</vendorCode>
@@ -93734,7 +93734,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/0e60868e-78c3-4301-b87b-df4c97af032f/image_04.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Оснащення (Такер) під скоби KOER KR.1002 для укладання теплої підлоги</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR2975</vendorCode>
@@ -147245,7 +147245,7 @@
         <param name="Гарантійний період (міс)">36</param>
         <param name="Комплектація">Мийка, сифон, кріплення</param>
       </offer>
-      <offer id="40372001" available="true">
+      <offer id="40372001" available="false">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/sklyanki-dlya-zubnikh-schitok/stakan-dlya-zubnikh-schitok-grohe-essentials-new-40372001</url>
         <price>702.00</price>
         <currencyId>UAH</currencyId>
@@ -147255,8 +147255,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/09418fd6-bb1e-4e5c-83ad-4db0889cae06/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/09418fd6-bb1e-4e5c-83ad-4db0889cae06/image_03.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Стакан для зубних щіток Grohe Essentials New (40372001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>40372001</vendorCode>
@@ -205497,7 +205497,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/7879ce82-24cb-4e10-93c0-a0485cabab2a/image_01.png</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для кухні MIXXUS PREMIUM SUMMER 017 REFL.BLACK з гнучким виливом (Колір хром+вилив чорний) (MI6960)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI6960</vendorCode>
@@ -209688,7 +209688,7 @@
         <param name="Сумісний з донним клапаном">Ні</param>
         <param name="Колір">Білий</param>
       </offer>
-      <offer id="NF2922" available="true">
+      <offer id="NF2922" available="false">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-112-ggr-nf611-nolf-nf2922</url>
         <price>890.00</price>
         <currencyId>UAH</currencyId>
@@ -209696,8 +209696,8 @@
         <picture>https://ol.partners/Products/Photo/43F9BBB1-2651-4F38-9BBF-392DA2559B31</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/18222ee0-e2dd-4bd5-8afd-dcc71033eb4b/image_03_NF2922.jpg</picture>
         <vendor>NOLF</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Кран кульовий 1-1/2" ГГР (NF.611) Nolf (NF2922)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>NF2922</vendorCode>
@@ -314121,15 +314121,15 @@
         <param name="Колір">Хром</param>
         <param name="Поверхня">Глянцева</param>
       </offer>
-      <offer id="KR5828" available="false">
+      <offer id="KR5828" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/trubi/polipropilenovi-trubi-ppr/truba-koer-ppr-pn20-l-2m-kompozit-bazalt-63x105-kr5828</url>
         <price>562.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>ee0302d8-11b3-4a3b-a1c2-20a336937fba</categoryId>
         <picture>https://ol.partners/Products/Photo/2FBCB606-448D-466A-851A-23FF0F3B890B</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Труба KOER PPR PN20 L= 2м Композит Базальт 63x10,5 (KR5828)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5828</vendorCode>
