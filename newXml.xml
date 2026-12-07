@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-06 05:53">
+<yml_catalog date="2026-12-07 06:18">
   <shop>
     <name>O&amp;L</name>
     <company>O&amp;L</company>
@@ -8,21 +8,15 @@
       <currency id="UAH" rate="1" />
     </currencies>
     <categories>
-      <category id="23c6d203-11f7-4053-af59-6b254d5b6662">Змішувачі та комплектуючі</category>
-      <category id="11f01a80-c6dd-43f1-ae13-1feb3af842e4" parentId="23c6d203-11f7-4053-af59-6b254d5b6662">Змішувачі</category>
-      <category id="bc966786-d710-4c2e-a398-d474605753ca" parentId="11f01a80-c6dd-43f1-ae13-1feb3af842e4">Змішувачі для кухні</category>
-      <category id="7fb7a429-164f-4884-8697-8d90e6a5b1a1" parentId="bc966786-d710-4c2e-a398-d474605753ca">Змішувачі для кухні з висувною лійкою</category>
       <category id="cccd3e1f-6b84-49c8-b342-dee61a5caf10">Труби та фітинги</category>
-      <category id="b01d55cc-93ad-4441-9311-5912625a743b" parentId="cccd3e1f-6b84-49c8-b342-dee61a5caf10">Обтискний фітинг</category>
-      <category id="2d1993a2-6bde-4874-8347-74b502e96ada" parentId="b01d55cc-93ad-4441-9311-5912625a743b">Обтискна хрестовина</category>
-      <category id="4b1ed2a0-7372-49d4-8570-7be730b86a84">Мийки для кухні</category>
-      <category id="4dfd4cb0-a7c6-4417-897c-3be92e5548c7" parentId="4b1ed2a0-7372-49d4-8570-7be730b86a84">Нержавіючі мийки для кухні</category>
-      <category id="76b71433-b0c2-455a-8c2a-37785860f991" parentId="4dfd4cb0-a7c6-4417-897c-3be92e5548c7">Комплекти мийок та змішувачів</category>
-      <category id="6d731346-5a1f-4c46-b1b9-51049f61a2b2" parentId="bc966786-d710-4c2e-a398-d474605753ca">Змішувачі для кухні високі з гнучким виливом</category>
       <category id="6a769ee1-00cd-4865-a3e8-0a9544a6e421" parentId="cccd3e1f-6b84-49c8-b342-dee61a5caf10">Латунний фітинг</category>
       <category id="ba3e9094-f49c-4229-a9a6-0ca23d153097" parentId="6a769ee1-00cd-4865-a3e8-0a9544a6e421">Латунний перехід</category>
+      <category id="23c6d203-11f7-4053-af59-6b254d5b6662">Змішувачі та комплектуючі</category>
+      <category id="11f01a80-c6dd-43f1-ae13-1feb3af842e4" parentId="23c6d203-11f7-4053-af59-6b254d5b6662">Змішувачі</category>
       <category id="b1565b1d-de59-44ad-bf23-5ab90a496ef0" parentId="11f01a80-c6dd-43f1-ae13-1feb3af842e4">Змішувачі для гігієнічного душу</category>
       <category id="16377e1e-e849-438c-85d1-67cd7ecc8cff" parentId="b1565b1d-de59-44ad-bf23-5ab90a496ef0">Змішувачі для гігієнічного душу прихованого монтажу</category>
+      <category id="4b1ed2a0-7372-49d4-8570-7be730b86a84">Мийки для кухні</category>
+      <category id="4dfd4cb0-a7c6-4417-897c-3be92e5548c7" parentId="4b1ed2a0-7372-49d4-8570-7be730b86a84">Нержавіючі мийки для кухні</category>
       <category id="5d7b192a-12a9-4c5b-8084-2fc1c73bc6d6" parentId="4dfd4cb0-a7c6-4417-897c-3be92e5548c7">Накладні мийки</category>
       <category id="271f5959-3c31-47d1-81a4-4ed3ce39cde4">Радіатори опалення</category>
       <category id="b9696443-880a-406d-ab63-e95a71fe1fda" parentId="271f5959-3c31-47d1-81a4-4ed3ce39cde4">Радіаторна арматура</category>
@@ -48,6 +42,7 @@
       <category id="371fe4c2-ebd7-4020-8ff3-8ebdd8b35d0d" parentId="088b2ba6-de21-4b90-8dab-bdd96637df40">Двері в нішу  розсувні / Душова перегородка Walk-In</category>
       <category id="e850119f-2d64-4a69-ad46-3f4ad191490c" parentId="13985881-ff8c-4c22-a119-120a4df225c7">Змішувачі для умивальника з поворотним виливом</category>
       <category id="e253cdc9-6036-4b65-83e4-515ad7832e77" parentId="11f01a80-c6dd-43f1-ae13-1feb3af842e4">Змішувачі для біде</category>
+      <category id="bc966786-d710-4c2e-a398-d474605753ca" parentId="11f01a80-c6dd-43f1-ae13-1feb3af842e4">Змішувачі для кухні</category>
       <category id="2f9e3fef-d7eb-4e20-bff8-96544e5f9157" parentId="bc966786-d710-4c2e-a398-d474605753ca">Змішувачі для кухні низькі</category>
       <category id="98cef2a4-d106-4da2-9b4c-f8e66696fd13">Аксесуари для ванної кімнати</category>
       <category id="a59d495b-5fb4-4af1-b91a-86d0b2bdaaf9" parentId="98cef2a4-d106-4da2-9b4c-f8e66696fd13">Тримачі</category>
@@ -59,6 +54,7 @@
       <category id="3385ef2c-c523-434e-9ccd-dfc5f966a734" parentId="c6ca9e22-29a6-4937-a3e2-fa7e3c17a559">Сидіння-кришка для унітазу</category>
       <category id="d7c9da18-1b90-4e82-ab67-24f7d2d666ce" parentId="98cef2a4-d106-4da2-9b4c-f8e66696fd13">Відра для сміття</category>
       <category id="edbf17eb-ba6d-457c-beff-07abfe943f49" parentId="d7c9da18-1b90-4e82-ab67-24f7d2d666ce">Відро для сміття без плавного закриття</category>
+      <category id="6d731346-5a1f-4c46-b1b9-51049f61a2b2" parentId="bc966786-d710-4c2e-a398-d474605753ca">Змішувачі для кухні високі з гнучким виливом</category>
       <category id="ea390b26-2e06-4a66-82bf-ed37c3b87a45" parentId="11f01a80-c6dd-43f1-ae13-1feb3af842e4">Крани для пісуару</category>
       <category id="a18f85a3-7083-4fc2-8774-2f33dbed3650" parentId="6a769ee1-00cd-4865-a3e8-0a9544a6e421">Згін "Американка"</category>
       <category id="55782ae8-eebc-4ed9-8c24-5e7f7f6add9c" parentId="bc966786-d710-4c2e-a398-d474605753ca">Змішувачі для кухні високі</category>
@@ -129,6 +125,8 @@
       <category id="e8bba9c2-db1f-41a1-a040-2c8ca1759747">Система опалення</category>
       <category id="6f899bd1-3772-46dd-bac0-c2aff76151b2" parentId="e8bba9c2-db1f-41a1-a040-2c8ca1759747">Колектори для систем опалення</category>
       <category id="ab37a36e-6622-4778-a605-ce74d236ccae" parentId="e640a874-fd20-4d68-a5cf-3b9354bccc5a">Набори для душу</category>
+      <category id="414706c0-844b-4216-a9dd-3aa81bc00050" parentId="98cef2a4-d106-4da2-9b4c-f8e66696fd13">Шторки для ванни</category>
+      <category id="d217f005-58f7-4a01-91c9-5e327c44cc2f" parentId="414706c0-844b-4216-a9dd-3aa81bc00050">Шторка-фіранка для ванни</category>
       <category id="67d1567c-efc0-4ea1-927c-cca2ce3bfb6a" parentId="cf4d3f8b-272f-4182-bedf-6ec6f187070b">Колектор PPR</category>
       <category id="22f3a4ae-1214-40aa-b24b-a5a1a462b82e" parentId="83a44edb-d6c3-4c48-98aa-ab532105c49e">Шланги для підключення змішувачів</category>
       <category id="d191ae68-f2ee-4472-8036-e37d06c8ffc9">Водоочищення</category>
@@ -155,6 +153,7 @@
       <category id="126f1d10-5a01-41e8-be08-818c859adb27" parentId="cf4d3f8b-272f-4182-bedf-6ec6f187070b">Американка PPR</category>
       <category id="cf70819e-6ae9-4e7e-9abb-6783679e6fec" parentId="efa94de6-a9bb-429c-9d62-1ef1022d278c">Душові системи вбудованого монтажу на 2 режими</category>
       <category id="baf626e0-5713-4167-bdd8-f385eb7c6831" parentId="5ef4e82d-4991-4f55-834c-57a3c3853333">Кран кульовий для газу</category>
+      <category id="76b71433-b0c2-455a-8c2a-37785860f991" parentId="4dfd4cb0-a7c6-4417-897c-3be92e5548c7">Комплекти мийок та змішувачів</category>
       <category id="9f583ae0-f0eb-4c8b-b3c9-0aa0e5b4e960" parentId="13985881-ff8c-4c22-a119-120a4df225c7">Змішувачі для умивальника з лійкою</category>
       <category id="352472b5-600c-4c94-bb5a-9fa0f0278d35" parentId="ca47a129-daa7-47e7-a1a8-f4993e559a04">Душові колони на 2 режими</category>
       <category id="6c326f78-013e-4fba-8274-bba2d03c3769" parentId="e8bba9c2-db1f-41a1-a040-2c8ca1759747">Термостати</category>
@@ -190,7 +189,6 @@
       <category id="f64d8c55-4540-4cd5-ab51-35dd722e89a5" parentId="402e7165-7c17-419f-880d-eb345fd9434a">Перехідник з накидною гайкою PRESS-INOX</category>
       <category id="811a6a27-acf9-419b-b8ec-54f5c66acdd7" parentId="4b1ed2a0-7372-49d4-8570-7be730b86a84">Аксесуари та комплектуючі для кухонних мийок</category>
       <category id="fd65f5c8-aeba-4c8f-9287-cfffd746119a" parentId="811a6a27-acf9-419b-b8ec-54f5c66acdd7">Дозатори для мийок</category>
-      <category id="414706c0-844b-4216-a9dd-3aa81bc00050" parentId="98cef2a4-d106-4da2-9b4c-f8e66696fd13">Шторки для ванни</category>
       <category id="49346040-16c2-4f41-b58f-c48f31f393cb" parentId="414706c0-844b-4216-a9dd-3aa81bc00050">Штанга для штор</category>
       <category id="b00ee289-aa17-4bb5-b562-b5ce218fca4b" parentId="e679a4a9-0158-4101-9206-332f81d1f22b">Комплектуючі для сифонів, трапів</category>
       <category id="6a376055-8a26-4337-baab-68d9287292bb" parentId="c6ca9e22-29a6-4937-a3e2-fa7e3c17a559">Чаша унітазу-компакту</category>
@@ -203,7 +201,6 @@
       <category id="e7d507a7-80d7-433a-a1ce-3f9ec846c9f3" parentId="7a03ef1b-c6e2-4ff8-b5b2-722f250d6cd2">Підживлювальний</category>
       <category id="42997436-63e1-486a-883d-b565dddd1661" parentId="402e7165-7c17-419f-880d-eb345fd9434a">Труба PRESS-INOX</category>
       <category id="4017b087-28cb-4ac0-ba3e-b6b4b57ccc67" parentId="4dfd4cb0-a7c6-4417-897c-3be92e5548c7">HANDMADE мийки</category>
-      <category id="d217f005-58f7-4a01-91c9-5e327c44cc2f" parentId="414706c0-844b-4216-a9dd-3aa81bc00050">Шторка-фіранка для ванни</category>
       <category id="f95f29f7-84eb-4a78-8b6f-06e404597c16">Умивальники (раковини)</category>
       <category id="27cde652-045b-4a75-80e9-af606226b9f4" parentId="f95f29f7-84eb-4a78-8b6f-06e404597c16">Керамічні раковини</category>
       <category id="5476496e-2c0a-4aca-8dad-ebf1102bd4f5" parentId="27cde652-045b-4a75-80e9-af606226b9f4">Раковини накладні</category>
@@ -218,6 +215,7 @@
       <category id="f0c3907d-636e-4da4-8499-28577181c3ed" parentId="e0b8a190-65a2-4a18-a98a-9af9d346db6b">Гасники гідроударів</category>
       <category id="068b6e89-a1a1-49a2-b713-900cd2290d49" parentId="89c64283-cbcc-4d71-b8e5-380cf07be8bc">Душова кабіна без піддону</category>
       <category id="3709c14e-fcb3-4608-8b3d-cf635f6dedd9" parentId="11f01a80-c6dd-43f1-ae13-1feb3af842e4">Комплект змішувачів</category>
+      <category id="7fb7a429-164f-4884-8697-8d90e6a5b1a1" parentId="bc966786-d710-4c2e-a398-d474605753ca">Змішувачі для кухні з висувною лійкою</category>
       <category id="448bca04-85cc-4fd5-83d1-dc3488bf7cf3" parentId="c5752303-9f75-4879-aa39-fcbf58e21977">Термоманометри</category>
       <category id="89c1eb7f-cd90-4504-a489-5d5d6b26370e" parentId="0d7a96e1-45ea-4ac0-a387-f2348fa935ce">Донний клапан для раковини з переливом</category>
       <category id="f31d6e78-f8a6-45d4-ae62-f0dfb2896ee6" parentId="271f5959-3c31-47d1-81a4-4ed3ce39cde4">Комплектуючі до радіаторів</category>
@@ -232,6 +230,7 @@
       <category id="e8f9b1ac-fa1f-42c5-8057-b2076ef8afb2" parentId="402e7165-7c17-419f-880d-eb345fd9434a">Кільце PRESS-INOX</category>
       <category id="6487f110-d4f5-4ea3-aa9f-21cecd48fc75" parentId="152e300a-4c1c-45f1-8870-af93bff0c7f4">Піддони для душових кабін</category>
       <category id="de45687f-2e2d-48c6-857f-3cc2dd19d5b6" parentId="6487f110-d4f5-4ea3-aa9f-21cecd48fc75">Піддон для душової кабіни із сифоном</category>
+      <category id="b01d55cc-93ad-4441-9311-5912625a743b" parentId="cccd3e1f-6b84-49c8-b342-dee61a5caf10">Обтискний фітинг</category>
       <category id="1f055df4-96c1-48ee-bcbd-fe8b96831729" parentId="b01d55cc-93ad-4441-9311-5912625a743b">Обтискний трійник</category>
       <category id="237e2c8e-8ed4-4057-9dac-823de62b807f">Котли</category>
       <category id="16f0fb86-614c-4758-8023-055cd0c6a6ad" parentId="237e2c8e-8ed4-4057-9dac-823de62b807f">Аксесуари для котлів</category>
@@ -373,12 +372,12 @@
       <category id="678fd5f2-95a6-41b4-84ce-f788777ee510" parentId="04ebd2b1-579d-413c-998b-18592782a929">Перехідник з накидною гайкою</category>
       <category id="24130156-7b6a-401c-94d3-61e93b3b3fea" parentId="04ebd2b1-579d-413c-998b-18592782a929">Кутик настінний</category>
       <category id="48f92550-d45b-4c6f-af8c-fbce1c4969ba" parentId="cf4d3f8b-272f-4182-bedf-6ec6f187070b">Фланці PPR</category>
-      <category id="1a1039c1-c24c-4cda-b42c-fd269459f182" parentId="5ef4e82d-4991-4f55-834c-57a3c3853333">Кран міні</category>
       <category id="601c836d-ef2b-41ea-8567-f52114c18ff9" parentId="2c9c02a7-18dd-4f5d-a800-a313b6a5b57b">Мильниця настільна</category>
       <category id="579d3bcf-aecb-422e-9247-979d1410b036" parentId="b2f6d2a6-c5d8-47ff-8354-ec5810610873">Муфта чавунна з внутрішнім різьбленням</category>
       <category id="68ff0787-b278-4d29-9d9d-7c7ed772a13f" parentId="8277ac89-8025-4453-a0d5-371e4aed2264">Арматура наповнювальна для інсталяції</category>
       <category id="6a9c0b49-48e2-4342-9040-53ed36cf62f0" parentId="352ebbf6-75ea-4b7d-9c24-52bd18e2dc98">Інсталяція для підвісного унітазу з панеллю змиву механічна</category>
       <category id="a89f6ed0-146b-44e9-919c-5e05ebb75bbc" parentId="b01d55cc-93ad-4441-9311-5912625a743b">Обтискний трійник з внутрішньою різьбою</category>
+      <category id="1a1039c1-c24c-4cda-b42c-fd269459f182" parentId="5ef4e82d-4991-4f55-834c-57a3c3853333">Кран міні</category>
       <category id="70fe207f-2bfc-463a-b128-c0c857e37959" parentId="7a03ef1b-c6e2-4ff8-b5b2-722f250d6cd2">Антиконденсаційний</category>
       <category id="d0c06814-807e-456b-a340-9316003fda39" parentId="e0b8a190-65a2-4a18-a98a-9af9d346db6b">Повітровідвідники</category>
       <category id="127fb24f-2ba1-4d1f-8fe5-4e0540b61e45" parentId="04ebd2b1-579d-413c-998b-18592782a929">Кутик з внутрішньою різьбою</category>
@@ -386,6 +385,7 @@
       <category id="bbf9bcdb-cca3-4a88-a361-30b66ec3f4f8" parentId="2c9c02a7-18dd-4f5d-a800-a313b6a5b57b">Мильниця без тримача</category>
       <category id="04aefe3c-bc68-4d61-a0ed-20868cc4503d" parentId="24823793-c89a-4b2a-b338-54b688aacc1c">Кран RTL</category>
       <category id="139f37c2-f7b6-4405-a57d-e52817d7ef55" parentId="e8bba9c2-db1f-41a1-a040-2c8ca1759747">Гідрострілка</category>
+      <category id="2d1993a2-6bde-4874-8347-74b502e96ada" parentId="b01d55cc-93ad-4441-9311-5912625a743b">Обтискна хрестовина</category>
       <category id="31215030-76b4-4b24-9475-26f60f83eaff" parentId="e679a4a9-0158-4101-9206-332f81d1f22b">Донні клапани для ванни</category>
       <category id="c162e537-2829-4603-97a1-e80ab28039f4" parentId="31215030-76b4-4b24-9475-26f60f83eaff">Донний клапан для ванни</category>
       <category id="34d5e539-1df0-435c-ac9a-841c2c6b1b7f" parentId="cccd3e1f-6b84-49c8-b342-dee61a5caf10">Комплект для підключення лічильника</category>
@@ -474,175 +474,7 @@
       <category id="574f98ff-e505-41f8-9d42-19eee562bdc2" parentId="811a6a27-acf9-419b-b8ec-54f5c66acdd7">Обробні дошки</category>
       <category id="3b9752b0-cb2e-4169-a8a7-9732c7021d24" parentId="ee818148-9db1-43e0-8bb4-45b8bb9e618f">Ножиці</category>
     </categories>
-    <offers count="10968">
-      <offer id="30543000" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/odnovazhilniy-zmishuvach-dlya-kukhni-grohe-bauloop-new-30543000</url>
-        <price>7830.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>7fb7a429-164f-4884-8697-8d90e6a5b1a1</categoryId>
-        <picture>https://ol.partners/Products/Photo/B879A509-30EF-402C-89F6-C4F6F84F460B</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_07.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_01.jpg</picture>
-        <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
-        <name>Одноважільний змішувач для кухні Grohe BauLoop New (30543000)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>30543000</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Колір">Хром</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Діаметр картриджа (мм)">28</param>
-        <param name="Діаметр шланга підключення">3/8</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Довжина шланга підключення">45 см</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Комплектація">Змішувач, гнучка підводка, кріплення</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Довжина виливу (см)">21-25</param>
-        <param name="Висота змішувача (см)">31-35</param>
-        <param name="Висота до виливу (мм)">208</param>
-        <param name="Довжина виливу (мм)">215</param>
-        <param name="Висота змішувача (мм)">357</param>
-        <param name="Вид виробу">Змішувачі для кухні з висувною лійкою</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Торгова марка">GROHE</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Країна виробник">Німеччина</param>
-        <param name="Тип виробу">Змішувачі для кухні</param>
-        <param name="Серія">BauLoop</param>
-        <param name="Країна бренду">Німеччина</param>
-      </offer>
-      <offer id="MA0003" available="true">
-        <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/obtiskni-zyednannya-dlya-metaloplastikovikh-trub/khrest-16x16x16x16-master-ma0003</url>
-        <price>254.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>2d1993a2-6bde-4874-8347-74b502e96ada</categoryId>
-        <picture>https://ol.partners/Products/Photo/D9921540-DA11-423E-A80A-716508BA5B24</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dfb0ce44-de97-405d-a4a0-c620a39336aa/image_01.jpg</picture>
-        <vendor>MASTER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Хрест 16x16x16x16 Master (MA0003)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MA0003</vendorCode>
-        <param name="Од. в упак.">100</param>
-        <param name="Об'єм ящ.">0.012</param>
-        <param name="Вага ящ.">13.85</param>
-        <param name="Торгова марка">MASTER</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Призначення">Для труб</param>
-        <param name="Вид виробу">Обтискна хрестовина</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип виробу">Обтискний фітинг</param>
-        <param name="Тип з'єднання">Обтискний</param>
-        <param name="Матеріал">Латунь</param>
-        <param name="Діаметр підключення (мм)">16</param>
-        <param name="Колір">Сталевий</param>
-      </offer>
-      <offer id="MX0587" available="true">
-        <url>https://ol.partners/products/miyki-dlya-kukhni/komplekt-dlya-kukhni-miyka-ta-zmishuvach/nabir-mixxus-set6045200x10pvd-miyka-zmishuvach-dispenser-mx0587</url>
-        <price>5300.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>76b71433-b0c2-455a-8c2a-37785860f991</categoryId>
-        <picture>https://ol.partners/Products/Photo/C64E03B1-AB29-4275-A4B3-A90DB7E79311</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/82e79168-ea0b-4d24-8b4e-02959af167b8/image_04.png</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/82e79168-ea0b-4d24-8b4e-02959af167b8/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/82e79168-ea0b-4d24-8b4e-02959af167b8/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/82e79168-ea0b-4d24-8b4e-02959af167b8/image_02.jpg</picture>
-        <vendor>MIXXUS</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
-        <name>Набір Mixxus SET-6045-200x1.0-PVD (мийка + змішувач + диспенсер) (MX0587)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MX0587</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0.158</param>
-        <param name="Вага ящ.">9</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Вид виробу">Комплекти мийок та змішувачів</param>
-        <param name="Торгова марка">MIXXUS</param>
-        <param name="Тип виробу">Нержавіючі мийки для кухні</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Матеріал виробу">Нержавіюча сталь</param>
-        <param name="Є крило для посуду">Ні</param>
-        <param name="Товщина мийки (мм)">3.0/1.0</param>
-        <param name="Є отвір під змішувач">Так</param>
-        <param name="Кількість отворів">2 отвори</param>
-        <param name="Кількість чаш (шт)">1</param>
-        <param name="Комплектація">Мийка, змішувач, гнучка підводка, кріпильна гайка, вбудований дозатор, елементи кріплення для мийки, сітка-заглушка для мийки, сифон, випуск, перелив</param>
-        <param name="Колір">Чорний матовий</param>
-        <param name="Структура поверхні мийки">Без структури</param>
-        <param name="Наявність PVD покриття">Так</param>
-        <param name="Глибина чаші (мм)">200</param>
-        <param name="Ширина (мм)">450</param>
-        <param name="Довжина (мм)">600</param>
-      </offer>
-      <offer id="ZX6006" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-na-dvi-vodi/zmishuvach-dlya-kukhni-zerix-mag021-black-reflblack-z-silikonovim-vilivom-z-nerzhstali-sus304-z-vikhodom-dlya-pitnoi-vodi-kolir-grafit-viliv-siriy-zx6006</url>
-        <price>3264.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>6d731346-5a1f-4c46-b1b9-51049f61a2b2</categoryId>
-        <picture>https://ol.partners/Products/Photo/95C248B0-6D08-4072-9B72-4907DCE4AA59</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_07.jpg</picture>
-        <vendor>ZERIX</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для кухні ZERIX MAG-021 BLACK REFL.BLACK з силіконовим виливом, з нерж.сталі SUS304 з виходом для питної води (колір графіт, вилив сірий) (ZX6006)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>ZX6006</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.076</param>
-        <param name="Вага ящ.">24.9</param>
-        <param name="Вихід під фільтровану воду">Так</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Тип кріплення">Гайка</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Особливості">З виходом для питної води та гнучким виливом</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Колір виливу">Чорний</param>
-        <param name="Магнітна фіксація виливу">Є</param>
-        <param name="Колір">Чорний матовий</param>
-        <param name="Тип виливу">Гнучкий</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Вид виробу">Змішувачі для кухні високі з гнучким виливом</param>
-        <param name="Тип виробу">Змішувачі для кухні</param>
-        <param name="Торгова марка">ZERIX</param>
-        <param name="Серія">MAG</param>
-        <param name="Модель">021</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Група товару">Змішувачі</param>
-      </offer>
+    <offers count="10975">
       <offer id="KF0058" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/rizbovi-zyednannya/perekhidnik-konnektor-11-4-x2-koer-kfa1220-kf0058</url>
         <price>527.00</price>
@@ -6270,7 +6102,6 @@
         <param name="Максимальна температура води (°C)">90</param>
         <param name="Мінімальна температура води (°C)">5</param>
         <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Керування">Механічне</param>
         <param name="Мінімальний тиск (бар)">0,50</param>
         <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
         <param name="Максимальний тиск (бар)">10,00</param>
@@ -6467,6 +6298,24 @@
         <param name="Колір">Нержавіюча сталь</param>
         <param name="Покриття">Без покриття</param>
         <param name="Комплектація">Ручна лійка, кронштейн, шланг</param>
+      </offer>
+      <offer id="AC3601" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct020180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-shavliyevozeleniy-ac3601</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>d217f005-58f7-4a01-91c9-5e327c44cc2f</categoryId>
+        <picture>https://ol.partners/Products/Photo/AEA32D1D-2FB9-4A63-B60D-21865B1168CF</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/2c165eb1-2c27-4de7-934a-7f4385dce32f/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-020-180x180 з поліестеру із вбудованими магнітами (Колір шавлієво-зелений) (AC3601)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3601</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="CR0056" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-cron-mars-777g-nut-kolir-khrom-cr0056</url>
@@ -10946,96 +10795,6 @@
         <param name="Колір">Латунний</param>
         <param name="Особливості">Робоче середовище - вода, пара, розчини гліколей (50%)</param>
       </offer>
-      <offer id="HB0750" available="false">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-bide/odnovazhilni-zmishuvachi-dlya-bide/zmishuvach-dlya-bide-haiba-luxor-002-kolir-khrom-hb0750</url>
-        <price>1420.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>e253cdc9-6036-4b65-83e4-515ad7832e77</categoryId>
-        <picture>https://ol.partners/Products/Photo/5D69131D-644B-4D20-94B4-88F26BB94943</picture>
-        <vendor>HAIBA</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Змішувач для біде HAIBA LUXOR 002 (Колір хром) (HB0750)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>HB0750</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Тип виливу">Литий</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Колір">Хром</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Діаметр картриджа (мм)">40</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Тип кріплення">Шпилька</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Торгова марка">HAIBA</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Вид виробу">Змішувачі для біде</param>
-        <param name="Модель">002</param>
-        <param name="Тип виробу">Змішувачі для біде</param>
-        <param name="Серія">LUXOR</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Довжина виливу (см)">5-10</param>
-        <param name="Висота змішувача (см)">10-15</param>
-      </offer>
-      <offer id="ZX2861" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/monokran/monokran-na-odnu-vodu-zerix-mono-018-zx2861</url>
-        <price>208.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>2d9c00b4-921b-4a96-8ab5-5fe828108e3d</categoryId>
-        <picture>https://ol.partners/Products/Photo/735E9E6F-8A8B-4CE9-A3A7-E473A0F0C26A</picture>
-        <vendor>ZERIX</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Монокран на одну воду Zerix Mono 018 (ZX2861)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>ZX2861</vendorCode>
-        <param name="Од. в упак.">100</param>
-        <param name="Об'єм ящ.">0.106</param>
-        <param name="Вага ящ.">17.5</param>
-        <param name="Загальна довжина (мм)">200</param>
-        <param name="Висота до виливу (мм)">150</param>
-        <param name="Висота змішувача (мм)">230</param>
-        <param name="Довжина виливу (мм)">160</param>
-        <param name="Довжина виливу (см)">16-20</param>
-        <param name="Модель">018</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Вид виробу">Монокрани для умивальника</param>
-        <param name="Серія">MONO</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Торгова марка">ZERIX</param>
-        <param name="Тип виробу">Монокрани</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Матеріал виробу">ABS-пластик</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Тип керування">Поворотні</param>
-        <param name="Тип кріплення">Гайка</param>
-        <param name="Комплектація">Кріпильний елемент, гумові прокладки</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Колір">Хром</param>
-      </offer>
       <offer id="HB0944" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/dvokhventilni-zmishuvachi-dlya-umivalnika/zmishuvach-dlya-umivalnika-haiba-dominox-161-rubber-kolir-khrom-hb0944</url>
         <price>1844.00</price>
@@ -11087,6 +10846,96 @@
         <param name="Висота змішувача (мм)">210</param>
         <param name="Висота змішувача (см)">21-25</param>
         <param name="Висота до виливу (мм)">120</param>
+      </offer>
+      <offer id="ZX2861" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/monokran/monokran-na-odnu-vodu-zerix-mono-018-zx2861</url>
+        <price>208.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>2d9c00b4-921b-4a96-8ab5-5fe828108e3d</categoryId>
+        <picture>https://ol.partners/Products/Photo/735E9E6F-8A8B-4CE9-A3A7-E473A0F0C26A</picture>
+        <vendor>ZERIX</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Монокран на одну воду Zerix Mono 018 (ZX2861)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>ZX2861</vendorCode>
+        <param name="Од. в упак.">100</param>
+        <param name="Об'єм ящ.">0.106</param>
+        <param name="Вага ящ.">17.5</param>
+        <param name="Загальна довжина (мм)">200</param>
+        <param name="Висота до виливу (мм)">150</param>
+        <param name="Висота змішувача (мм)">230</param>
+        <param name="Довжина виливу (мм)">160</param>
+        <param name="Довжина виливу (см)">16-20</param>
+        <param name="Модель">018</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Вид виробу">Монокрани для умивальника</param>
+        <param name="Серія">MONO</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Торгова марка">ZERIX</param>
+        <param name="Тип виробу">Монокрани</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Матеріал виробу">ABS-пластик</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Тип керування">Поворотні</param>
+        <param name="Тип кріплення">Гайка</param>
+        <param name="Комплектація">Кріпильний елемент, гумові прокладки</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Колір">Хром</param>
+      </offer>
+      <offer id="HB0750" available="false">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-bide/odnovazhilni-zmishuvachi-dlya-bide/zmishuvach-dlya-bide-haiba-luxor-002-kolir-khrom-hb0750</url>
+        <price>1420.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>e253cdc9-6036-4b65-83e4-515ad7832e77</categoryId>
+        <picture>https://ol.partners/Products/Photo/5D69131D-644B-4D20-94B4-88F26BB94943</picture>
+        <vendor>HAIBA</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Змішувач для біде HAIBA LUXOR 002 (Колір хром) (HB0750)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>HB0750</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Тип виливу">Литий</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Колір">Хром</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Діаметр картриджа (мм)">40</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Тип кріплення">Шпилька</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Торгова марка">HAIBA</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Вид виробу">Змішувачі для біде</param>
+        <param name="Модель">002</param>
+        <param name="Тип виробу">Змішувачі для біде</param>
+        <param name="Серія">LUXOR</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Довжина виливу (см)">5-10</param>
+        <param name="Висота змішувача (см)">10-15</param>
       </offer>
       <offer id="CR0075" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-dlya-kukhni-nastinni/zmishuvach-dlya-kukhni-cron-smes-361g-kolir-khrom-cr0075</url>
@@ -21361,6 +21210,42 @@
         <param name="Колір">Хром</param>
         <param name="Матеріал">Латунь</param>
       </offer>
+      <offer id="37095000" available="false">
+        <url>https://ol.partners/products/instalyatsii-ta-klavishi/sistemi-instalyatsii/napovnyuyuchiy-klapan-grohe-dallyfvent-37095000</url>
+        <price>2052.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>523338ac-f6f0-4732-bbe0-cf84c7ee22d2</categoryId>
+        <picture>https://ol.partners/Products/Photo/E8B13B6D-CC5B-4A0A-9D7D-96DCC8BAD123</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/363f0e54-9fd4-49b5-8883-a4c717e096ac/image_01.jpg</picture>
+        <vendor>GROHE</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Наповнюючий клапан Grohe Dally-Fvent (37095000)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>37095000</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Вид виробу">Арматура наповнювальна для підлогового унітазу</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Країна виробник">Німеччина</param>
+        <param name="Серія">37095000</param>
+        <param name="Тип виробу">Зливна арматура</param>
+        <param name="Торгова марка">GROHE</param>
+        <param name="Тип монтажу">У бачок інсталяції</param>
+        <param name="Призначення">Для унітазу</param>
+        <param name="Матеріал кріплення">Латунне різблення</param>
+        <param name="Підключення">Бокове</param>
+        <param name="Керування">Пневматичне</param>
+        <param name="Максимальна температура води (°C)">95</param>
+        <param name="Матеріал">Поліпропілен</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Особливості">Максимальне зменшення довжини – 100 мм. Максимальний тиск – 5 бар. Без адаптера для підключення труби. Зменшення довжини (максимально): 100 мм.</param>
+        <param name="Комплектація">Наповнювальний механізм</param>
+        <param name="Колір">Білий</param>
+        <param name="Розміри виробу (ВхШхГ)">240х175х75</param>
+        <param name="Діаметр підключення (дюйм)">3/8</param>
+      </offer>
       <offer id="MI8200" available="true">
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-dlya-vanni-mixxus-sv03a-1-12-pryamotochniy-z-plastikovim-vipuskom-ta-perelivom-mi8200</url>
         <price>246.00</price>
@@ -21403,41 +21288,37 @@
         <param name="Комплектація">Сифон, гнучка труба 40х40/50 для підключення до каналізації, полімерна сітка</param>
         <param name="Колір">Білий</param>
       </offer>
-      <offer id="37095000" available="false">
-        <url>https://ol.partners/products/instalyatsii-ta-klavishi/sistemi-instalyatsii/napovnyuyuchiy-klapan-grohe-dallyfvent-37095000</url>
-        <price>2052.00</price>
+      <offer id="28361000" available="false">
+        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/trimachi-dlya-dushovoi-liyki/dushoviy-kronshteyn-grohe-rsh-380-mm-28361000</url>
+        <price>4944.00</price>
         <currencyId>UAH</currencyId>
-        <categoryId>523338ac-f6f0-4732-bbe0-cf84c7ee22d2</categoryId>
-        <picture>https://ol.partners/Products/Photo/E8B13B6D-CC5B-4A0A-9D7D-96DCC8BAD123</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/363f0e54-9fd4-49b5-8883-a4c717e096ac/image_01.jpg</picture>
+        <categoryId>f28c263a-1ad1-423d-a375-58a1b7559520</categoryId>
+        <picture>https://ol.partners/Products/Photo/B251CCCC-7EFB-463D-9C8E-08A4DCF28966</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/80d2aa12-1d76-45b0-8e60-727d17188307/image_01.jpg</picture>
         <vendor>GROHE</vendor>
         <stock_quantity>0</stock_quantity>
         <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Наповнюючий клапан Grohe Dally-Fvent (37095000)</name>
+        <name>Душовий кронштейн Grohe RSH, 380 мм (28361000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>37095000</vendorCode>
+        <vendorCode>28361000</vendorCode>
         <param name="Од. в упак.">1</param>
         <param name="Об'єм ящ.">0</param>
         <param name="Вага ящ.">0</param>
-        <param name="Вид виробу">Арматура наповнювальна для підлогового унітазу</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Країна виробник">Німеччина</param>
-        <param name="Серія">37095000</param>
-        <param name="Тип виробу">Зливна арматура</param>
+        <param name="Матеріал виробу">Нержавіюча сталь</param>
+        <param name="Додаткові характеристики">Підходить для всіх верхніх душів Rainshower, крім Rainshower 400 мм</param>
+        <param name="Комплектація">Декоративна розетка</param>
+        <param name="Особливості">Підходить для всіх верхніх душів Rainshower, крім Rainshower 400 mm</param>
         <param name="Торгова марка">GROHE</param>
-        <param name="Тип монтажу">У бачок інсталяції</param>
-        <param name="Призначення">Для унітазу</param>
-        <param name="Матеріал кріплення">Латунне різблення</param>
-        <param name="Підключення">Бокове</param>
-        <param name="Керування">Пневматичне</param>
-        <param name="Максимальна температура води (°C)">95</param>
-        <param name="Матеріал">Поліпропілен</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Особливості">Максимальне зменшення довжини – 100 мм. Максимальний тиск – 5 бар. Без адаптера для підключення труби. Зменшення довжини (максимально): 100 мм.</param>
-        <param name="Комплектація">Наповнювальний механізм</param>
-        <param name="Колір">Білий</param>
-        <param name="Розміри виробу (ВхШхГ)">240х175х75</param>
-        <param name="Діаметр підключення (дюйм)">3/8</param>
+        <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
+        <param name="Країна виробник">Німеччина</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Призначення">Для душа</param>
+        <param name="Вид виробу">Кронштейни для лійки</param>
+        <param name="Серія">RAINSHOWER</param>
+        <param name="Колір">Хром</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="З'єднувальний діаметр (дюйм)">1/2</param>
       </offer>
       <offer id="MI8221" available="true">
         <url>https://ol.partners/products/miyki-dlya-kukhni/integrovani-miyki/miyka-z-nerzh-stali-mixxus-mh6050-micro-decor-graphite-3008-kolir-grafit-mi8221</url>
@@ -21478,38 +21359,6 @@
         <param name="Серія">MH6050</param>
         <param name="Торгова марка">MIXXUS</param>
         <param name="Комплектація">Мийка, сифон, кріплення</param>
-      </offer>
-      <offer id="28361000" available="false">
-        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/trimachi-dlya-dushovoi-liyki/dushoviy-kronshteyn-grohe-rsh-380-mm-28361000</url>
-        <price>4944.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>f28c263a-1ad1-423d-a375-58a1b7559520</categoryId>
-        <picture>https://ol.partners/Products/Photo/B251CCCC-7EFB-463D-9C8E-08A4DCF28966</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/80d2aa12-1d76-45b0-8e60-727d17188307/image_01.jpg</picture>
-        <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Душовий кронштейн Grohe RSH, 380 мм (28361000)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>28361000</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Матеріал виробу">Нержавіюча сталь</param>
-        <param name="Додаткові характеристики">Підходить для всіх верхніх душів Rainshower, крім Rainshower 400 мм</param>
-        <param name="Комплектація">Декоративна розетка</param>
-        <param name="Особливості">Підходить для всіх верхніх душів Rainshower, крім Rainshower 400 mm</param>
-        <param name="Торгова марка">GROHE</param>
-        <param name="Тип виробу">Комплектуючі для змішувачів</param>
-        <param name="Група товару">Комплектуючі для змішувачів</param>
-        <param name="Країна виробник">Німеччина</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Призначення">Для душа</param>
-        <param name="Вид виробу">Кронштейни для лійки</param>
-        <param name="Серія">RAINSHOWER</param>
-        <param name="Колір">Хром</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="З'єднувальний діаметр (дюйм)">1/2</param>
       </offer>
       <offer id="HB0917" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-zi-zmishuvachem-haiba-kubus-003j-kolir-khrom-hb0917</url>
@@ -25049,6 +24898,24 @@
         <param name="Об'єм ящ.">0.04</param>
         <param name="Вага ящ.">29.9</param>
         <param name="Торгова марка">KOER</param>
+      </offer>
+      <offer id="AC3602" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct021180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-chervoniy-ac3602</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>d217f005-58f7-4a01-91c9-5e327c44cc2f</categoryId>
+        <picture>https://ol.partners/Products/Photo/029D7891-9B02-40D8-9731-5519DAF794B2</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/30dc99aa-f998-4130-a697-5c003a7f9022/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-021-180x180 з поліестеру із вбудованими магнітами (Колір червоний) (AC3602)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3602</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="ZX0429" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-zerix-lun7-181-zx0429</url>
@@ -42324,6 +42191,34 @@
         <param name="Розташування (орієнтація)">Конфігурація, ліва і права змінна установка</param>
         <param name="Колір вітража">Прозорий</param>
       </offer>
+      <offer id="CH0161" available="true">
+        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/ruchki-dlya-zmishuvachiv/ruchki-dlya-zmishuvacha-z-kran-buksami-para-ep-smes-ch0161</url>
+        <price>538.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>b903a3ba-04b1-4d57-a7e8-cf662f108909</categoryId>
+        <picture>https://ol.partners/Products/Photo/B8E52F40-8440-4FE1-B73B-BF693E7F3CF5</picture>
+        <vendor>EUROPRODUCT</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Ручки для змішувача з кран буксами (пара) EP Smes (CH0161)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>CH0161</vendorCode>
+        <param name="Од. в упак.">80</param>
+        <param name="Об'єм ящ.">0.032</param>
+        <param name="Вага ящ.">33.1</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
+        <param name="Вид виробу">Ручки для змішувачів</param>
+        <param name="Торгова марка">EUROPRODUCT</param>
+        <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Картридж чи кран букса">Кран букса</param>
+        <param name="Розмір кран букси (дюйм)">1/2</param>
+        <param name="Тип кран букси">Керамічна на пів оберту (180°)</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Колір">Хром</param>
+        <param name="Покриття">З покриттям</param>
+      </offer>
       <offer id="HB0339" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-bide/dvovazhilni-zmishuvachi-dlya-bide/zmishuvach-dlya-bide-haiba-oxford-002-kolir-khrom-hb0339</url>
         <price>1648.00</price>
@@ -42378,34 +42273,6 @@
         <param name="Висота до виливу (мм)">80</param>
         <param name="Висота змішувача (см)">10-15</param>
         <param name="Висота змішувача (мм)">110</param>
-      </offer>
-      <offer id="CH0161" available="true">
-        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/ruchki-dlya-zmishuvachiv/ruchki-dlya-zmishuvacha-z-kran-buksami-para-ep-smes-ch0161</url>
-        <price>538.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>b903a3ba-04b1-4d57-a7e8-cf662f108909</categoryId>
-        <picture>https://ol.partners/Products/Photo/B8E52F40-8440-4FE1-B73B-BF693E7F3CF5</picture>
-        <vendor>EUROPRODUCT</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Ручки для змішувача з кран буксами (пара) EP Smes (CH0161)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>CH0161</vendorCode>
-        <param name="Од. в упак.">80</param>
-        <param name="Об'єм ящ.">0.032</param>
-        <param name="Вага ящ.">33.1</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Група товару">Комплектуючі для змішувачів</param>
-        <param name="Вид виробу">Ручки для змішувачів</param>
-        <param name="Торгова марка">EUROPRODUCT</param>
-        <param name="Тип виробу">Комплектуючі для змішувачів</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Картридж чи кран букса">Кран букса</param>
-        <param name="Розмір кран букси (дюйм)">1/2</param>
-        <param name="Тип кран букси">Керамічна на пів оберту (180°)</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Колір">Хром</param>
-        <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="ZX4844" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-zerix-jax001-z-nerzh-stali-sus304-zx4844</url>
@@ -66662,7 +66529,7 @@
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-dlya-umivalnika-mixxus-su31b-1-14x32-bez-vipusku-z-pryamoyu-trubkoyu-ta-vidvodom-dlya-pralnoi-mashini-324050-mi8523</url>
         <price>223.00</price>
         <currencyId>UAH</currencyId>
-        <categoryId>f75a5de2-f7e8-49c2-a6c8-28282e2497fe</categoryId>
+        <categoryId>40ba7f51-6add-418e-b30c-b61a5e4b699e</categoryId>
         <picture>https://ol.partners/Products/Photo/4E975559-9119-4141-9FF9-20890FB05006</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/079a3fa6-48f2-4ffd-89f7-3cbbc4163a28/image_01.jpg</picture>
         <vendor>MIXXUS</vendor>
@@ -77703,7 +77570,7 @@
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-dlya-umivalnika-mixxus-su22-1-14x32-z-pryamoyu-trubkoyu-ta-clickclack-mi8519</url>
         <price>392.00</price>
         <currencyId>UAH</currencyId>
-        <categoryId>f75a5de2-f7e8-49c2-a6c8-28282e2497fe</categoryId>
+        <categoryId>40ba7f51-6add-418e-b30c-b61a5e4b699e</categoryId>
         <picture>https://ol.partners/Products/Photo/63A16CAB-98C0-4BC7-B0E4-3D64A191CF96</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/75b5ea64-4370-47ce-b0f3-e419e7b00694/image_01.jpg</picture>
         <vendor>MIXXUS</vendor>
@@ -84011,6 +83878,57 @@
         <param name="Щільність сталі (г/см3)">8,00</param>
         <param name="Розміри (мм)">35x35</param>
       </offer>
+      <offer id="CH0280" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-na-kukhnyu-champion-sus011-ch0280</url>
+        <price>664.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>55782ae8-eebc-4ed9-8c24-5e7f7f6add9c</categoryId>
+        <picture>https://ol.partners/Products/Photo/A1416FA1-3140-4FF6-8192-5D472CAE0BF0</picture>
+        <vendor>CHAMPION</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач на кухню Champion SUS-011 (CH0280)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>CH0280</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.053</param>
+        <param name="Вага ящ.">14.5</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Тип кріплення">Гайка</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Тип виробу">Змішувачі для кухні</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Вид виробу">Змішувачі для кухні високі</param>
+        <param name="Торгова марка">CHAMPION</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Модель">11</param>
+        <param name="Серія">SUS</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Колір">Нержавіюча сталь</param>
+        <param name="Покриття">Без покриття</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Висота змішувача (мм)">340</param>
+        <param name="Висота до виливу (мм)">240</param>
+        <param name="Довжина виливу (мм)">180</param>
+        <param name="Довжина виливу (см)">16-20</param>
+        <param name="Висота змішувача (см)">31-35</param>
+        <param name="Загальна довжина (мм)">210</param>
+        <param name="Гарантія на деталі змішувача (міс)">6</param>
+        <param name="Гарантія на корпус змішувача (міс)">24</param>
+        <param name="Комплектація">Гнучка підводка, аератор, кріпильний елемент</param>
+      </offer>
       <offer id="HB0248" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-haiba-mars-004-kolir-khrom-hb0248</url>
         <price>1222.00</price>
@@ -84179,57 +84097,6 @@
         <param name="Покриття">З покриттям</param>
         <param name="Тип виливу">Поворотний</param>
         <param name="Колір">Хром</param>
-      </offer>
-      <offer id="CH0280" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-na-kukhnyu-champion-sus011-ch0280</url>
-        <price>664.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>55782ae8-eebc-4ed9-8c24-5e7f7f6add9c</categoryId>
-        <picture>https://ol.partners/Products/Photo/A1416FA1-3140-4FF6-8192-5D472CAE0BF0</picture>
-        <vendor>CHAMPION</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач на кухню Champion SUS-011 (CH0280)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>CH0280</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.053</param>
-        <param name="Вага ящ.">14.5</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Тип кріплення">Гайка</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Тип виробу">Змішувачі для кухні</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Вид виробу">Змішувачі для кухні високі</param>
-        <param name="Торгова марка">CHAMPION</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Модель">11</param>
-        <param name="Серія">SUS</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Колір">Нержавіюча сталь</param>
-        <param name="Покриття">Без покриття</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Висота змішувача (мм)">340</param>
-        <param name="Висота до виливу (мм)">240</param>
-        <param name="Довжина виливу (мм)">180</param>
-        <param name="Довжина виливу (см)">16-20</param>
-        <param name="Висота змішувача (см)">31-35</param>
-        <param name="Загальна довжина (мм)">210</param>
-        <param name="Гарантія на деталі змішувача (міс)">6</param>
-        <param name="Гарантія на корпус змішувача (міс)">24</param>
-        <param name="Комплектація">Гнучка підводка, аератор, кріпильний елемент</param>
       </offer>
       <offer id="28990000" available="false">
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-dlya-vanni-bez-komplektu-verkhnoi-montazhnoi-chastini-grohe-talentofill-napivavtomatichniy-z-perelivom-bez-revizii-kolir-khrom-1-12-28990000</url>
@@ -86585,59 +86452,6 @@
         <param name="Максимальна температура робочої рідини (°C)">95</param>
         <param name="Колір">Чорний</param>
       </offer>
-      <offer id="IB0052" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-z-visuvnim-vilivom-dlya-kukhni/zmishuvach-dlya-kukhni-z-visuvnoyu-liykoyu-ibergrif-roma-m14550-ib0052</url>
-        <price>2084.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>7fb7a429-164f-4884-8697-8d90e6a5b1a1</categoryId>
-        <picture>https://ol.partners/Products/Photo/282980DE-11ED-4692-ABF8-29806EBFF45F</picture>
-        <vendor>IBERGRIF</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для кухні з висувною лійкою Ibergrif Roma M14550 (IB0052)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>IB0052</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.06</param>
-        <param name="Вага ящ.">21</param>
-        <param name="Максимальна температура води (°C)">75</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Діаметр картриджа (мм)">40</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Тип кріплення">Шпилька</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Країна бренду">Іспанія</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Тип виробу">Змішувачі для кухні</param>
-        <param name="Модель">M14550</param>
-        <param name="Вид виробу">Змішувачі для кухні з висувною лійкою</param>
-        <param name="Торгова марка">IBERGRIF</param>
-        <param name="Серія">ROMA</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Колір">Хром</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Загальна довжина (мм)">240</param>
-        <param name="Висота до виливу (мм)">120</param>
-        <param name="Довжина виливу (см)">16-20</param>
-        <param name="Висота змішувача (мм)">180</param>
-        <param name="Довжина виливу (мм)">180</param>
-        <param name="Висота змішувача (см)">16-20</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Особливості">З висувною лійкою</param>
-        <param name="Комплектація">Гнучка підводка, аератор Neoperl з латунним кільцем, кріпильна шпилька</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-      </offer>
       <offer id="IB0069" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-na-kukhnyu-z-gnuchkim-silikonovim-vilivom/zmishuvach-dlya-kukhni-z-silikonovim-vilivom-ibergrif-m221123-ib0069</url>
         <price>1983.00</price>
@@ -86777,171 +86591,6 @@
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Шланг 150 см, ручна лійка 1 режим розміром 8х21 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
-      </offer>
-      <offer id="MI4753" available="false">
-        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/liyka-dlya-dushu-stelova-mixxus-sh06sus20x20cm-black-z-nerzh-stali-sus304-kolir-chorniy-mi4753</url>
-        <price>423.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>e50f8ef1-76e6-47a1-a6ed-f2cd9e356ffd</categoryId>
-        <picture>https://ol.partners/Products/Photo/528F2F04-9F97-406A-9F0C-EE9D3E3593B4</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/cfb6ffae-2f46-4b09-b98d-94f90c440160/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/cfb6ffae-2f46-4b09-b98d-94f90c440160/image_01.jpg</picture>
-        <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Лійка для душу стельова MIXXUS SH-06.SUS-20x20cm BLACK з нерж. сталі SUS304 (Колір чорний) (MI4753)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI4753</vendorCode>
-        <param name="Од. в упак.">60</param>
-        <param name="Об'єм ящ.">0.168</param>
-        <param name="Вага ящ.">28</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип лійки">Стельова</param>
-        <param name="Модель">SH-06</param>
-        <param name="Тип виробу">Комплектуючі для змішувачів</param>
-        <param name="Торгова марка">MIXXUS</param>
-        <param name="Група товару">Комплектуючі для змішувачів</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Вид виробу">Лійки для душу</param>
-        <param name="Кількість режимів струменя">1</param>
-        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
-        <param name="Особливості">Відстань до води 4 см</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Колір">Чорний матовий</param>
-        <param name="З'єднувальний діаметр (дюйм)">1/2</param>
-      </offer>
-      <offer id="40855000" available="false">
-        <url>https://ol.partners/products/aksesuari-dlya-vannoi/vidro-dlya-smittya/sistema-sortuvannya-smittya-grohe-30-sm-2-vidra-po-15-litriv-40855000</url>
-        <price>5346.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>edbf17eb-ba6d-457c-beff-07abfe943f49</categoryId>
-        <picture>https://ol.partners/Products/Photo/1E9F5D15-B3C1-42A3-BB0B-331CA7B6C7A0</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/345084ab-ab23-4c92-a2b8-af9dcf788bb4/image_01.jpg</picture>
-        <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Система сортування сміття Grohe 30 см, 2 відра по 15 літрів (40855000)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>40855000</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Наявність педалі">Ні</param>
-        <param name="Наявність кришки">Так</param>
-        <param name="Тип конструкції">Закрита</param>
-        <param name="Наявність внутрішнього баку">Ні</param>
-        <param name="Об'єм (л)">15,00</param>
-        <param name="Глибина (мм)">255</param>
-        <param name="Ширина (мм)">450</param>
-        <param name="Висота (мм)">410</param>
-        <param name="Розміри виробу (ВхШхГ)">410х450х255</param>
-        <param name="Країна виробник">Німеччина</param>
-        <param name="Тип монтажу">Підлоговий</param>
-        <param name="Вид виробу">Відро для сміття без плавного закриття</param>
-        <param name="Торгова марка">GROHE</param>
-        <param name="Призначення">Для сміття</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Тип виробу">Відра для сміття</param>
-        <param name="Додаткові характеристики">Ширина секції: від 300 мм. Тип установки: на дно секції, за дверима. Висунення: повне, телескопічний ручний механізм</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Комплектація">2 відра по 15 л</param>
-      </offer>
-      <offer id="RAD123" available="false">
-        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/staleviy-radiator-koer-33x500x1100s-3050-vt-473-kg-bokove-pidklyuchennya-rad123</url>
-        <price>10076.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>97bdcc64-5064-4686-b821-5ce64b5a73e3</categoryId>
-        <picture>https://ol.partners/Products/Photo/629F0F47-ED6C-484A-9FEE-81C340ECF423</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/15735d79-b9bb-424c-a5ab-4114d50617bb/image_02_400-600_0.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/15735d79-b9bb-424c-a5ab-4114d50617bb/image_01_400-600_0.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/15735d79-b9bb-424c-a5ab-4114d50617bb/image_04_400-600_0.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/15735d79-b9bb-424c-a5ab-4114d50617bb/image_03_RAD123.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/15735d79-b9bb-424c-a5ab-4114d50617bb/image_05_400-600_0.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Сталевий радіатор KOER 33x500x1100S (3050 Вт, 47,3 кг, бокове підключення) (RAD123)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>RAD123</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0.092</param>
-        <param name="Вага ящ.">42.6</param>
-        <param name="Тип виробу">Сталеві радіатори</param>
-        <param name="Модель">33х500х1100.S</param>
-        <param name="Тип (Клас)">33</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Об'єм (л)">8,91</param>
-        <param name="Висота (мм)">500</param>
-        <param name="Міжосьова відстань (мм)">449</param>
-        <param name="Довжина (мм)">1100</param>
-        <param name="Вага (кг)">47,30</param>
-        <param name="Тиск (бар)">10,00</param>
-        <param name="Теплоносій">Вода та незамерзаючі рідини</param>
-        <param name="Вміст кисню (мкг/л)">&lt;20</param>
-        <param name="Максимальний робочий тиск (атм)">10</param>
-        <param name="Вміст зважених речовин (мг/л)">&lt;20</param>
-        <param name="Тип різби">Внутрішня</param>
-        <param name="Підключення">Бокове</param>
-        <param name="pH теплоносія">8-9,5</param>
-        <param name="Жорсткість води (мг-екв/л)">&lt;20</param>
-        <param name="Тепловіддача (Вт)">3050</param>
-        <param name="Матеріал">Сталь</param>
-        <param name="Упаковка">Термоусаджувальна плівка і фірмова упаковка</param>
-        <param name="Комплектація">2 кронштейна для кріплення, відведення повітря (кран Маєвського), заглушка, 4 шурупа з дюбелем, 4 пластикових фіксатора-прокладки</param>
-        <param name="Гарантійний період (міс)">120</param>
-        <param name="Колір">Білий (RAL 9016)</param>
-      </offer>
-      <offer id="CH6510" available="true">
-        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-armata-bct009j-black-zi-zmishuvachem-z-knopkovim-peremikachem-4-rezhimi-ch6510</url>
-        <price>3464.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>08a2853b-bab7-409e-be3f-b8ff2da74b57</categoryId>
-        <picture>https://ol.partners/Products/Photo/09DF7E66-083E-4F32-962D-09F8335B35C1</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_09.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_07.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_08.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_05.jpg</picture>
-        <vendor>ARMATA</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Душова колона Armata BCT-009-J Black зі змішувачем з кнопковим перемикачем, 4 режими (CH6510)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>CH6510</vendorCode>
-        <param name="Од. в упак.">6</param>
-        <param name="Об'єм ящ.">0.171</param>
-        <param name="Вага ящ.">20.2</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Матеріал виробу">Алюміній</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Міжосьова відстань кріплень (мм)">690</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Тип керування">Кнопкові</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка 1 режим, лійка для стель, чашки, ексцентрики, гумові прокладки, шланг для гігієнічного душу 30 см (у спокої), гігієнічна лійка 15 см</param>
-        <param name="Особливості">Розміри ручної лійки: 9,5х26 см. Розміри стельової лійки: 17,5х27 см. Мінімальна висота 70 см. Максимальна висота 110 см.</param>
-        <param name="Гарантія на деталі змішувача (міс)">1</param>
-        <param name="Гарантія на корпус змішувача (міс)">12</param>
-        <param name="Максимальна висота (см)">110</param>
-        <param name="Довжина виливу (мм)">10</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Серія">BCT</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Тип виробу">Душові колони</param>
-        <param name="Торгова марка">ARMATA</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Вид виробу">Душові колони на 4 режими</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Колір">Чорний матовий</param>
       </offer>
       <offer id="MI6250" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-relax-009-euro-kolir-khrom-mi6250</url>
@@ -87138,344 +86787,6 @@
         <param name="Матеріал">Поліпропілен</param>
         <param name="Тип з'єднання">Пайка</param>
       </offer>
-      <offer id="HB0083" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-haiba-dominox-273-satin-kolir-satin-hb0083</url>
-        <price>1307.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>55782ae8-eebc-4ed9-8c24-5e7f7f6add9c</categoryId>
-        <picture>https://ol.partners/Products/Photo/10D921D1-1D39-41A7-B643-C49F3C876C1C</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/7b6679e1-23b6-4e76-8715-fc2efdbe5842/image_04.jpg</picture>
-        <vendor>HAIBA</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
-        <name>Змішувач для кухні HAIBA DOMINOX 273 SATIN (Колір сатин) (HB0083)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>HB0083</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.036</param>
-        <param name="Вага ящ.">12.65</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Тип кріплення">Шпилька</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Тип кран букси">Керамічна на пів оберту (180°)</param>
-        <param name="Розмір кран букси (дюйм)">1/2</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Тип керування">Двохвентильні</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Картридж чи кран букса">Кран букса</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Вид виробу">Змішувачі для кухні високі</param>
-        <param name="Торгова марка">HAIBA</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Модель">273</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Серія">DOMINOX</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Тип виробу">Змішувачі для кухні</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Колір">Сатин</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Висота змішувача (см)">26-30</param>
-        <param name="Висота до виливу (мм)">210</param>
-        <param name="Довжина виливу (мм)">220</param>
-        <param name="Загальна довжина (мм)">270</param>
-        <param name="Довжина виливу (см)">21-25</param>
-        <param name="Висота змішувача (мм)">260</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Аератор Neoperl, гнучка підводка з нержавіючої сталі, кріпильна шпилька</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-      </offer>
-      <offer id="RO0083" available="true">
-        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-roho-r200125-1-14-ro0083</url>
-        <price>1011.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>f29182bf-eff0-403c-b666-edb86fc760bb</categoryId>
-        <picture>https://ol.partners/Products/Photo/7781255F-E021-4312-ADFB-48F090B31D37</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/80ad362b-d110-4827-8e06-84b894137e25/image_04_sharkran.jpg</picture>
-        <vendor>ROHO</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Кран кульовий Roho R200-125 - 1 1/4" (RO0083)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>RO0083</vendorCode>
-        <param name="Од. в упак.">24</param>
-        <param name="Об'єм ящ.">0.02</param>
-        <param name="Вага ящ.">15.408</param>
-        <param name="Матеріал кульового затвора">Латунь</param>
-        <param name="Шар">Латунний</param>
-        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
-        <param name="Максимальний робочий тиск (бар)">32</param>
-        <param name="Тип з'єднання">Внутрішня-внутрішня</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Робоче середовище">Вода</param>
-        <param name="Торгова марка">ROHO</param>
-        <param name="Тип">Прямий</param>
-        <param name="Вид виробу">Кран кульовий для води</param>
-        <param name="Тип виробу">Крани кульові</param>
-        <param name="Країна бренду">Італія</param>
-        <param name="Країна виробник">Італія</param>
-        <param name="Призначення">Перекриття потоку в системах водопостачання та опалення</param>
-        <param name="Модель">R200-125</param>
-        <param name="H (мм)">64,00</param>
-        <param name="G (дюйм)">1 1/4</param>
-        <param name="F (мм)">17</param>
-        <param name="Діаметр підключення (дюйм)">1 1/4</param>
-        <param name="C (мм)">80,00</param>
-        <param name="Колір ручки / метелика">Червоний</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Покриття">Нікель</param>
-        <param name="Тип ручки">Важіль</param>
-        <param name="Гарантійний період (міс)">24</param>
-        <param name="Максимальна температура робочої рідини (°C)">150</param>
-      </offer>
-      <offer id="CR0176" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-cron-mars-009-euro-kolir-khrom-cr0176</url>
-        <price>1667.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>24d317c0-5084-463f-84c1-67f9a35850ce</categoryId>
-        <picture>https://ol.partners/Products/Photo/0BB535CA-477D-44E6-A0ED-AAE8446F6775</picture>
-        <vendor>CRON</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для ванни CRON MARS 009 EURO (Колір хром) (CR0176)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>CR0176</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.06</param>
-        <param name="Вага ящ.">22.15</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Матеріал виробу">Цинковий сплав</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Тип перемикання на душ">Вбудований перемикач EURO</param>
-        <param name="Діаметр картриджа (мм)">40</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Колір">Хром</param>
-        <param name="Тип виливу">Литий</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Довжина виливу (мм)">120</param>
-        <param name="Довжина виливу (см)">11-15</param>
-        <param name="Загальна довжина (мм)">200</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Торгова марка">CRON</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Модель">009</param>
-        <param name="Тип виробу">Змішувачі для ванни</param>
-        <param name="Серія">MARS</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
-        <param name="Комплектація">Шланг 150 см, лійка, чашки, ексцентрики, гумові прокладки, настінний тримач для лійки</param>
-        <param name="Гарантія на корпус змішувача (міс)">36</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-      </offer>
-      <offer id="NF2968" available="true">
-        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-mini/kran-mini-gg-12nf410-nolf-nf2968</url>
-        <price>129.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1a1039c1-c24c-4cda-b42c-fd269459f182</categoryId>
-        <picture>https://ol.partners/Products/Photo/D1BA52D4-0ACB-430A-80A4-BF7704F0EBEE</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b3292e53-459b-4c88-986e-7c76440d1b0e/image_03_NF2968.jpg</picture>
-        <vendor>NOLF</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Кран "міні" ГГ 1/2"(NF.410) Nolf (NF2968)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>NF2968</vendorCode>
-        <param name="Од. в упак.">160</param>
-        <param name="Об'єм ящ.">0.018</param>
-        <param name="Вага ящ.">18</param>
-        <param name="Тип виробу">Крани кульові</param>
-        <param name="Вид виробу">Кран міні</param>
-        <param name="Тип">Прямий</param>
-        <param name="Торгова марка">NOLF</param>
-        <param name="Призначення">Перекриття потоку в системах водопостачання</param>
-        <param name="Модель">NF.410</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Робоче середовище">Вода</param>
-        <param name="Тип з'єднання">Внутрішня-внутрішня</param>
-        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
-        <param name="Матеріал кульового затвора">Латунь</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Максимальний робочий тиск (бар)">40</param>
-        <param name="A (мм)">42,00</param>
-        <param name="B (мм)">28,00</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
-        <param name="Вага (г)">108,00</param>
-        <param name="Діаметр (мм)">15</param>
-        <param name="C (мм)">32,00</param>
-        <param name="Колір ручки / метелика">Червоний</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Тип ручки">Метелик</param>
-        <param name="Гарантійний період (міс)">12</param>
-      </offer>
-      <offer id="MI0575" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-premium-tiger-555-nut-white-kolir-biliy-mi0575</url>
-        <price>1383.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>2f9e3fef-d7eb-4e20-bff8-96544e5f9157</categoryId>
-        <picture>https://ol.partners/Products/Photo/DA87DDD7-9F06-40D5-AE52-E015D11A8215</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/0dd17dcb-39f2-4c6a-8faa-c34999edc963/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/0dd17dcb-39f2-4c6a-8faa-c34999edc963/image_02.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для кухні MIXXUS PREMIUM TIGER 555 NUT WHITE (Колір білий) (MI0575)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI0575</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.022</param>
-        <param name="Вага ящ.">11.3</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Гнучка підводка, аератор, кріпильна гайка, кольорові накладки на ручки</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Колір">Білий матовий</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Довжина виливу (см)">16-20</param>
-        <param name="Висота змішувача (см)">16-20</param>
-        <param name="Довжина виливу (мм)">180</param>
-        <param name="Висота до виливу (мм)">140</param>
-        <param name="Висота змішувача (мм)">160</param>
-        <param name="Загальна довжина (мм)">220</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Модель">555</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Тип виробу">Змішувачі для кухні</param>
-        <param name="Серія">TIGER</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Вид виробу">Змішувачі для кухні низькі</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Тип кріплення">Гайка</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-      </offer>
-      <offer id="HB0163" available="false">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-haiba-hans-011-mc-kolir-pid-granit-hb0163</url>
-        <price>2563.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>55782ae8-eebc-4ed9-8c24-5e7f7f6add9c</categoryId>
-        <picture>https://ol.partners/Products/Photo/6F79B6C7-EA07-443B-9BD7-6A080CF4404C</picture>
-        <vendor>HAIBA</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Змішувач для кухні HAIBA HANS 011 MC (Колір під граніт) (HB0163)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>HB0163</vendorCode>
-        <param name="Од. в упак.">8</param>
-        <param name="Об'єм ящ.">0.068</param>
-        <param name="Вага ящ.">17.1</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Тип кріплення">Шпилька</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Колір">Під граніт</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Висота змішувача (мм)">345</param>
-        <param name="Довжина виливу (мм)">190</param>
-        <param name="Висота до виливу (мм)">255</param>
-        <param name="Довжина виливу (см)">16-20</param>
-        <param name="Висота змішувача (см)">31-35</param>
-        <param name="Загальна довжина (мм)">210</param>
-        <param name="Торгова марка">HAIBA</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Серія">HANS</param>
-        <param name="Тип виробу">Змішувачі для кухні</param>
-        <param name="Модель">011</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Вид виробу">Змішувачі для кухні високі</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Комплектація">Гнучка підводка, аератор, кріпильний елемент</param>
-      </offer>
-      <offer id="CH6201" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-champion-sus001a-black-nerzh-stal-ch6201</url>
-        <price>605.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>7bd5f9e6-540a-4542-b449-789ef0743d5f</categoryId>
-        <picture>https://ol.partners/Products/Photo/405A339E-D605-4A5D-8B0C-C85947011E3F</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b5e33651-2f01-4bd2-86c5-e483b4a9685a/CH6201-CHAMPION-SUS-001-A-BLACK-3.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b5e33651-2f01-4bd2-86c5-e483b4a9685a/CH6201-CHAMPION-SUS-001-A-BLACK-2.jpg</picture>
-        <vendor>CHAMPION</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для умивальника Champion SUS-001-A Black (нерж. сталь) (CH6201)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>CH6201</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.028</param>
-        <param name="Вага ящ.">9</param>
-        <param name="Колір">Чорний матовий</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Тип виробу">Змішувачі для умивальника</param>
-        <param name="Вид виробу">Змішувачі для умивальника низькі</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Торгова марка">CHAMPION</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Модель">001-A</param>
-        <param name="Серія">SUS</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Загальна довжина (мм)">145</param>
-        <param name="Висота змішувача (см)">16-20</param>
-        <param name="Висота змішувача (мм)">165</param>
-        <param name="Висота до виливу (мм)">90</param>
-        <param name="Довжина виливу (мм)">115</param>
-        <param name="Довжина виливу (см)">11-15</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Матеріал виробу">Нержавіюча сталь</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Тип кріплення">Гайка</param>
-        <param name="Гарантія на корпус змішувача (міс)">24</param>
-        <param name="Гарантія на деталі змішувача (міс)">6</param>
-      </offer>
       <offer id="ZX1616" available="true">
         <url>https://ol.partners/products/miyki-dlya-kukhni/nakladni-miyki/kukhonna-miyka-nakladna-zerixz8060l06160e-satin-zx1616</url>
         <price>1451.00</price>
@@ -87511,61 +86822,6 @@
         <param name="Структура поверхні мийки">Без структури</param>
         <param name="Виконання">Універсальна</param>
         <param name="Комплектація">Мийка, сифон</param>
-      </offer>
-      <offer id="MI8260" available="true">
-        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-zi-zmishuvachem-mixxus-premium-ares-009j-mi8260</url>
-        <price>7104.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>0dec7455-3432-4b94-a66b-26780147f5e8</categoryId>
-        <picture>https://ol.partners/Products/Photo/0FE915B3-D2C9-4499-ADB1-960ED069B02E</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_08.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_07.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
-        <name>Душова колона зі змішувачем MIXXUS PREMIUM ARES 009-J (MI8260)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI8260</vendorCode>
-        <param name="Од. в упак.">4</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Міжосьова відстань кріплень (мм)">705</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Серія">ARES</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Модель">009-J</param>
-        <param name="Вид виробу">Душові колони на 3 режими</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Тип виробу">Душові колони</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Вилив">Короткий вилив</param>
-        <param name="Колір">Хром</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Особливості">Розміри ручної лійки: 26х11 см. Розміри стельової лійки: 20,5х30,5 см. Максимальна висота 139 см. Мінімальна 82,5 см.</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Загальна довжина (мм)">420</param>
-        <param name="Довжина виливу (мм)">120</param>
-        <param name="Максимальна висота (см)">139</param>
       </offer>
       <offer id="MI0599" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-missouri-55515cm-nut-black-kolir-chorniy-mi0599</url>
@@ -99497,7 +98753,6 @@
         <param name="Тип виробу">Крани для пісуару</param>
         <param name="Серія">UFV</param>
         <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Керування">Механічне</param>
         <param name="Мінімальний тиск (бар)">0,50</param>
         <param name="Мінімальна температура води (°C)">5</param>
         <param name="Робочий тиск (бар)">1-5</param>
@@ -102641,7 +101896,6 @@
         <param name="Матеріал виробу">Цинковий сплав</param>
         <param name="Робочий тиск (бар)">1-5</param>
         <param name="Тип керування">Нажимні (порційні)</param>
-        <param name="Керування">Механічне</param>
         <param name="Модель">02</param>
         <param name="Тип монтажу">Настінні</param>
         <param name="Країна виробник">Китай</param>
@@ -107160,6 +106414,24 @@
         <param name="Матеріал">Латунь</param>
         <param name="Колір">Сталевий</param>
       </offer>
+      <offer id="AC3604" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct023180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-yaskravosribniy-ac3604</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>d217f005-58f7-4a01-91c9-5e327c44cc2f</categoryId>
+        <picture>https://ol.partners/Products/Photo/FF4AF93A-CE25-4116-A3FA-9CF0247C9CE6</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3138d858-f933-44e0-bc7b-987ee3305c7c/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-023-180x180 з поліестеру із вбудованими магнітами (Колір яскраво-срібний) (AC3604)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3604</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
+      </offer>
       <offer id="CR0814" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-cron-diamond-017-nut-kolir-khrom-cr0814</url>
         <price>972.00</price>
@@ -108782,7 +108054,7 @@
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-dlya-umivalnika-mixxus-su31a-1-14x32-bez-vipusku-z-pryamoyu-trubkoyu-324050-mi8522</url>
         <price>177.00</price>
         <currencyId>UAH</currencyId>
-        <categoryId>f75a5de2-f7e8-49c2-a6c8-28282e2497fe</categoryId>
+        <categoryId>40ba7f51-6add-418e-b30c-b61a5e4b699e</categoryId>
         <picture>https://ol.partners/Products/Photo/69A3E5BC-2F12-4933-BBE5-AF244EFDD3E4</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/7ee9afc8-6672-4603-a3ae-d9c7f7a48fc5/image_01.jpg</picture>
         <vendor>MIXXUS</vendor>
@@ -123837,7 +123109,7 @@
         <price>10906.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>3132911f-cdca-4d9e-8962-65eca0671d10</categoryId>
-        <picture>https://ol.partners/Products/Photo/A40B818B-BA4B-48F9-A52B-E290DE17E83D</picture>
+        <picture>https://ol.partners/Products/Photo/1CCBB11F-5B13-4B32-A9B3-A2B511791514</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/338a90c2-2ce2-47c1-b4f5-3960aa7a6514/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/338a90c2-2ce2-47c1-b4f5-3960aa7a6514/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/338a90c2-2ce2-47c1-b4f5-3960aa7a6514/image_02.jpg</picture>
@@ -168629,6 +167901,31 @@
         <param name="Матеріал">Поліпропілен</param>
         <param name="Колір">Сірий</param>
       </offer>
+      <offer id="MI6940" available="true">
+        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/ruchki-dlya-zmishuvachiv/ruchki-dlya-zmishuvacha-mixxus-handles-seta827-z-kranbuksami-para-keramika-mi6940</url>
+        <price>404.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>b903a3ba-04b1-4d57-a7e8-cf662f108909</categoryId>
+        <picture>https://ol.partners/Products/Photo/9D24DFC1-80DE-4292-9E77-41113CFE4B98</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Ручки для змішувача Mixxus Handles SET-A827 (з кранбуксами, пара) кераміка (MI6940)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI6940</vendorCode>
+        <param name="Од. в упак.">50</param>
+        <param name="Об'єм ящ.">0.036</param>
+        <param name="Вага ящ.">16.7</param>
+        <param name="Торгова марка">MIXXUS</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Вид виробу">Ручки для змішувачів</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Колір">Хром</param>
+        <param name="Матеріал виробу">Латунь</param>
+      </offer>
       <offer id="AC3570" available="true">
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-dlya-rakovini-mixxus-siphon01-bez-vipusku-pid-donniy-klapan-bez-revizii-kolir-khrom-1-14-ac3570</url>
         <price>730.00</price>
@@ -168677,69 +167974,6 @@
         <param name="Комплектація">Сифон, перехідна труба, розетка.</param>
         <param name="Гарантійний період (міс)">12</param>
       </offer>
-      <offer id="MI6940" available="true">
-        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/ruchki-dlya-zmishuvachiv/ruchki-dlya-zmishuvacha-mixxus-handles-seta827-z-kranbuksami-para-keramika-mi6940</url>
-        <price>404.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>b903a3ba-04b1-4d57-a7e8-cf662f108909</categoryId>
-        <picture>https://ol.partners/Products/Photo/9D24DFC1-80DE-4292-9E77-41113CFE4B98</picture>
-        <vendor>MIXXUS</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Ручки для змішувача Mixxus Handles SET-A827 (з кранбуксами, пара) кераміка (MI6940)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI6940</vendorCode>
-        <param name="Од. в упак.">50</param>
-        <param name="Об'єм ящ.">0.036</param>
-        <param name="Вага ящ.">16.7</param>
-        <param name="Торгова марка">MIXXUS</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип виробу">Комплектуючі для змішувачів</param>
-        <param name="Вид виробу">Ручки для змішувачів</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Група товару">Комплектуючі для змішувачів</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Колір">Хром</param>
-        <param name="Матеріал виробу">Латунь</param>
-      </offer>
-      <offer id="NF3146" available="true">
-        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-nolf-classic-nfc611101-ff-ggv-ruchka-vazhil-chervona-nf3146</url>
-        <price>346.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>f29182bf-eff0-403c-b666-edb86fc760bb</categoryId>
-        <picture>https://ol.partners/Products/Photo/1EF9526A-BAB6-486D-9DFD-28A1034F33D9</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/d52939be-e6a9-42af-9f44-59e89b3ac7ec/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/d52939be-e6a9-42af-9f44-59e89b3ac7ec/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/d52939be-e6a9-42af-9f44-59e89b3ac7ec/image_05.jpg</picture>
-        <vendor>NOLF CLASSIC</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Кран кульовий Nolf classic NFC.611-10-1" FF ГГВ, ручка "важіль" червона (NF3146)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>NF3146</vendorCode>
-        <param name="Од. в упак.">48</param>
-        <param name="Об'єм ящ.">0.022</param>
-        <param name="Вага ящ.">18</param>
-        <param name="Торгова марка">NOLF CLASSIC</param>
-        <param name="Тип">Прямий</param>
-        <param name="Призначення">Перекриття потоку в системах водопостачання та опалення</param>
-        <param name="Тип виробу">Крани кульові</param>
-        <param name="Модель">NFC.611</param>
-        <param name="Вид виробу">Кран кульовий для води</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Робоче середовище">Вода</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Матеріал виробу">Латунь CW617N</param>
-        <param name="Матеріал кульового затвора">Латунь</param>
-        <param name="Максимальний робочий тиск (бар)">40</param>
-        <param name="Тип з'єднання">Внутрішня-внутрішня</param>
-        <param name="Колір ручки / метелика">Червоний</param>
-        <param name="Тип ручки">Важіль</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Діаметр підключення (дюйм)">1</param>
-        <param name="Діаметр (мм)">25</param>
-        <param name="Гарантійний період (міс)">12</param>
-      </offer>
       <offer id="MI6759" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-dali-009-euro-graphite-kolir-grafit-mi6759</url>
         <price>4109.00</price>
@@ -168786,6 +168020,44 @@
         <param name="Тип монтажу">Настінні</param>
         <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
         <param name="Група товару">Змішувачі</param>
+      </offer>
+      <offer id="NF3146" available="true">
+        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-nolf-classic-nfc611101-ff-ggv-ruchka-vazhil-chervona-nf3146</url>
+        <price>346.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>f29182bf-eff0-403c-b666-edb86fc760bb</categoryId>
+        <picture>https://ol.partners/Products/Photo/1EF9526A-BAB6-486D-9DFD-28A1034F33D9</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/d52939be-e6a9-42af-9f44-59e89b3ac7ec/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/d52939be-e6a9-42af-9f44-59e89b3ac7ec/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/d52939be-e6a9-42af-9f44-59e89b3ac7ec/image_05.jpg</picture>
+        <vendor>NOLF CLASSIC</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Кран кульовий Nolf classic NFC.611-10-1" FF ГГВ, ручка "важіль" червона (NF3146)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>NF3146</vendorCode>
+        <param name="Од. в упак.">48</param>
+        <param name="Об'єм ящ.">0.022</param>
+        <param name="Вага ящ.">18</param>
+        <param name="Торгова марка">NOLF CLASSIC</param>
+        <param name="Тип">Прямий</param>
+        <param name="Призначення">Перекриття потоку в системах водопостачання та опалення</param>
+        <param name="Тип виробу">Крани кульові</param>
+        <param name="Модель">NFC.611</param>
+        <param name="Вид виробу">Кран кульовий для води</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Робоче середовище">Вода</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Матеріал виробу">Латунь CW617N</param>
+        <param name="Матеріал кульового затвора">Латунь</param>
+        <param name="Максимальний робочий тиск (бар)">40</param>
+        <param name="Тип з'єднання">Внутрішня-внутрішня</param>
+        <param name="Колір ручки / метелика">Червоний</param>
+        <param name="Тип ручки">Важіль</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Діаметр підключення (дюйм)">1</param>
+        <param name="Діаметр (мм)">25</param>
+        <param name="Гарантійний період (міс)">12</param>
       </offer>
       <offer id="AC0531" available="true">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/kran-buksa/kran-buksa-dlya-zmishuvacha-ep-kb003cer-12-zerix-zegor-ac0531</url>
@@ -168913,6 +168185,29 @@
         <param name="Тип виробу">Комплектуючі для змішувачів</param>
         <param name="Покриття">З покриттям</param>
       </offer>
+      <offer id="KR5035" available="true">
+        <url>https://ol.partners/products/nasosi-ta-aksesuari/zapchastini-ta-aksesuari-dlya-nasosiv/kriplennya-dlya-rozshiryuvalnogo-baka-do-stini-koer-kr1145-34-150200mm-kr5035</url>
+        <price>410.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>352f3f6a-1423-4467-a175-16d0de00e555</categoryId>
+        <picture>https://ol.partners/Products/Photo/6E9E6DFC-5643-4E1B-A0FC-924802840F3B</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Кріплення для розширювального бака до стіни Koer KR.1145 - 3/4'' 150-200mm (KR5035)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR5035</vendorCode>
+        <param name="Од. в упак.">16</param>
+        <param name="Об'єм ящ.">0.037</param>
+        <param name="Вага ящ.">9.2</param>
+        <param name="Додаткові характеристики">Регулювання - 150-200 мм</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Модель">KR.1145</param>
+        <param name="Тип виробу">Комплектуючі для насосів</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Вид виробу">З'єднувальні елементи та кріплення</param>
+        <param name="Діаметр підключення (дюйм)">3/4</param>
+      </offer>
       <offer id="LL1205" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-zerix-lr74105w-biliy-ll1205</url>
         <price>1580.00</price>
@@ -168959,29 +168254,6 @@
         <param name="Комплектація">Гнучка підводка, аератор, кріпильна гайка</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
-      </offer>
-      <offer id="KR5035" available="true">
-        <url>https://ol.partners/products/nasosi-ta-aksesuari/zapchastini-ta-aksesuari-dlya-nasosiv/kriplennya-dlya-rozshiryuvalnogo-baka-do-stini-koer-kr1145-34-150200mm-kr5035</url>
-        <price>410.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>352f3f6a-1423-4467-a175-16d0de00e555</categoryId>
-        <picture>https://ol.partners/Products/Photo/6E9E6DFC-5643-4E1B-A0FC-924802840F3B</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Кріплення для розширювального бака до стіни Koer KR.1145 - 3/4'' 150-200mm (KR5035)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR5035</vendorCode>
-        <param name="Од. в упак.">16</param>
-        <param name="Об'єм ящ.">0.037</param>
-        <param name="Вага ящ.">9.2</param>
-        <param name="Додаткові характеристики">Регулювання - 150-200 мм</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Модель">KR.1145</param>
-        <param name="Тип виробу">Комплектуючі для насосів</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Вид виробу">З'єднувальні елементи та кріплення</param>
-        <param name="Діаметр підключення (дюйм)">3/4</param>
       </offer>
       <offer id="HB0936" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-haiba-oscar-009-euro-kolir-khrom-hb0936</url>
@@ -213342,6 +212614,528 @@
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Аератор Neoperl, гнучка підводка з нержавіючої сталі (450 мм, 1/2"), кріпильна шпилька, гумові прокладки</param>
       </offer>
+      <offer id="30543000" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/odnovazhilniy-zmishuvach-dlya-kukhni-grohe-bauloop-new-30543000</url>
+        <price>7830.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>7fb7a429-164f-4884-8697-8d90e6a5b1a1</categoryId>
+        <picture>https://ol.partners/Products/Photo/B879A509-30EF-402C-89F6-C4F6F84F460B</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_07.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b03dd9ca-2fdd-41d5-b155-08e076181a0b/image_01.jpg</picture>
+        <vendor>GROHE</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
+        <name>Одноважільний змішувач для кухні Grohe BauLoop New (30543000)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>30543000</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Колір">Хром</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Діаметр картриджа (мм)">28</param>
+        <param name="Діаметр шланга підключення">3/8</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Довжина шланга підключення">45 см</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Комплектація">Змішувач, гнучка підводка, кріплення</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Довжина виливу (см)">21-25</param>
+        <param name="Висота змішувача (см)">31-35</param>
+        <param name="Висота до виливу (мм)">208</param>
+        <param name="Довжина виливу (мм)">215</param>
+        <param name="Висота змішувача (мм)">357</param>
+        <param name="Вид виробу">Змішувачі для кухні з висувною лійкою</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Торгова марка">GROHE</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Країна виробник">Німеччина</param>
+        <param name="Тип виробу">Змішувачі для кухні</param>
+        <param name="Серія">BauLoop</param>
+        <param name="Країна бренду">Німеччина</param>
+      </offer>
+      <offer id="MX0587" available="true">
+        <url>https://ol.partners/products/miyki-dlya-kukhni/komplekt-dlya-kukhni-miyka-ta-zmishuvach/nabir-mixxus-set6045200x10pvd-miyka-zmishuvach-dispenser-mx0587</url>
+        <price>5300.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>76b71433-b0c2-455a-8c2a-37785860f991</categoryId>
+        <picture>https://ol.partners/Products/Photo/C64E03B1-AB29-4275-A4B3-A90DB7E79311</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/82e79168-ea0b-4d24-8b4e-02959af167b8/image_04.png</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/82e79168-ea0b-4d24-8b4e-02959af167b8/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/82e79168-ea0b-4d24-8b4e-02959af167b8/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/82e79168-ea0b-4d24-8b4e-02959af167b8/image_02.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
+        <name>Набір Mixxus SET-6045-200x1.0-PVD (мийка + змішувач + диспенсер) (MX0587)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MX0587</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0.158</param>
+        <param name="Вага ящ.">9</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Вид виробу">Комплекти мийок та змішувачів</param>
+        <param name="Торгова марка">MIXXUS</param>
+        <param name="Тип виробу">Нержавіючі мийки для кухні</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Матеріал виробу">Нержавіюча сталь</param>
+        <param name="Є крило для посуду">Ні</param>
+        <param name="Товщина мийки (мм)">3.0/1.0</param>
+        <param name="Є отвір під змішувач">Так</param>
+        <param name="Кількість отворів">2 отвори</param>
+        <param name="Кількість чаш (шт)">1</param>
+        <param name="Комплектація">Мийка, змішувач, гнучка підводка, кріпильна гайка, вбудований дозатор, елементи кріплення для мийки, сітка-заглушка для мийки, сифон, випуск, перелив</param>
+        <param name="Колір">Чорний матовий</param>
+        <param name="Структура поверхні мийки">Без структури</param>
+        <param name="Наявність PVD покриття">Так</param>
+        <param name="Глибина чаші (мм)">200</param>
+        <param name="Ширина (мм)">450</param>
+        <param name="Довжина (мм)">600</param>
+      </offer>
+      <offer id="MA0003" available="true">
+        <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/obtiskni-zyednannya-dlya-metaloplastikovikh-trub/khrest-16x16x16x16-master-ma0003</url>
+        <price>254.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>2d1993a2-6bde-4874-8347-74b502e96ada</categoryId>
+        <picture>https://ol.partners/Products/Photo/D9921540-DA11-423E-A80A-716508BA5B24</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dfb0ce44-de97-405d-a4a0-c620a39336aa/image_01.jpg</picture>
+        <vendor>MASTER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Хрест 16x16x16x16 Master (MA0003)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MA0003</vendorCode>
+        <param name="Од. в упак.">100</param>
+        <param name="Об'єм ящ.">0.012</param>
+        <param name="Вага ящ.">13.85</param>
+        <param name="Торгова марка">MASTER</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Призначення">Для труб</param>
+        <param name="Вид виробу">Обтискна хрестовина</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип виробу">Обтискний фітинг</param>
+        <param name="Тип з'єднання">Обтискний</param>
+        <param name="Матеріал">Латунь</param>
+        <param name="Діаметр підключення (мм)">16</param>
+        <param name="Колір">Сталевий</param>
+      </offer>
+      <offer id="ZX6006" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-na-dvi-vodi/zmishuvach-dlya-kukhni-zerix-mag021-black-reflblack-z-silikonovim-vilivom-z-nerzhstali-sus304-z-vikhodom-dlya-pitnoi-vodi-kolir-grafit-viliv-siriy-zx6006</url>
+        <price>3264.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>6d731346-5a1f-4c46-b1b9-51049f61a2b2</categoryId>
+        <picture>https://ol.partners/Products/Photo/95C248B0-6D08-4072-9B72-4907DCE4AA59</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4db93ada-3a8b-465a-b550-f9de6ffd22e8/image_07.jpg</picture>
+        <vendor>ZERIX</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для кухні ZERIX MAG-021 BLACK REFL.BLACK з силіконовим виливом, з нерж.сталі SUS304 з виходом для питної води (колір графіт, вилив сірий) (ZX6006)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>ZX6006</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.076</param>
+        <param name="Вага ящ.">24.9</param>
+        <param name="Вихід під фільтровану воду">Так</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Тип кріплення">Гайка</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Особливості">З виходом для питної води та гнучким виливом</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Колір виливу">Чорний</param>
+        <param name="Магнітна фіксація виливу">Є</param>
+        <param name="Колір">Чорний матовий</param>
+        <param name="Тип виливу">Гнучкий</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Вид виробу">Змішувачі для кухні високі з гнучким виливом</param>
+        <param name="Тип виробу">Змішувачі для кухні</param>
+        <param name="Торгова марка">ZERIX</param>
+        <param name="Серія">MAG</param>
+        <param name="Модель">021</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Група товару">Змішувачі</param>
+      </offer>
+      <offer id="CH6510" available="true">
+        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-armata-bct009j-black-zi-zmishuvachem-z-knopkovim-peremikachem-4-rezhimi-ch6510</url>
+        <price>3464.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>08a2853b-bab7-409e-be3f-b8ff2da74b57</categoryId>
+        <picture>https://ol.partners/Products/Photo/09DF7E66-083E-4F32-962D-09F8335B35C1</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_09.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_07.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_08.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3874399e-7427-4f2b-ac26-09dd63ff8456/image_05.jpg</picture>
+        <vendor>ARMATA</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Душова колона Armata BCT-009-J Black зі змішувачем з кнопковим перемикачем, 4 режими (CH6510)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>CH6510</vendorCode>
+        <param name="Од. в упак.">6</param>
+        <param name="Об'єм ящ.">0.171</param>
+        <param name="Вага ящ.">20.2</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Матеріал виробу">Алюміній</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Міжосьова відстань кріплень (мм)">690</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Тип керування">Кнопкові</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка 1 режим, лійка для стель, чашки, ексцентрики, гумові прокладки, шланг для гігієнічного душу 30 см (у спокої), гігієнічна лійка 15 см</param>
+        <param name="Особливості">Розміри ручної лійки: 9,5х26 см. Розміри стельової лійки: 17,5х27 см. Мінімальна висота 70 см. Максимальна висота 110 см.</param>
+        <param name="Гарантія на деталі змішувача (міс)">1</param>
+        <param name="Гарантія на корпус змішувача (міс)">12</param>
+        <param name="Максимальна висота (см)">110</param>
+        <param name="Довжина виливу (мм)">10</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Серія">BCT</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Тип виробу">Душові колони</param>
+        <param name="Торгова марка">ARMATA</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Вид виробу">Душові колони на 4 режими</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Колір">Чорний матовий</param>
+      </offer>
+      <offer id="RAD123" available="false">
+        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/staleviy-radiator-koer-33x500x1100s-3050-vt-473-kg-bokove-pidklyuchennya-rad123</url>
+        <price>10076.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>97bdcc64-5064-4686-b821-5ce64b5a73e3</categoryId>
+        <picture>https://ol.partners/Products/Photo/629F0F47-ED6C-484A-9FEE-81C340ECF423</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/15735d79-b9bb-424c-a5ab-4114d50617bb/image_02_400-600_0.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/15735d79-b9bb-424c-a5ab-4114d50617bb/image_01_400-600_0.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/15735d79-b9bb-424c-a5ab-4114d50617bb/image_04_400-600_0.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/15735d79-b9bb-424c-a5ab-4114d50617bb/image_03_RAD123.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/15735d79-b9bb-424c-a5ab-4114d50617bb/image_05_400-600_0.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Сталевий радіатор KOER 33x500x1100S (3050 Вт, 47,3 кг, бокове підключення) (RAD123)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>RAD123</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0.092</param>
+        <param name="Вага ящ.">42.6</param>
+        <param name="Тип виробу">Сталеві радіатори</param>
+        <param name="Модель">33х500х1100.S</param>
+        <param name="Тип (Клас)">33</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Об'єм (л)">8,91</param>
+        <param name="Висота (мм)">500</param>
+        <param name="Міжосьова відстань (мм)">449</param>
+        <param name="Довжина (мм)">1100</param>
+        <param name="Вага (кг)">47,30</param>
+        <param name="Тиск (бар)">10,00</param>
+        <param name="Теплоносій">Вода та незамерзаючі рідини</param>
+        <param name="Вміст кисню (мкг/л)">&lt;20</param>
+        <param name="Максимальний робочий тиск (атм)">10</param>
+        <param name="Вміст зважених речовин (мг/л)">&lt;20</param>
+        <param name="Тип різби">Внутрішня</param>
+        <param name="Підключення">Бокове</param>
+        <param name="pH теплоносія">8-9,5</param>
+        <param name="Жорсткість води (мг-екв/л)">&lt;20</param>
+        <param name="Тепловіддача (Вт)">3050</param>
+        <param name="Матеріал">Сталь</param>
+        <param name="Упаковка">Термоусаджувальна плівка і фірмова упаковка</param>
+        <param name="Комплектація">2 кронштейна для кріплення, відведення повітря (кран Маєвського), заглушка, 4 шурупа з дюбелем, 4 пластикових фіксатора-прокладки</param>
+        <param name="Гарантійний період (міс)">120</param>
+        <param name="Колір">Білий (RAL 9016)</param>
+      </offer>
+      <offer id="CR0176" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-cron-mars-009-euro-kolir-khrom-cr0176</url>
+        <price>1667.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>24d317c0-5084-463f-84c1-67f9a35850ce</categoryId>
+        <picture>https://ol.partners/Products/Photo/0BB535CA-477D-44E6-A0ED-AAE8446F6775</picture>
+        <vendor>CRON</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для ванни CRON MARS 009 EURO (Колір хром) (CR0176)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>CR0176</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.06</param>
+        <param name="Вага ящ.">22.15</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Матеріал виробу">Цинковий сплав</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Тип перемикання на душ">Вбудований перемикач EURO</param>
+        <param name="Діаметр картриджа (мм)">40</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Колір">Хром</param>
+        <param name="Тип виливу">Литий</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Довжина виливу (мм)">120</param>
+        <param name="Довжина виливу (см)">11-15</param>
+        <param name="Загальна довжина (мм)">200</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Торгова марка">CRON</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Модель">009</param>
+        <param name="Тип виробу">Змішувачі для ванни</param>
+        <param name="Серія">MARS</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
+        <param name="Комплектація">Шланг 150 см, лійка, чашки, ексцентрики, гумові прокладки, настінний тримач для лійки</param>
+        <param name="Гарантія на корпус змішувача (міс)">36</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+      </offer>
+      <offer id="CH6201" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-champion-sus001a-black-nerzh-stal-ch6201</url>
+        <price>605.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>7bd5f9e6-540a-4542-b449-789ef0743d5f</categoryId>
+        <picture>https://ol.partners/Products/Photo/405A339E-D605-4A5D-8B0C-C85947011E3F</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b5e33651-2f01-4bd2-86c5-e483b4a9685a/CH6201-CHAMPION-SUS-001-A-BLACK-3.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b5e33651-2f01-4bd2-86c5-e483b4a9685a/CH6201-CHAMPION-SUS-001-A-BLACK-2.jpg</picture>
+        <vendor>CHAMPION</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для умивальника Champion SUS-001-A Black (нерж. сталь) (CH6201)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>CH6201</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.028</param>
+        <param name="Вага ящ.">9</param>
+        <param name="Колір">Чорний матовий</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Тип виробу">Змішувачі для умивальника</param>
+        <param name="Вид виробу">Змішувачі для умивальника низькі</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Торгова марка">CHAMPION</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Модель">001-A</param>
+        <param name="Серія">SUS</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Загальна довжина (мм)">145</param>
+        <param name="Висота змішувача (см)">16-20</param>
+        <param name="Висота змішувача (мм)">165</param>
+        <param name="Висота до виливу (мм)">90</param>
+        <param name="Довжина виливу (мм)">115</param>
+        <param name="Довжина виливу (см)">11-15</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Матеріал виробу">Нержавіюча сталь</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Тип кріплення">Гайка</param>
+        <param name="Гарантія на корпус змішувача (міс)">24</param>
+        <param name="Гарантія на деталі змішувача (міс)">6</param>
+      </offer>
+      <offer id="HB0163" available="false">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-haiba-hans-011-mc-kolir-pid-granit-hb0163</url>
+        <price>2563.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>55782ae8-eebc-4ed9-8c24-5e7f7f6add9c</categoryId>
+        <picture>https://ol.partners/Products/Photo/6F79B6C7-EA07-443B-9BD7-6A080CF4404C</picture>
+        <vendor>HAIBA</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Змішувач для кухні HAIBA HANS 011 MC (Колір під граніт) (HB0163)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>HB0163</vendorCode>
+        <param name="Од. в упак.">8</param>
+        <param name="Об'єм ящ.">0.068</param>
+        <param name="Вага ящ.">17.1</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Тип кріплення">Шпилька</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Колір">Під граніт</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Висота змішувача (мм)">345</param>
+        <param name="Довжина виливу (мм)">190</param>
+        <param name="Висота до виливу (мм)">255</param>
+        <param name="Довжина виливу (см)">16-20</param>
+        <param name="Висота змішувача (см)">31-35</param>
+        <param name="Загальна довжина (мм)">210</param>
+        <param name="Торгова марка">HAIBA</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Серія">HANS</param>
+        <param name="Тип виробу">Змішувачі для кухні</param>
+        <param name="Модель">011</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Вид виробу">Змішувачі для кухні високі</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Комплектація">Гнучка підводка, аератор, кріпильний елемент</param>
+      </offer>
+      <offer id="MI0575" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-premium-tiger-555-nut-white-kolir-biliy-mi0575</url>
+        <price>1383.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>2f9e3fef-d7eb-4e20-bff8-96544e5f9157</categoryId>
+        <picture>https://ol.partners/Products/Photo/DA87DDD7-9F06-40D5-AE52-E015D11A8215</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/0dd17dcb-39f2-4c6a-8faa-c34999edc963/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/0dd17dcb-39f2-4c6a-8faa-c34999edc963/image_02.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для кухні MIXXUS PREMIUM TIGER 555 NUT WHITE (Колір білий) (MI0575)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI0575</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.022</param>
+        <param name="Вага ящ.">11.3</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Гнучка підводка, аератор, кріпильна гайка, кольорові накладки на ручки</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Колір">Білий матовий</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Довжина виливу (см)">16-20</param>
+        <param name="Висота змішувача (см)">16-20</param>
+        <param name="Довжина виливу (мм)">180</param>
+        <param name="Висота до виливу (мм)">140</param>
+        <param name="Висота змішувача (мм)">160</param>
+        <param name="Загальна довжина (мм)">220</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Модель">555</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Тип виробу">Змішувачі для кухні</param>
+        <param name="Серія">TIGER</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Вид виробу">Змішувачі для кухні низькі</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Тип кріплення">Гайка</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+      </offer>
+      <offer id="MI8260" available="true">
+        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-zi-zmishuvachem-mixxus-premium-ares-009j-mi8260</url>
+        <price>7104.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>0dec7455-3432-4b94-a66b-26780147f5e8</categoryId>
+        <picture>https://ol.partners/Products/Photo/0FE915B3-D2C9-4499-ADB1-960ED069B02E</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_08.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c13e0cf5-e418-43e3-9c13-a992f0e18b1c/image_07.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
+        <name>Душова колона зі змішувачем MIXXUS PREMIUM ARES 009-J (MI8260)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI8260</vendorCode>
+        <param name="Од. в упак.">4</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Міжосьова відстань кріплень (мм)">705</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Серія">ARES</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Модель">009-J</param>
+        <param name="Вид виробу">Душові колони на 3 режими</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Тип виробу">Душові колони</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Вилив">Короткий вилив</param>
+        <param name="Колір">Хром</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Особливості">Розміри ручної лійки: 26х11 см. Розміри стельової лійки: 20,5х30,5 см. Максимальна висота 139 см. Мінімальна 82,5 см.</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Загальна довжина (мм)">420</param>
+        <param name="Довжина виливу (мм)">120</param>
+        <param name="Максимальна висота (см)">139</param>
+      </offer>
       <offer id="AC0722" available="false">
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/zlivni-trapi/zatvor-kombinovaniy-dlya-dushovogo-trapu-koer-fds03-z-povorotnoyu-osnovoyu-ac0722</url>
         <price>58.00</price>
@@ -223301,6 +223095,24 @@
         <param name="Особливості">Стійкий до корозії та хімічних впливів</param>
         <param name="Гарантійний період (міс)">84</param>
       </offer>
+      <offer id="AC3599" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct018180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-yaskravosirokorichneviy-ac3599</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>d217f005-58f7-4a01-91c9-5e327c44cc2f</categoryId>
+        <picture>https://ol.partners/Products/Photo/04831F6A-DFBC-42D5-AAF4-8A559A757011</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/12fb07de-509b-4043-9692-f6cced6ba1e5/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-018-180x180 з поліестеру із вбудованими магнітами (Колір яскраво-сіро-коричневий) (AC3599)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3599</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
+      </offer>
       <offer id="HB0076" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-haiba-dominox-271-satin-kolir-satin-hb0076</url>
         <price>951.00</price>
@@ -228004,6 +227816,24 @@
         <param name="Довжина виливу (мм)">110</param>
         <param name="Загальна довжина (мм)">170</param>
         <param name="Довжина виливу (см)">11-15</param>
+      </offer>
+      <offer id="AC3600" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct019180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-yaskravobiryuzoviy-ac3600</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>d217f005-58f7-4a01-91c9-5e327c44cc2f</categoryId>
+        <picture>https://ol.partners/Products/Photo/AB9509E9-670A-43D5-9E6F-C1B49D4DC2EE</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/cc6c25cc-a01c-4232-b88d-e48c7fb43dab/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-019-180x180 з поліестеру із вбудованими магнітами (Колір яскраво-бірюзовий) (AC3600)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3600</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="MI7098" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/kran-dlya-pidklyuchennya-santekhpriboriv/kran-dlya-pidklyuchennya-santekhpriladiv-mixxus-val0912x12-z-nerzh-stali-sus304-kolir-chervoniy-mi7098</url>
@@ -242776,52 +242606,6 @@
         <param name="Структура поверхні мийки">Без структури</param>
         <param name="Комплектація">Мийка, сифон, кріплення, ущільнювальна стрічка, сітка</param>
       </offer>
-      <offer id="HB0006" available="false">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-haiba-agat-006-euro-kolir-khrom-hb0006</url>
-        <price>3057.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c2f36242-64cb-47db-b8a9-e32c00e667c8</categoryId>
-        <picture>https://ol.partners/Products/Photo/A0ABFABA-0698-44FF-9D82-2819D5BA4609</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/52ea7d1f-f4b8-4846-ac3d-3245db5cfca2/image_04.jpg</picture>
-        <vendor>HAIBA</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Змішувач для ванни HAIBA AGAT 006 EURO (Колір хром) (HB0006)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>HB0006</vendorCode>
-        <param name="Од. в упак.">8</param>
-        <param name="Об'єм ящ.">0.068</param>
-        <param name="Вага ящ.">22.5</param>
-        <param name="Модель">006</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Серія">AGAT</param>
-        <param name="Торгова марка">HAIBA</param>
-        <param name="Тип виробу">Змішувачі для ванни</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Вид виробу">Змішувачі для ванни з довгим виливом</param>
-        <param name="Довжина виливу (см)">31-35</param>
-        <param name="Загальна довжина (мм)">410</param>
-        <param name="Довжина виливу (мм)">320</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Діаметр картриджа (мм)">40</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Колір">Хром</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Комплектація">Шланг 150 см, лійка на 5 режимів розміром 8х20 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, керівництво по експлуатації та гарантійний талон</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-      </offer>
       <offer id="ZX2762" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-zerix-yub-181-biliy-zx2762</url>
         <price>1076.00</price>
@@ -242873,6 +242657,52 @@
         <param name="Вид виробу">Змішувачі для кухні високі</param>
         <param name="Модель">181</param>
         <param name="Група товару">Змішувачі</param>
+      </offer>
+      <offer id="HB0006" available="false">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-haiba-agat-006-euro-kolir-khrom-hb0006</url>
+        <price>3057.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c2f36242-64cb-47db-b8a9-e32c00e667c8</categoryId>
+        <picture>https://ol.partners/Products/Photo/A0ABFABA-0698-44FF-9D82-2819D5BA4609</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/52ea7d1f-f4b8-4846-ac3d-3245db5cfca2/image_04.jpg</picture>
+        <vendor>HAIBA</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Змішувач для ванни HAIBA AGAT 006 EURO (Колір хром) (HB0006)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>HB0006</vendorCode>
+        <param name="Од. в упак.">8</param>
+        <param name="Об'єм ящ.">0.068</param>
+        <param name="Вага ящ.">22.5</param>
+        <param name="Модель">006</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Серія">AGAT</param>
+        <param name="Торгова марка">HAIBA</param>
+        <param name="Тип виробу">Змішувачі для ванни</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Вид виробу">Змішувачі для ванни з довгим виливом</param>
+        <param name="Довжина виливу (см)">31-35</param>
+        <param name="Загальна довжина (мм)">410</param>
+        <param name="Довжина виливу (мм)">320</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Діаметр картриджа (мм)">40</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Колір">Хром</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Комплектація">Шланг 150 см, лійка на 5 режимів розміром 8х20 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, керівництво по експлуатації та гарантійний талон</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
       <offer id="CH0101" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-champion-smes-271-ch0101</url>
@@ -245327,7 +245157,7 @@
         <price>22119.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>3132911f-cdca-4d9e-8962-65eca0671d10</categoryId>
-        <picture>https://ol.partners/Products/Photo/1F449FA5-4EB7-48D7-93BB-39F14A974CA0</picture>
+        <picture>https://ol.partners/Products/Photo/5B52A39B-CD81-4577-934F-33C95A19AAFB</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/f9fde7eb-45ad-4fa2-84e9-152d8d686bf3/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/f9fde7eb-45ad-4fa2-84e9-152d8d686bf3/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/f9fde7eb-45ad-4fa2-84e9-152d8d686bf3/image_04.jpg</picture>
@@ -298779,7 +298609,7 @@
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-dlya-umivalnika-mixxus-su21-1-14x32-z-gnuchkoyu-trubkoyu-324050-ta-clickclack-mi8518</url>
         <price>392.00</price>
         <currencyId>UAH</currencyId>
-        <categoryId>f75a5de2-f7e8-49c2-a6c8-28282e2497fe</categoryId>
+        <categoryId>40ba7f51-6add-418e-b30c-b61a5e4b699e</categoryId>
         <picture>https://ol.partners/Products/Photo/C1493DE7-6F7C-47DE-9EAB-25B80F34E30D</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/3056ec0f-f3be-497f-bc67-afd443e57100/image_01.jpg</picture>
         <vendor>MIXXUS</vendor>
@@ -306418,7 +306248,7 @@
         <price>19277.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>3132911f-cdca-4d9e-8962-65eca0671d10</categoryId>
-        <picture>https://ol.partners/Products/Photo/475119CA-50BD-4233-919D-AE4D006D1453</picture>
+        <picture>https://ol.partners/Products/Photo/708374CA-DFD4-48FA-94A8-F90619CC5EE5</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/7b6890a9-e88e-4148-b375-2503e959342a/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/7b6890a9-e88e-4148-b375-2503e959342a/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/7b6890a9-e88e-4148-b375-2503e959342a/image_01.jpg</picture>
@@ -318957,6 +318787,24 @@
         <param name="Матеріал">Нержавіюча сталь</param>
         <param name="Підключення">Будь-яке (4х4)</param>
       </offer>
+      <offer id="AC3605" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct024180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-yaskravozhovtiy-ac3605</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>d217f005-58f7-4a01-91c9-5e327c44cc2f</categoryId>
+        <picture>https://ol.partners/Products/Photo/964CA2CA-CE3E-4E5A-B7DD-CB53300C2DEE</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/92c55022-60b9-4e89-86b2-c21ac9f0a8d3/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-024-180x180 з поліестеру із вбудованими магнітами (Колір яскраво-жовтий) (AC3605)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3605</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
+      </offer>
       <offer id="KR5728" available="true">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/klavishi-zmivu-ta-komplektuyuchi/khomut-fiksator-kolina-stoku-instalyatsii-koer-kt0714-dlya-kt0402-kr5728</url>
         <price>164.00</price>
@@ -323624,7 +323472,7 @@
         <price>8141.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>3132911f-cdca-4d9e-8962-65eca0671d10</categoryId>
-        <picture>https://ol.partners/Products/Photo/F99777AE-5B08-48EA-83C7-8640E4ABB72F</picture>
+        <picture>https://ol.partners/Products/Photo/B743137B-201B-4BCF-89B5-1C3241B7C7D5</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/54b56b22-a163-46b4-9567-633023ae5917/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/54b56b22-a163-46b4-9567-633023ae5917/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/54b56b22-a163-46b4-9567-633023ae5917/image_03.jpg</picture>
@@ -324125,7 +323973,6 @@
         <param name="Торгова марка">MIXXUS PREMIUM</param>
         <param name="Модель">030</param>
         <param name="Група товару">Змішувачі</param>
-        <param name="Керування">Сенсорне</param>
         <param name="Матеріал виробу">Латунь</param>
         <param name="Максимальна температура води (°C)">90</param>
         <param name="Мінімальний тиск (бар)">0,50</param>
@@ -333091,7 +332938,7 @@
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-dlya-umivalnika-mixxus-su30a-1-14x32-bez-vipusku-z-gnuchkoyu-trubkoyu-324050-mi8520</url>
         <price>177.00</price>
         <currencyId>UAH</currencyId>
-        <categoryId>f75a5de2-f7e8-49c2-a6c8-28282e2497fe</categoryId>
+        <categoryId>40ba7f51-6add-418e-b30c-b61a5e4b699e</categoryId>
         <picture>https://ol.partners/Products/Photo/CC4097E1-6BFA-49CA-84D5-CD8292E70424</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/57004cb5-e7d9-441a-8bdd-2473fea12128/image_01.jpg</picture>
         <vendor>MIXXUS</vendor>
@@ -336258,6 +336105,263 @@
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Система швидкого монтажу, гнучкі шланги.</param>
       </offer>
+      <offer id="IB0052" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-z-visuvnim-vilivom-dlya-kukhni/zmishuvach-dlya-kukhni-z-visuvnoyu-liykoyu-ibergrif-roma-m14550-ib0052</url>
+        <price>2084.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>7fb7a429-164f-4884-8697-8d90e6a5b1a1</categoryId>
+        <picture>https://ol.partners/Products/Photo/282980DE-11ED-4692-ABF8-29806EBFF45F</picture>
+        <vendor>IBERGRIF</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для кухні з висувною лійкою Ibergrif Roma M14550 (IB0052)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>IB0052</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.06</param>
+        <param name="Вага ящ.">21</param>
+        <param name="Максимальна температура води (°C)">75</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Діаметр картриджа (мм)">40</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Тип кріплення">Шпилька</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Країна бренду">Іспанія</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Тип виробу">Змішувачі для кухні</param>
+        <param name="Модель">M14550</param>
+        <param name="Вид виробу">Змішувачі для кухні з висувною лійкою</param>
+        <param name="Торгова марка">IBERGRIF</param>
+        <param name="Серія">ROMA</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Колір">Хром</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Загальна довжина (мм)">240</param>
+        <param name="Висота до виливу (мм)">120</param>
+        <param name="Довжина виливу (см)">16-20</param>
+        <param name="Висота змішувача (мм)">180</param>
+        <param name="Довжина виливу (мм)">180</param>
+        <param name="Висота змішувача (см)">16-20</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Особливості">З висувною лійкою</param>
+        <param name="Комплектація">Гнучка підводка, аератор Neoperl з латунним кільцем, кріпильна шпилька</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+      </offer>
+      <offer id="MI4753" available="false">
+        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/liyka-dlya-dushu-stelova-mixxus-sh06sus20x20cm-black-z-nerzh-stali-sus304-kolir-chorniy-mi4753</url>
+        <price>423.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>e50f8ef1-76e6-47a1-a6ed-f2cd9e356ffd</categoryId>
+        <picture>https://ol.partners/Products/Photo/528F2F04-9F97-406A-9F0C-EE9D3E3593B4</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/cfb6ffae-2f46-4b09-b98d-94f90c440160/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/cfb6ffae-2f46-4b09-b98d-94f90c440160/image_01.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Лійка для душу стельова MIXXUS SH-06.SUS-20x20cm BLACK з нерж. сталі SUS304 (Колір чорний) (MI4753)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI4753</vendorCode>
+        <param name="Од. в упак.">60</param>
+        <param name="Об'єм ящ.">0.168</param>
+        <param name="Вага ящ.">28</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип лійки">Стельова</param>
+        <param name="Модель">SH-06</param>
+        <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Торгова марка">MIXXUS</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Вид виробу">Лійки для душу</param>
+        <param name="Кількість режимів струменя">1</param>
+        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
+        <param name="Особливості">Відстань до води 4 см</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Колір">Чорний матовий</param>
+        <param name="З'єднувальний діаметр (дюйм)">1/2</param>
+      </offer>
+      <offer id="40855000" available="false">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/vidro-dlya-smittya/sistema-sortuvannya-smittya-grohe-30-sm-2-vidra-po-15-litriv-40855000</url>
+        <price>5346.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>edbf17eb-ba6d-457c-beff-07abfe943f49</categoryId>
+        <picture>https://ol.partners/Products/Photo/1E9F5D15-B3C1-42A3-BB0B-331CA7B6C7A0</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/345084ab-ab23-4c92-a2b8-af9dcf788bb4/image_01.jpg</picture>
+        <vendor>GROHE</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Система сортування сміття Grohe 30 см, 2 відра по 15 літрів (40855000)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>40855000</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Наявність педалі">Ні</param>
+        <param name="Наявність кришки">Так</param>
+        <param name="Тип конструкції">Закрита</param>
+        <param name="Наявність внутрішнього баку">Ні</param>
+        <param name="Об'єм (л)">15,00</param>
+        <param name="Глибина (мм)">255</param>
+        <param name="Ширина (мм)">450</param>
+        <param name="Висота (мм)">410</param>
+        <param name="Розміри виробу (ВхШхГ)">410х450х255</param>
+        <param name="Країна виробник">Німеччина</param>
+        <param name="Тип монтажу">Підлоговий</param>
+        <param name="Вид виробу">Відро для сміття без плавного закриття</param>
+        <param name="Торгова марка">GROHE</param>
+        <param name="Призначення">Для сміття</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Тип виробу">Відра для сміття</param>
+        <param name="Додаткові характеристики">Ширина секції: від 300 мм. Тип установки: на дно секції, за дверима. Висунення: повне, телескопічний ручний механізм</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Комплектація">2 відра по 15 л</param>
+      </offer>
+      <offer id="HB0083" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-haiba-dominox-273-satin-kolir-satin-hb0083</url>
+        <price>1307.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>55782ae8-eebc-4ed9-8c24-5e7f7f6add9c</categoryId>
+        <picture>https://ol.partners/Products/Photo/10D921D1-1D39-41A7-B643-C49F3C876C1C</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/7b6679e1-23b6-4e76-8715-fc2efdbe5842/image_04.jpg</picture>
+        <vendor>HAIBA</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
+        <name>Змішувач для кухні HAIBA DOMINOX 273 SATIN (Колір сатин) (HB0083)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>HB0083</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.036</param>
+        <param name="Вага ящ.">12.65</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Тип кріплення">Шпилька</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Тип кран букси">Керамічна на пів оберту (180°)</param>
+        <param name="Розмір кран букси (дюйм)">1/2</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Тип керування">Двохвентильні</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Картридж чи кран букса">Кран букса</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Вид виробу">Змішувачі для кухні високі</param>
+        <param name="Торгова марка">HAIBA</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Модель">273</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Серія">DOMINOX</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Тип виробу">Змішувачі для кухні</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Колір">Сатин</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Висота змішувача (см)">26-30</param>
+        <param name="Висота до виливу (мм)">210</param>
+        <param name="Довжина виливу (мм)">220</param>
+        <param name="Загальна довжина (мм)">270</param>
+        <param name="Довжина виливу (см)">21-25</param>
+        <param name="Висота змішувача (мм)">260</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Аератор Neoperl, гнучка підводка з нержавіючої сталі, кріпильна шпилька</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+      </offer>
+      <offer id="RO0083" available="true">
+        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-roho-r200125-1-14-ro0083</url>
+        <price>1011.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>f29182bf-eff0-403c-b666-edb86fc760bb</categoryId>
+        <picture>https://ol.partners/Products/Photo/7781255F-E021-4312-ADFB-48F090B31D37</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/80ad362b-d110-4827-8e06-84b894137e25/image_04_sharkran.jpg</picture>
+        <vendor>ROHO</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Кран кульовий Roho R200-125 - 1 1/4" (RO0083)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>RO0083</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0.02</param>
+        <param name="Вага ящ.">15.408</param>
+        <param name="Матеріал кульового затвора">Латунь</param>
+        <param name="Шар">Латунний</param>
+        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
+        <param name="Максимальний робочий тиск (бар)">32</param>
+        <param name="Тип з'єднання">Внутрішня-внутрішня</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Робоче середовище">Вода</param>
+        <param name="Торгова марка">ROHO</param>
+        <param name="Тип">Прямий</param>
+        <param name="Вид виробу">Кран кульовий для води</param>
+        <param name="Тип виробу">Крани кульові</param>
+        <param name="Країна бренду">Італія</param>
+        <param name="Країна виробник">Італія</param>
+        <param name="Призначення">Перекриття потоку в системах водопостачання та опалення</param>
+        <param name="Модель">R200-125</param>
+        <param name="H (мм)">64,00</param>
+        <param name="G (дюйм)">1 1/4</param>
+        <param name="F (мм)">17</param>
+        <param name="Діаметр підключення (дюйм)">1 1/4</param>
+        <param name="C (мм)">80,00</param>
+        <param name="Колір ручки / метелика">Червоний</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Покриття">Нікель</param>
+        <param name="Тип ручки">Важіль</param>
+        <param name="Гарантійний період (міс)">24</param>
+        <param name="Максимальна температура робочої рідини (°C)">150</param>
+      </offer>
+      <offer id="NF2968" available="true">
+        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-mini/kran-mini-gg-12nf410-nolf-nf2968</url>
+        <price>129.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1a1039c1-c24c-4cda-b42c-fd269459f182</categoryId>
+        <picture>https://ol.partners/Products/Photo/D1BA52D4-0ACB-430A-80A4-BF7704F0EBEE</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b3292e53-459b-4c88-986e-7c76440d1b0e/image_03_NF2968.jpg</picture>
+        <vendor>NOLF</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Кран "міні" ГГ 1/2"(NF.410) Nolf (NF2968)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>NF2968</vendorCode>
+        <param name="Од. в упак.">160</param>
+        <param name="Об'єм ящ.">0.018</param>
+        <param name="Вага ящ.">18</param>
+        <param name="Тип виробу">Крани кульові</param>
+        <param name="Вид виробу">Кран міні</param>
+        <param name="Тип">Прямий</param>
+        <param name="Торгова марка">NOLF</param>
+        <param name="Призначення">Перекриття потоку в системах водопостачання</param>
+        <param name="Модель">NF.410</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Робоче середовище">Вода</param>
+        <param name="Тип з'єднання">Внутрішня-внутрішня</param>
+        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
+        <param name="Матеріал кульового затвора">Латунь</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Максимальний робочий тиск (бар)">40</param>
+        <param name="A (мм)">42,00</param>
+        <param name="B (мм)">28,00</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
+        <param name="Вага (г)">108,00</param>
+        <param name="Діаметр (мм)">15</param>
+        <param name="C (мм)">32,00</param>
+        <param name="Колір ручки / метелика">Червоний</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Тип ручки">Метелик</param>
+        <param name="Гарантійний період (міс)">12</param>
+      </offer>
       <offer id="KR0247" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/trubi/polipropilenovi-trubi-ppr/polipropilenova-truba-pn16-koer-ppr-40x55-20-m-kr0247</url>
         <price>186.00</price>
@@ -337111,6 +337215,24 @@
         <param name="Покриття">Без покриття</param>
         <param name="Стиль">Класичний</param>
         <param name="Колір">Нержавіюча сталь</param>
+      </offer>
+      <offer id="AC3603" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct022180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-temnoshokoladnokorichneviy-ac3603</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>d217f005-58f7-4a01-91c9-5e327c44cc2f</categoryId>
+        <picture>https://ol.partners/Products/Photo/4581E3B5-3A9A-4B39-870D-32F12DED867F</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/7d5884b7-60b8-4675-a05f-c7cbe5c07673/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-022-180x180 з поліестеру із вбудованими магнітами (Колір темно-шоколадно-коричневий) (AC3603)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3603</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="NF3091" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/rizbovi-zyednannya/triynik-nikelovaniy-nolf-nfct06fn12fff-nf3091</url>
@@ -348678,7 +348800,7 @@
         <price>13748.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>3132911f-cdca-4d9e-8962-65eca0671d10</categoryId>
-        <picture>https://ol.partners/Products/Photo/E8C4C6EE-CF34-4342-910D-629FF91D3EFF</picture>
+        <picture>https://ol.partners/Products/Photo/4F27C579-871E-4E47-BF1D-1816894AC97E</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/238ce846-b7eb-4a88-b818-4b174d072e9a/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/238ce846-b7eb-4a88-b818-4b174d072e9a/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/238ce846-b7eb-4a88-b818-4b174d072e9a/image_04.jpg</picture>
@@ -351388,7 +351510,7 @@
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-umivalnika-mixxus-su30b-1-14x32-bez-vipusku-z-gnuchkoyu-trubkoyu-ta-vidvodom-dlya-pralnoi-mashini-324050-mi8521</url>
         <price>223.00</price>
         <currencyId>UAH</currencyId>
-        <categoryId>f75a5de2-f7e8-49c2-a6c8-28282e2497fe</categoryId>
+        <categoryId>40ba7f51-6add-418e-b30c-b61a5e4b699e</categoryId>
         <picture>https://ol.partners/Products/Photo/4C0D731B-6874-4BCF-9B9B-6840F442382F</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/5daee532-cdec-4db2-8a87-8c39d64ee12a/image_01.jpg</picture>
         <vendor>MIXXUS</vendor>
@@ -374158,7 +374280,7 @@
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-dlya-umivalnika-mixxus-su20-1-14x32-z-litim-vipuskom-gnuchkoyu-trubkoyu-324050-mi8517</url>
         <price>200.00</price>
         <currencyId>UAH</currencyId>
-        <categoryId>f75a5de2-f7e8-49c2-a6c8-28282e2497fe</categoryId>
+        <categoryId>40ba7f51-6add-418e-b30c-b61a5e4b699e</categoryId>
         <picture>https://ol.partners/Products/Photo/D9E4BB00-8748-438F-AB98-7FFD6CBBEC72</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/4fca1ec2-19ab-4532-8887-f4bf101dbfd8/image_01.jpg</picture>
         <vendor>MIXXUS</vendor>
@@ -377817,7 +377939,8 @@
         <param name="Тип виробу">Крани для пісуару</param>
         <param name="Вид виробу">Крани для пісуару</param>
         <param name="Країна бренду">Німеччина</param>
-        <param name="Керування">Сенсорне</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Колір">Хром</param>
         <param name="Мінімальний тиск (бар)">0,50</param>
         <param name="Максимальний тиск (бар)">10,00</param>
         <param name="Матеріал виробу">Латунь</param>
@@ -377826,8 +377949,6 @@
         <param name="Робочий тиск (бар)">1-5</param>
         <param name="Тип керування">Сенсорні</param>
         <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Колір">Хром</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Комплектація">Корпус, ущільнююча прокладка, зливний патрубок довжиною 18 см з гайкою, декоративна кришка, інструкція з експлуатації з гарантійним талоном</param>
@@ -417666,7 +417787,7 @@
         <price>16436.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>3132911f-cdca-4d9e-8962-65eca0671d10</categoryId>
-        <picture>https://ol.partners/Products/Photo/29A742FA-8713-4477-9CA1-D0CDF5E9D26E</picture>
+        <picture>https://ol.partners/Products/Photo/F7D38EBE-2CF9-4050-BAE5-CA00E2A11A1E</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/0bb9a97d-9061-4e99-a9c2-474294464f5f/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/0bb9a97d-9061-4e99-a9c2-474294464f5f/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/0bb9a97d-9061-4e99-a9c2-474294464f5f/image_05.jpg</picture>
@@ -426252,15 +426373,15 @@
         <param name="Форма">Універсальна</param>
         <param name="Гарантійний період (міс)">12</param>
       </offer>
-      <offer id="KR5660" available="false">
+      <offer id="KR5660" available="true">
         <url>https://ol.partners/products/opalyuvalni-kotli/komplektuyuchi-dlya-kotliv/komplekt-koaksialnogo-dimokhodu-dlya-kotla-koer-kch02-premium-1000-mm-60100-kr5660</url>
         <price>1296.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>6223d625-6ef3-4bcc-8968-4806d32ad8d1</categoryId>
         <picture>https://ol.partners/Products/Photo/2F94809C-E735-47A5-816E-68A0CACDB2D8</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Комплект коаксіального димоходу для котла KOER KCH.02 Premium 1000 мм, 60/100 (KR5660)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5660</vendorCode>
