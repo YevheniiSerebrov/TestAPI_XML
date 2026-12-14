@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-13 11:44">
+<yml_catalog date="2026-12-14 12:31">
   <shop>
     <name>O&amp;L</name>
     <company>O&amp;L</company>
@@ -8016,7 +8016,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/d50ce0db-7265-46cb-b0fa-044680e56081/image_04.jpg</picture>
         <vendor>ZERIX</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для ванни Zerix PUD7 045 (ZX2791)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX2791</vendorCode>
@@ -16104,7 +16104,7 @@
         <param name="Довжина виливу (мм)">10</param>
         <param name="Максимальна висота (см)">113</param>
       </offer>
-      <offer id="KR4789" available="true">
+      <offer id="KR4789" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-koer-ki1001602-z-nerzh-stali-sus304-kolir-nerzhaviyucha-stal-kr4789</url>
         <price>2612.00</price>
         <currencyId>UAH</currencyId>
@@ -16118,8 +16118,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/857bb00a-b32b-4881-b483-2f6e56a5017e/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/857bb00a-b32b-4881-b483-2f6e56a5017e/image_06.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для умивальника KOER KI-10016-02 з нерж. сталі SUS304 (Колір нержавіюча сталь) (KR4789)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR4789</vendorCode>
@@ -47222,15 +47222,15 @@
         <param name="Комплектація">Аератор Neoperl, гнучка підводка з нержавіючої сталі, кріпильна шпилька</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
-      <offer id="KB0018" available="true">
+      <offer id="KB0018" available="false">
         <url>https://ol.partners/products/nasosi-ta-aksesuari/gidroakumulyatori-dlya-sistem-vodopostachannya/gidroakumulyator-vertikalniy-koer-etk80v-80l-fiksovana-membrana-butyl-bezflantseviy-kb0018</url>
         <price>7290.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>1bf21a88-0666-4d6b-8dd7-1909fb997857</categoryId>
         <picture>https://ol.partners/Products/Photo/04A6E23A-1D5C-4421-8CEF-384AFC4A4F92</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Гідроакумулятор вертикальний KOER ETK-80V, 80л (фіксована мембрана BUTYL), безфланцевий (KB0018)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KB0018</vendorCode>
@@ -54141,7 +54141,7 @@
         <param name="Гарантійний період (міс)">96</param>
         <param name="Кількість (шт)">1</param>
       </offer>
-      <offer id="33202003" available="true">
+      <offer id="33202003" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-grohe-eurosmart-new-33202003</url>
         <price>5130.00</price>
         <currencyId>UAH</currencyId>
@@ -54155,8 +54155,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/5e9efe12-8983-4b7a-8820-d2720f724805/image_07.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/5e9efe12-8983-4b7a-8820-d2720f724805/image_04.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для кухні Grohe Eurosmart New (33202003)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>33202003</vendorCode>
@@ -94287,7 +94287,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/8a0f1164-c9fc-4c24-bb85-1b9acd71f850/image_06.png</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Шторки скляні на ванну розпашні KOER SR BS02-80x140-TR-01 прозоре скло 6мм хром (KR5401)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5401</vendorCode>
@@ -106356,7 +106356,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/748feca2-70ca-4d4d-8bf3-980acd75aef2/image_03.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для умивальника MIXXUS PREMIUM PATRICK 001 (Колір хром) (MI1656)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI1656</vendorCode>
@@ -109498,7 +109498,7 @@
         <param name="Гарантійний період (міс)">24</param>
         <param name="Діаметр підключення (дюйм)">1/2</param>
       </offer>
-      <offer id="KR5485" available="true">
+      <offer id="KR5485" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/zmishuvach-dlya-gigiyenichnogo-dushu-termostatichniy-vbudovaniy-koer-kb2402901-kolir-khrom-kr5485</url>
         <price>5549.00</price>
         <currencyId>UAH</currencyId>
@@ -109510,8 +109510,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/de3d1cb0-c77e-428f-89cb-5d6220124b22/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/de3d1cb0-c77e-428f-89cb-5d6220124b22/image_04.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для гігієнічного душу термостатичний вбудований KOER KB-24029-01 (Колір хром) (KR5485)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5485</vendorCode>
@@ -132994,14 +132994,14 @@
         <param name="Комплектація">Донний клапан з кришкою</param>
         <param name="Гарантійний період (міс)">24</param>
       </offer>
-      <offer id="HB0734" available="true">
+      <offer id="HB0734" available="false">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/politsi-u-vannu/politsya-kutova-sklyana-haiba-hb17072-dvoyarusna-hb0734</url>
         <price>996.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>d641d112-7a60-4a02-ac00-140626392199</categoryId>
         <picture>https://ol.partners/Products/Photo/867BF899-2996-4289-A1E0-1A64D0EBC73E</picture>
         <vendor>HAIBA</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Полиця кутова скляна Haiba HB1707-2 двоярусна (HB0734)</name>
         <description>&lt;![CDATA[]]&gt;</description>
@@ -198610,7 +198610,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/5e3c20b3-01ed-493c-b5db-798d122922d5/image_03.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душова кабіна з низьким піддоном MIXXUS LINES SCT01-90x90x198-TR GRAPHITE прозоре скло 6мм (MI6914)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI6914</vendorCode>
@@ -272387,7 +272387,7 @@
         <picture>https://ol.partners/Products/Photo/48AC44E7-D4D9-46A0-800D-E8BCD3B1EDCE</picture>
         <vendor>ZERIX</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Шторка для ванної ZERIX SCT-005-180x180 з поліестеру (Візерунок рожево-сірий) (ZX4989)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX4989</vendorCode>
@@ -280836,7 +280836,7 @@
         <param name="Покриття">З покриттям</param>
         <param name="Стиль">Модерн</param>
       </offer>
-      <offer id="40689001" available="true">
+      <offer id="40689001" available="false">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/paperotrimach/trimach-dlya-tualetnogo-paperu-grohe-essentials-new-40689001</url>
         <price>2430.00</price>
         <currencyId>UAH</currencyId>
@@ -280847,8 +280847,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/cddb029a-c138-48f5-a4dd-770d7c2f1f0b/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/cddb029a-c138-48f5-a4dd-770d7c2f1f0b/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Тримач для туалетного паперу Grohe Essentials New (40689001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>40689001</vendorCode>
@@ -290235,7 +290235,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/65ffe520-d025-4706-bbfe-47ff14a536d6/image_02.jpg</picture>
         <vendor>GROHE</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Гачок для халата Grohe Bau Cosmopolitan Neutral (40461001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>40461001</vendorCode>
@@ -300375,15 +300375,15 @@
         <param name="Колір ручки / метелика">Сталевий</param>
         <param name="Діаметр підключення (дюйм)">1/2</param>
       </offer>
-      <offer id="MX0005" available="true">
+      <offer id="MX0005" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-oregon-555-nut-kolir-khrom-mx0005</url>
         <price>1076.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>2f9e3fef-d7eb-4e20-bff8-96544e5f9157</categoryId>
         <picture>https://ol.partners/Products/Photo/48945D9B-7979-4264-94F6-A462216A1BDA</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для кухні MIXXUS OREGON 555 NUT (Колір хром) (MX0005)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MX0005</vendorCode>
@@ -309897,7 +309897,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/c5c5e1be-b523-41a2-a956-79fb7feb2333/image_02.jpg</picture>
         <vendor>GROHE</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Йорж для унітазу Grohe Essentials New (40374001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>40374001</vendorCode>
@@ -328934,7 +328934,7 @@
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
-      <offer id="NF3243" available="true">
+      <offer id="NF3243" available="false">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/grupa-bezpeki/grupa-bezpeki-nolf-nfc3001-1-nf3243</url>
         <price>555.00</price>
         <currencyId>UAH</currencyId>
@@ -328943,8 +328943,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/1caff54b-e3d1-4174-aff3-699381567527/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/1caff54b-e3d1-4174-aff3-699381567527/image_02.jpg</picture>
         <vendor>NOLF</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Група безпеки Nolf NFC.3001 - 1" (NF3243)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>NF3243</vendorCode>
@@ -354198,7 +354198,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a43ee607-2921-4c02-ade9-e835a558bfd5/image_01.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для кухні MIXXUS PREMIUM RIO 011 REFL.GRAY з гнучким виливом (Колір нерж+вилив сірий) (MI5816)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI5816</vendorCode>
@@ -378063,7 +378063,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/e66a11ca-2276-4732-af78-450bedcc79a8/image_02.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Кран для пісуара сенсорний MIXXUS PREMIUM PHOTO 031 з інфрачервоним датчиком (Колір хром) (MI2839)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI2839</vendorCode>
@@ -393799,7 +393799,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/f29330d7-164e-49b3-bf7d-cac874b14037/image_02.jpg</picture>
         <vendor>ZERIX</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для кухні Zerix TZH 722 з рефлективним виливом (ZX2947)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX2947</vendorCode>
@@ -402066,7 +402066,7 @@
         <param name="Розташування (орієнтація)">Універсальне</param>
         <param name="Поверхня">Глянцева</param>
       </offer>
-      <offer id="ZX5064" available="true">
+      <offer id="ZX5064" available="false">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/paperotrimach/paperotrimach-zerix-afb01033-zx5064</url>
         <price>192.00</price>
         <currencyId>UAH</currencyId>
@@ -402075,8 +402075,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/d3ec2fff-7742-445a-9dbb-79f995569e0c/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/d3ec2fff-7742-445a-9dbb-79f995569e0c/image_02.jpg</picture>
         <vendor>ZERIX</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Паперотримач Zerix AFB-0103-3 (ZX5064)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX5064</vendorCode>
@@ -426620,7 +426620,7 @@
         <param name="Гарантійний період (міс)">24</param>
         <param name="Максимальна температура робочої рідини (°C)">100</param>
       </offer>
-      <offer id="MI7066" available="false">
+      <offer id="MI7066" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/yorzhiki-dlya-unitazu/yorzhik-dlya-unitazu-universalniy-mixxus-premium-diversetb0101-ss-color-kolir-nerzhaviyka-mi7066</url>
         <price>653.00</price>
         <currencyId>UAH</currencyId>
@@ -426638,8 +426638,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/b2006263-e1fe-45cb-9004-5e97b414deb5/image_11.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/b2006263-e1fe-45cb-9004-5e97b414deb5/image_08.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Йоржик для унітазу універсальний MIXXUS PREMIUM DIVERSE-TB0101 SS COLOR (колір нержавійка) (MI7066)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI7066</vendorCode>
@@ -433465,7 +433465,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/d2125aea-90e9-4eca-9637-89f91adbfe7f/Image_04_kran_roho_4.jpg</picture>
         <vendor>ROHO</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Кран кульовий Roho R115-075B -3/4"х3/4" прямий Н/Г, ручка "метелик" чорна (RO0234)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>RO0234</vendorCode>
