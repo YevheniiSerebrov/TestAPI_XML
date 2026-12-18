@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-17 04:42">
+<yml_catalog date="2026-12-18 03:58">
   <shop>
     <name>O&amp;L</name>
     <company>O&amp;L</company>
@@ -41226,7 +41226,7 @@
         <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
         <param name="Тип керування">Одноважільні</param>
         <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Матеріал виробу">Латунь</param>
+        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
         <param name="Діаметр картриджа (мм)">35</param>
         <param name="Мінімальний тиск (бар)">0,50</param>
         <param name="Тип кріплення">Шпилька</param>
@@ -49458,7 +49458,7 @@
         <picture>https://ol.partners/Products/Photo/F250E939-2817-4C6B-A160-F02A56E7C9B8</picture>
         <vendor>MASTER</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Ексцентрики+чашк Master (комплект) (СС0512)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>СС0512</vendorCode>
@@ -60352,7 +60352,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a56d5214-a4d9-4d36-994d-dafc85c2f399/image_11.jpg</picture>
         <vendor>ZERIX</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Відро для сміття кругле ZERIX SOLO-TC0105 SS COLOR 5 л (колір нержавійка) (ZX5897)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX5897</vendorCode>
@@ -65649,7 +65649,7 @@
         <param name="Колір">Хром</param>
         <param name="Покриття">З покриттям</param>
       </offer>
-      <offer id="MI7087" available="true">
+      <offer id="MI7087" available="false">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/vidro-dlya-smittya/vidro-dlya-smittya-z-plavnim-zakrittyam-pryamokutne-mixxus-beveltc0112-ss-color-12l-kolir-nerzhaviyka-mi7087</url>
         <price>1690.00</price>
         <currencyId>UAH</currencyId>
@@ -65670,7 +65670,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/3f1fa1dc-7c02-4faa-9596-b4cfe82da150/image_15.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/3f1fa1dc-7c02-4faa-9596-b4cfe82da150/image_05.jpg</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Відро для сміття з плавним закриттям прямокутне MIXXUS BEVEL-TC0112 SS COLOR 12л (колір нержавійка) (MI7087)</name>
         <description>&lt;![CDATA[]]&gt;</description>
@@ -75674,7 +75674,7 @@
         <param name="Колір">Нержавіюча сталь</param>
         <param name="Покриття">Без покриття</param>
       </offer>
-      <offer id="41216KF0" available="true">
+      <offer id="41216KF0" available="false">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/gachki-dlya-rushnikiv/gachok-dlya-bannogo-khalata-grohe-selection-41216kf0</url>
         <price>2160.00</price>
         <currencyId>UAH</currencyId>
@@ -75682,8 +75682,8 @@
         <picture>https://ol.partners/Products/Photo/E37D236E-DC72-4DC1-8CC6-9C1201B2DA2F</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/790cc8aa-edd0-4c2b-a065-03659652714b/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Гачок для банного халата Grohe Selection (41216KF0)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>41216KF0</vendorCode>
@@ -121538,7 +121538,7 @@
         <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
         <param name="Тип кріплення">Шпилька</param>
         <param name="Довжина шланга підключення">50 см</param>
-        <param name="Матеріал виробу">Латунь</param>
+        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
         <param name="Максимальна температура води (°C)">90</param>
         <param name="Робочий тиск (бар)">1-5</param>
         <param name="Картридж чи кран букса">Картридж</param>
@@ -124264,7 +124264,7 @@
         <param name="Колір">Хром</param>
         <param name="Покриття">З покриттям</param>
       </offer>
-      <offer id="EP4029" available="false">
+      <offer id="EP4029" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/zyednannya-dlya-trub-z-polipropilenu/mufta-z-nakidnoyu-gaykoyu-europroduct-ep0104-25x34-ep4029</url>
         <price>54.00</price>
         <currencyId>UAH</currencyId>
@@ -124272,8 +124272,8 @@
         <picture>https://ol.partners/Products/Photo/48EDA26E-F883-4A8F-925C-F9A9863B72D8</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/d7be3a2c-bbc5-402d-95c7-be5ed5ef5ff5/image_01.jpg</picture>
         <vendor>EUROPRODUCT</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Муфта з накидною гайкою Europroduct EP.0104 - 25x3/4" (EP4029)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP4029</vendorCode>
@@ -126563,7 +126563,7 @@
         <picture>https://ol.partners/Products/Photo/887E07E9-5B43-4995-8897-0978759004C7</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для ванни MIXXUS DVE-006 з нерж. сталі SUS304 (Колір нерж) (SS2824)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>SS2824</vendorCode>
@@ -135714,7 +135714,7 @@
         <picture>https://ol.partners/Products/Photo/A7AAA4C0-1BEE-4F52-868A-24E9E3298ACE</picture>
         <vendor>EUROPRODUCT</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Кут 45 25x25 PPR Europroduct EP.0021 (EP4072)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP4072</vendorCode>
@@ -154434,7 +154434,7 @@
         <param name="Максимальний тиск (бар)">10,00</param>
         <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
         <param name="Довжина шланга підключення">50 см</param>
-        <param name="Матеріал виробу">Латунь</param>
+        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
         <param name="Мінімальна температура води (°C)">5</param>
         <param name="Тип керування">Одноважільні</param>
         <param name="Максимальна температура води (°C)">90</param>
@@ -173704,7 +173704,7 @@
         <param name="Колір">Хром</param>
         <param name="Покриття">З покриттям</param>
       </offer>
-      <offer id="KR6595" available="false">
+      <offer id="KR6595" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/rizbovi-zyednannya/ekstsentrik-12x20mm-mf-koer-kfr06mf20-kr6595</url>
         <price>214.00</price>
         <currencyId>UAH</currencyId>
@@ -173712,8 +173712,8 @@
         <picture>https://ol.partners/Products/Photo/66DF326F-2795-449E-AEDB-9B0B86496327</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/76431c2c-bd78-4373-b21e-13ccb872f1f7/image_02.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Ексцентрик 1/2"x20mm MF KOER KF.R06MF-20 (KR6595)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR6595</vendorCode>
@@ -196153,7 +196153,7 @@
         <param name="Колір">Нержавіюча сталь</param>
         <param name="Покриття">Без покриття</param>
       </offer>
-      <offer id="HB4009" available="false">
+      <offer id="HB4009" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-zi-zmishuvachem-haiba-milano-003j-graphite-kolir-grafit-hb4009</url>
         <price>9600.00</price>
         <currencyId>UAH</currencyId>
@@ -196167,7 +196167,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/5573921f-3c2b-4083-a111-1ca8931ce58d/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/5573921f-3c2b-4083-a111-1ca8931ce58d/image_01.jpg</picture>
         <vendor>HAIBA</vendor>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <availabilityStatus>Достатньо</availabilityStatus>
         <name>Душова колона зі змішувачем HAIBA MILANO 003-J GRAPHITE (Колір графіт) (HB4009)</name>
         <description>&lt;![CDATA[]]&gt;</description>
@@ -201830,7 +201830,7 @@
         <param name="Діаметр картриджа (мм)">35</param>
         <param name="Картридж чи кран букса">Картридж</param>
         <param name="Тип кріплення">Шпилька</param>
-        <param name="Матеріал виробу">Латунь</param>
+        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
         <param name="Довжина шланга підключення">50 см</param>
         <param name="Мінімальна температура води (°C)">5</param>
         <param name="Робочий тиск (бар)">1-5</param>
@@ -230687,7 +230687,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/2549509d-a3d5-4664-864d-e60e7f232ede/image_15.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Донний клапан для раковини універсальний (з/без переливу) KOER PW-11-01 автоматичний (Click-Clack) (Колір хром) 1 1/4'' (KR5790)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5790</vendorCode>
@@ -239602,7 +239602,7 @@
         <param name="Тип з'єднання">Різьба-пайка</param>
         <param name="Колір">Сірий</param>
       </offer>
-      <offer id="ZX5980" available="false">
+      <offer id="ZX5980" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-zerix-nel3125-zx5980</url>
         <price>1629.00</price>
         <currencyId>UAH</currencyId>
@@ -239610,8 +239610,8 @@
         <picture>https://ol.partners/Products/Photo/8D579EBE-E7DF-429F-8F1C-5F5C8D20D7FA</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/59207488-ece1-47f5-bae1-4167a74b929c/image_01.jpg</picture>
         <vendor>ZERIX</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для ванни ZERIX NEL3-125 (ZX5980)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX5980</vendorCode>
@@ -243839,7 +243839,7 @@
         <param name="Довжина шланга підключення">50 см</param>
         <param name="Тип кріплення">Шпилька</param>
         <param name="Максимальна температура води (°C)">90</param>
-        <param name="Матеріал виробу">Латунь</param>
+        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Комплектація">Гнучка підводка, аератор Neoperl з латунним кільцем, кріпильна шпилька</param>
@@ -267527,7 +267527,7 @@
         <picture>https://ol.partners/Products/Photo/7E8FD026-BAF0-4281-8B4B-D7E2BA17DE58</picture>
         <vendor>CRON</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для кухні CRON COLUMBIA 004 (Колір хром) (CR0207)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>CR0207</vendorCode>
@@ -311859,7 +311859,7 @@
         <param name="Довжина виливу (см)">31-35</param>
         <param name="Загальна довжина (мм)">390</param>
       </offer>
-      <offer id="KR3208" available="false">
+      <offer id="KR3208" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/kolektorna-shafa/shafa-kolektorna-koer-kr8022-930x580x110-vnutrishnya-kr3208</url>
         <price>3634.00</price>
         <currencyId>UAH</currencyId>
@@ -311871,8 +311871,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/44e97c08-0c68-47ae-a7d0-d2210c725df8/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/44e97c08-0c68-47ae-a7d0-d2210c725df8/image_04.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Шафа колекторна KOER KR.8022 930x580x110, внутрішня (KR3208)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR3208</vendorCode>
@@ -314264,7 +314264,7 @@
         <param name="Діаметр труби (мм)">12-54</param>
         <param name="Матеріал виробу">Метал</param>
       </offer>
-      <offer id="13255001" available="true">
+      <offer id="13255001" available="false">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/vilivi-dlya-zmishuvacha/viliv-dlya-vanni-grohe-bau-cosmopolitan-neutral-13255001</url>
         <price>2970.00</price>
         <currencyId>UAH</currencyId>
@@ -314274,8 +314274,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/44e71b51-6ece-4913-af4b-d1c1a3210b9c/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/44e71b51-6ece-4913-af4b-d1c1a3210b9c/image_03.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Вилив для ванни Grohe Bau Cosmopolitan Neutral (13255001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>13255001</vendorCode>
@@ -322861,8 +322861,8 @@
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>HB9696</vendorCode>
         <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.056</param>
+        <param name="Вага ящ.">14.65</param>
         <param name="Країна бренду">Чехія</param>
         <param name="Тип монтажу">Врізні</param>
         <param name="Країна виробник">Китай</param>
@@ -324616,15 +324616,15 @@
         <param name="вказівна стрілка">Ні</param>
         <param name="Клас точності">1,6</param>
       </offer>
-      <offer id="LE2791" available="true">
+      <offer id="LE2791" available="false">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/liyka-dlya-dushu-stelova-mixxus-sh18oh-black-300x200mm-kolir-chorniy-le2791</url>
         <price>653.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>e50f8ef1-76e6-47a1-a6ed-f2cd9e356ffd</categoryId>
         <picture>https://ol.partners/Products/Photo/2C26FCF4-7205-4280-ACC4-2CB47A83483F</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Лійка для душу стельова MIXXUS SH-18-OH BLACK 300x200мм (Колір чорний) (LE2791)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>LE2791</vendorCode>
@@ -327631,7 +327631,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/bc6a4f8c-369e-4df5-a905-28cc803923af/image_01.jpg</picture>
         <vendor>EUROPRODUCT</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Кран кульовий 1/2" ГШР Europroduct EP.210 (EP2945)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP2945</vendorCode>
@@ -330018,15 +330018,15 @@
         <param name="Торгова марка">KOER</param>
         <param name="Гарантійний період (міс)">84</param>
       </offer>
-      <offer id="MI6401" available="true">
+      <offer id="MI6401" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-champion-arco-009-euro-mi6401</url>
         <price>1160.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>24d317c0-5084-463f-84c1-67f9a35850ce</categoryId>
         <picture>https://ol.partners/Products/Photo/C4139ED3-A613-4CEB-88ED-926D3F94F81A</picture>
         <vendor>CHAMPION</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для ванни Champion Arco 009 (EURO) (MI6401)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI6401</vendorCode>
@@ -331980,7 +331980,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/c5b14339-143f-4fa5-a94e-cc8b8ee256e5/image_01.jpg</picture>
         <vendor>ZERIX</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Тримач для рушника поворотний (4 планки) Zerix AFB-0114 (ZX5046)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX5046</vendorCode>
@@ -344427,7 +344427,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/108a8ce6-2762-458e-b32f-640f445434fe/image_01.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Кран кульовий Koer 1 1/2" ГШР (KR.215) (KR0022)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR0022</vendorCode>
@@ -354123,7 +354123,7 @@
         <param name="Покриття">З покриттям</param>
         <param name="Стиль">Класичний</param>
       </offer>
-      <offer id="32837000" available="true">
+      <offer id="32837000" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-dusha/zmishuvachi-odnovazhilni-dlya-dusha/odnovazhilniy-zmishuvach-dlya-dushu-grohe-eurosmart-cosmopolitan-32837000</url>
         <price>5670.00</price>
         <currencyId>UAH</currencyId>
@@ -354136,8 +354136,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/86db5b95-8cac-4d68-85a0-399afc25d64c/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/86db5b95-8cac-4d68-85a0-399afc25d64c/image_02.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Одноважільний змішувач для душу Grohe Eurosmart Cosmopolitan (32837000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>32837000</vendorCode>
@@ -354547,7 +354547,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a43ee607-2921-4c02-ade9-e835a558bfd5/image_01.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для кухні MIXXUS PREMIUM RIO 011 REFL.GRAY з гнучким виливом (Колір нерж+вилив сірий) (MI5816)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI5816</vendorCode>
@@ -358560,7 +358560,7 @@
         <picture>https://ol.partners/Products/Photo/87C759B2-71C4-4535-876C-9DE060117774</picture>
         <vendor>KOER</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Гнучке підведення KOER KH-02-F1/2"xM10-1000 в силіконовій оболонці (пара) (KR3534)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR3534</vendorCode>
@@ -382485,7 +382485,7 @@
         <param name="Довжина виливу (см)">16-20</param>
         <param name="Висота змішувача (мм)">228</param>
       </offer>
-      <offer id="39449000" available="true">
+      <offer id="39449000" available="false">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/sistemi-instalyatsii/instalyatsiyniy-komplekt-5-v-1-grohe-rapid-39449000</url>
         <price>11286.00</price>
         <currencyId>UAH</currencyId>
@@ -382493,8 +382493,8 @@
         <picture>https://ol.partners/Products/Photo/75F5EC56-88D6-4BD6-80D5-7AE52409D1D6</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/2ea4fc12-5716-46d8-b886-0b90f934702a/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Інсталяційний комплект 5 в 1 Grohe Rapid (39449000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>39449000</vendorCode>
@@ -392887,7 +392887,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/32240b2b-99ac-42d8-afca-babd8e254c02/MI6072-MIXXUS-DAX-001-SH-3.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для умивальника MIXXUS DAX-001-SH EURO з гігієнічним душем з нерж. сталі SUS304 (Колір нерж) (MI6072)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI6072</vendorCode>
@@ -395574,7 +395574,7 @@
         <param name="Максимальна температура води (°C)">90</param>
         <param name="Мінімальна температура води (°C)">5</param>
       </offer>
-      <offer id="UA11183243" available="true">
+      <offer id="UA11183243" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/komplekt-dlya-gigiyenichnogo-dushu-grohe-cubeo-ua11183243</url>
         <price>12528.00</price>
         <currencyId>UAH</currencyId>
@@ -395582,8 +395582,8 @@
         <picture>https://ol.partners/Products/Photo/75143B2B-6143-4147-A1BA-8941940DF4FF</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/1d886c02-9fe1-4fb4-b245-fb52d03daef3/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Комплект для гігієнічного душу Grohe Cubeo (UA11183243)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>UA11183243</vendorCode>
@@ -402415,7 +402415,7 @@
         <param name="Розташування (орієнтація)">Універсальне</param>
         <param name="Поверхня">Глянцева</param>
       </offer>
-      <offer id="ZX5064" available="false">
+      <offer id="ZX5064" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/paperotrimach/paperotrimach-zerix-afb01033-zx5064</url>
         <price>192.00</price>
         <currencyId>UAH</currencyId>
@@ -402424,8 +402424,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/d3ec2fff-7742-445a-9dbb-79f995569e0c/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/d3ec2fff-7742-445a-9dbb-79f995569e0c/image_02.jpg</picture>
         <vendor>ZERIX</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Паперотримач Zerix AFB-0103-3 (ZX5064)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX5064</vendorCode>
@@ -402869,8 +402869,8 @@
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>HB9697</vendorCode>
         <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.021</param>
+        <param name="Вага ящ.">4.45</param>
         <param name="Тип монтажу">Настінні</param>
         <param name="Тип виробу">Душові колони</param>
         <param name="Модель">009-J</param>
@@ -420309,7 +420309,7 @@
         <picture>https://ol.partners/Products/Photo/7539F73F-009A-4FD9-9A16-5DD6B7676720</picture>
         <vendor>EUROPRODUCT</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Кут 45 Europroduct EP.0021 - 25x25 PPR (EP6255)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP6255</vendorCode>
