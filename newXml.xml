@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-19 03:54">
+<yml_catalog date="2026-12-20 03:43">
   <shop>
     <name>O&amp;L</name>
     <company>O&amp;L</company>
@@ -13903,7 +13903,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/7859a00d-f8ad-42e5-b5e0-3e96ab74d4fc/image_02.jpg</picture>
         <vendor>EUROPRODUCT</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Кран кульовий Europroduct EP.0111 - 20x20 (латунний куля) (EP4036)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP4036</vendorCode>
@@ -16853,15 +16853,15 @@
         <param name="Колір">Сталевий</param>
         <param name="Покриття">Нікель</param>
       </offer>
-      <offer id="BT1568" available="true">
+      <offer id="BT1568" available="false">
         <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/klyuch-dlya-radiatoriv/klyuch-dlya-radiatoriv-bitherm-tool9015-bt1568</url>
         <price>967.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>f31d6e78-f8a6-45d4-ae62-f0dfb2896ee6</categoryId>
         <picture>https://ol.partners/Products/Photo/49098D4A-B05F-440C-930E-F35F1F63B296</picture>
         <vendor>BITHERM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Ключ для радіаторів Bitherm TOOL-9015 (BT1568)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>BT1568</vendorCode>
@@ -42695,7 +42695,7 @@
         <param name="Група товару">Змішувачі</param>
         <param name="Країна бренду">Німеччина</param>
       </offer>
-      <offer id="26688000" available="true">
+      <offer id="26688000" available="false">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/verkhniy-dush-z-kronshteynom-do-steli-grohe-tempesta-250-cube-z-watersaving-26688000</url>
         <price>8370.00</price>
         <currencyId>UAH</currencyId>
@@ -42707,8 +42707,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/67f51d3c-bb01-42a7-bb42-f0f452805a69/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/67f51d3c-bb01-42a7-bb42-f0f452805a69/image_03.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Верхній душ з кронштейном до стелі Grohe Tempesta 250 Cube, з WaterSaving (26688000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26688000</vendorCode>
@@ -88638,7 +88638,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/2a8ade2b-f932-4d91-b8da-c2c82a6aa189/image_02.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для кухні MIXXUS PREMIUM RIO 011 REFL.WHITE з гнучким виливом (Колір нерж+вилив білий) (MI5814)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI5814</vendorCode>
@@ -101954,15 +101954,15 @@
         <param name="Покриття">Без покриття</param>
         <param name="Колір">Сталевий</param>
       </offer>
-      <offer id="MI2857" available="false">
+      <offer id="MI2857" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-vintage-bronze-001a-kolir-bronza-mi2857</url>
         <price>3000.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>7bd5f9e6-540a-4542-b449-789ef0743d5f</categoryId>
         <picture>https://ol.partners/Products/Photo/9A32CAE0-DD54-4969-9249-ADAE47D4E9DB</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для умивальника MIXXUS PREMIUM VINTAGE BRONZE 001-A (Колір бронза) (MI2857)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI2857</vendorCode>
@@ -119805,7 +119805,7 @@
         <param name="Ширина (мм)">70</param>
         <param name="Довжина (мм)">500</param>
       </offer>
-      <offer id="BT1555" available="true">
+      <offer id="BT1555" available="false">
         <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/klyuch-dlya-radiatoriv/klyuch-dlya-radiatoriv-bitherm-tool9015-bt1555</url>
         <price>967.00</price>
         <currencyId>UAH</currencyId>
@@ -119813,8 +119813,8 @@
         <picture>https://ol.partners/Products/Photo/0FB2F4F8-5FFA-4795-81E9-A017D3F300AF</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/06f0ff94-03a4-4a79-a4eb-df48a1845def/image_04.jpg</picture>
         <vendor>BITHERM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Ключ для радіаторів BITHERM TOOL-9015 (BT1555)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>BT1555</vendorCode>
@@ -154240,7 +154240,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/1639c177-4051-47a7-8626-b96f90e53beb/image_01.jpg</picture>
         <vendor>EUROPRODUCT</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для ванни EP MF 143 (EP0070)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP0070</vendorCode>
@@ -170479,7 +170479,7 @@
         <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
         <param name="Довжина виливу (см)">16-20</param>
       </offer>
-      <offer id="MI5815" available="false">
+      <offer id="MI5815" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-na-kukhnyu-z-gnuchkim-silikonovim-vilivom/zmishuvach-dlya-kukhni-mixxus-premium-rio-011-reflblack-z-gnuchkim-vilivom-kolir-nerzhviliv-chorniy-mi5815</url>
         <price>1732.00</price>
         <currencyId>UAH</currencyId>
@@ -170489,8 +170489,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/4f7665a8-e00c-4999-b144-6e2de1a18835/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/4f7665a8-e00c-4999-b144-6e2de1a18835/image_03.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для кухні MIXXUS PREMIUM RIO 011 REFL.BLACK з гнучким виливом (Колір нерж+вилив чорний) (MI5815)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI5815</vendorCode>
@@ -211382,15 +211382,15 @@
         <param name="Матеріал">Поліпропілен</param>
         <param name="Тип з'єднання">Пайка</param>
       </offer>
-      <offer id="MI2879" available="false">
+      <offer id="MI2879" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-dusha/zmishuvachi-odnovazhilni-dlya-dusha/zmishuvach-dlya-dushu-mixxus-premium-aura-003-kolir-khrom-mi2879</url>
         <price>1460.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>80401975-b3e9-4af1-8944-5e20d96a0d00</categoryId>
         <picture>https://ol.partners/Products/Photo/F7C35C6F-7DD1-4454-9E2F-3C64FC195364</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для душу MIXXUS PREMIUM AURA 003 (Колір хром) (MI2879)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI2879</vendorCode>
@@ -239685,15 +239685,15 @@
         <param name="Покриття">Без покриття</param>
         <param name="Колір">Нержавіюча сталь</param>
       </offer>
-      <offer id="MI2878" available="false">
+      <offer id="MI2878" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-dlya-kukhni-nastinni/zmishuvach-dlya-kukhni-mixxus-premium-aura-005-kolir-khrom-mi2878</url>
         <price>1623.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>2bd266ee-c645-4822-98b2-8002dcfe7e65</categoryId>
         <picture>https://ol.partners/Products/Photo/BEA4ED13-578A-47BD-838E-96F4A1F960BA</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для кухні MIXXUS PREMIUM AURA 005 (Колір хром) (MI2878)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI2878</vendorCode>
@@ -251076,15 +251076,15 @@
         <param name="Тип з'єднання">Різьбовий</param>
         <param name="Діаметр підключення (дюйм)">1/2</param>
       </offer>
-      <offer id="MI2880" available="false">
+      <offer id="MI2880" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-mixxus-premium-aura-006-euro-kolir-khrom-mi2880</url>
         <price>2220.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c2f36242-64cb-47db-b8a9-e32c00e667c8</categoryId>
         <picture>https://ol.partners/Products/Photo/6A73CE0C-A976-47E5-8EAB-A300CF179736</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для ванни MIXXUS PREMIUM AURA 006 EURO (Колір хром) (MI2880)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI2880</vendorCode>
@@ -354658,7 +354658,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a43ee607-2921-4c02-ade9-e835a558bfd5/image_01.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для кухні MIXXUS PREMIUM RIO 011 REFL.GRAY з гнучким виливом (Колір нерж+вилив сірий) (MI5816)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI5816</vendorCode>
@@ -358698,7 +358698,7 @@
         <picture>https://ol.partners/Products/Photo/9CC3A207-C668-4B01-AAC5-6F3CF078CF07</picture>
         <vendor>ZERIX</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для кухні з виходом для питної води Zerix LUX-021 Black з нерж. сталі SUS304 (ZX4870)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX4870</vendorCode>
@@ -378524,7 +378524,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/e66a11ca-2276-4732-af78-450bedcc79a8/image_02.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Кран для пісуара сенсорний MIXXUS PREMIUM PHOTO 031 з інфрачервоним датчиком (Колір хром) (MI2839)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI2839</vendorCode>
@@ -448025,7 +448025,7 @@
         <picture>https://ol.partners/Products/Photo/5720DB1C-5C51-4CBF-8B09-11426EA8B333</picture>
         <vendor>ZERIX</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Шланг для пральної машини Zerix SDF-350 (заливний, 350 см) (ZX4903)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX4903</vendorCode>
