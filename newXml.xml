@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-29 05:58">
+<yml_catalog date="2026-12-30 04:59">
   <shop>
     <name>O&amp;L</name>
     <company>O&amp;L</company>
@@ -1864,7 +1864,7 @@
         <param name="Ширина стрічки (мм)">9</param>
         <param name="Колір">Сталевий</param>
       </offer>
-      <offer id="26672001" available="false">
+      <offer id="26672001" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-sistema-nastinnogo-montazhu-z-termostatom-dlya-vanni-grohe-tempesta-system-250-26672001</url>
         <price>28566.00</price>
         <currencyId>UAH</currencyId>
@@ -1875,8 +1875,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/380c3f54-cec2-42e1-bffc-614dd1782558/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/380c3f54-cec2-42e1-bffc-614dd1782558/image_03.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душова система настінного монтажу з термостатом для ванни Grohe Tempesta System 250 (26672001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26672001</vendorCode>
@@ -3580,6 +3580,7 @@
         <param name="Тип керування">Одноважільні</param>
         <param name="Мінімальна температура води (°C)">5</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Сумісність з комплектуючою">HB9691 HAIBA CRT-008-30 Картридж 30 мм</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Шланг 150 см, ручна лійка 5 режимів розміром 11х27 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
       </offer>
@@ -5904,8 +5905,14 @@
         <price>1882.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c2f36242-64cb-47db-b8a9-e32c00e667c8</categoryId>
-        <picture>https://ol.partners/Products/Photo/F75CAA30-7BCD-4416-8BE6-DB6C342F49A8</picture>
+        <picture>https://ol.partners/Products/Photo/EF01E038-7B56-4A3B-8E97-1612F39FE095</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b8067f97-1b11-470e-858e-209d83363a73/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/b8067f97-1b11-470e-858e-209d83363a73/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b8067f97-1b11-470e-858e-209d83363a73/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b8067f97-1b11-470e-858e-209d83363a73/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b8067f97-1b11-470e-858e-209d83363a73/image_07.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b8067f97-1b11-470e-858e-209d83363a73/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b8067f97-1b11-470e-858e-209d83363a73/image_03.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>100</stock_quantity>
         <availabilityStatus>Достатньо</availabilityStatus>
@@ -6433,7 +6440,7 @@
         <param name="Країна виробник">Німеччина</param>
         <param name="Довжина виливу (мм)">167</param>
       </offer>
-      <offer id="38736000" available="false">
+      <offer id="38736000" available="true">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/klavishi-zmivu-ta-komplektuyuchi/zmivniy-klapan-grohe-38736000</url>
         <price>2430.00</price>
         <currencyId>UAH</currencyId>
@@ -6442,8 +6449,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/d5d389fc-5a93-4e27-83e9-e107beb45f48/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/d5d389fc-5a93-4e27-83e9-e107beb45f48/image_02.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змивний клапан Grohe (38736000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>38736000</vendorCode>
@@ -20207,7 +20214,7 @@
         <param name="Колір">Хром</param>
         <param name="Матеріал">Латунь</param>
       </offer>
-      <offer id="37095000" available="false">
+      <offer id="37095000" available="true">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/sistemi-instalyatsii/napovnyuyuchiy-klapan-grohe-dallyfvent-37095000</url>
         <price>2052.00</price>
         <currencyId>UAH</currencyId>
@@ -20215,8 +20222,8 @@
         <picture>https://ol.partners/Products/Photo/E8B13B6D-CC5B-4A0A-9D7D-96DCC8BAD123</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/363f0e54-9fd4-49b5-8883-a4c717e096ac/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Наповнюючий клапан Grohe Dally-Fvent (37095000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>37095000</vendorCode>
@@ -21496,6 +21503,7 @@
         <param name="Вага ящ.">22</param>
         <param name="Комплектація">Аератор Neoperl, гнучка підводка з нержавіючої сталі (450 мм, 1/2"), гайка кріплення, гумові прокладки</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Сумісність з комплектуючою">HB9692 HAIBA CRT-013-26 Картридж 26 мм</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Тип виливу">Литий</param>
         <param name="Покриття">З покриттям</param>
@@ -24391,7 +24399,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/1e548206-5260-40e1-ba82-c918241630ae/image_01.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Комплект: мийка, змішувач, диспенсер, сушарка для посуду MIXXUS SET-7843D-220x1.0-SATIN (Колір нерж) (MX0583)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MX0583</vendorCode>
@@ -31626,7 +31634,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/4c59f6c3-2d0a-488a-b592-a72e021c93d8/image_02.jpg</picture>
         <vendor>HAIBA</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Мийка кухонна HAIBA 74x48 (satin) (HB0561)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>HB0561</vendorCode>
@@ -32030,7 +32038,7 @@
         <param name="Тип виробу">Змішувачі для ванни</param>
         <param name="Модель">006</param>
       </offer>
-      <offer id="26689001" available="false">
+      <offer id="26689001" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-sistema-z-termostatom-dlya-nastinnogo-montazhu-grohe-tempesta-system-250-cube-26689001</url>
         <price>19170.00</price>
         <currencyId>UAH</currencyId>
@@ -32049,8 +32057,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/83ec7aec-ecae-4b37-a169-37b1741613f9/image_06.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/83ec7aec-ecae-4b37-a169-37b1741613f9/image_11.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Душова система з термостатом для настінного монтажу Grohe Tempesta System 250 Cube (26689001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26689001</vendorCode>
@@ -33652,7 +33660,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/42de6ac6-8b34-46ca-8a4b-95cc1e1de3e9/image_07.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина підвісна-накладна MIXXUS PREMIUM QUADRO-0206 600х360х130mm (отвір під змішувач, перелив) (MP6509)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6509</vendorCode>
@@ -44848,7 +44856,7 @@
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Загальна довжина (мм)">120</param>
       </offer>
-      <offer id="32321002" available="false">
+      <offer id="32321002" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-z-visuvnim-vilivom-dlya-kukhni/zmishuvach-dlya-kukhni-z-visuvnim-vilivom-grohe-minta-32321002</url>
         <price>12690.00</price>
         <currencyId>UAH</currencyId>
@@ -44860,8 +44868,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/d52e2825-d244-441f-b73d-47661e17388d/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/d52e2825-d244-441f-b73d-47661e17388d/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для кухні з висувним виливом Grohe Minta (32321002)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>32321002</vendorCode>
@@ -55705,6 +55713,10 @@
         <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
         <param name="Діаметр картриджа (мм)">35</param>
         <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Сумісність з комплектуючою">HB9691 HAIBA CRT-008-30 Картридж 30 мм</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, тримач для лійки</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Модель">009</param>
         <param name="Країна виробник">Китай</param>
         <param name="Країна бренду">Китай</param>
@@ -55714,9 +55726,6 @@
         <param name="Тип виробу">Душові системи вбудованого монтажу</param>
         <param name="Серія">GAUDI</param>
         <param name="Вид виробу">Душові системи вбудованого монтажу на 3 режими</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, тримач для лійки</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Покриття">З покриттям</param>
         <param name="Колір">Хром</param>
       </offer>
@@ -62654,7 +62663,7 @@
         <param name="Стиль">Класичний</param>
         <param name="Покриття">З покриттям</param>
       </offer>
-      <offer id="38505000" available="false">
+      <offer id="38505000" available="true">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/klavishi-zmivu-ta-komplektuyuchi/panel-zmivu-grohe-skate-air-dlya-unitazu-vertikalna-38505000</url>
         <price>1839.00</price>
         <currencyId>UAH</currencyId>
@@ -62669,8 +62678,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/223e6b15-c927-46bb-89cc-e7e79d9d2460/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/223e6b15-c927-46bb-89cc-e7e79d9d2460/image_07.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Панель змиву Grohe Skate Air для унітазу вертикальна (38505000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>38505000</vendorCode>
@@ -63659,6 +63668,7 @@
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
         <param name="Особливості">Розміри ручної лійки: 26х10,8 см. Розміри стельової лійки: 20,5х30,5 см. Максимальна висота 135 см. Мінімальна висота 77 см.</param>
+        <param name="Сумісність з комплектуючою">HB9691 HAIBA CRT-008-30 Картридж 30 мм</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Торгова марка">HAIBA</param>
         <param name="Тип монтажу">Настінні</param>
@@ -65010,7 +65020,7 @@
         <param name="Колір">Хром</param>
         <param name="Покриття">З покриттям</param>
       </offer>
-      <offer id="MI7087" available="false">
+      <offer id="MI7087" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/vidro-dlya-smittya/vidro-dlya-smittya-z-plavnim-zakrittyam-pryamokutne-mixxus-beveltc0112-ss-color-12l-kolir-nerzhaviyka-mi7087</url>
         <price>1690.00</price>
         <currencyId>UAH</currencyId>
@@ -65031,7 +65041,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/3f1fa1dc-7c02-4faa-9596-b4cfe82da150/image_15.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/3f1fa1dc-7c02-4faa-9596-b4cfe82da150/image_05.jpg</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Відро для сміття з плавним закриттям прямокутне MIXXUS BEVEL-TC0112 SS COLOR 12л (колір нержавійка) (MI7087)</name>
         <description>&lt;![CDATA[]]&gt;</description>
@@ -75035,7 +75045,7 @@
         <param name="Колір">Нержавіюча сталь</param>
         <param name="Покриття">Без покриття</param>
       </offer>
-      <offer id="41216KF0" available="false">
+      <offer id="41216KF0" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/gachki-dlya-rushnikiv/gachok-dlya-bannogo-khalata-grohe-selection-41216kf0</url>
         <price>2160.00</price>
         <currencyId>UAH</currencyId>
@@ -75043,8 +75053,8 @@
         <picture>https://ol.partners/Products/Photo/E37D236E-DC72-4DC1-8CC6-9C1201B2DA2F</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/790cc8aa-edd0-4c2b-a065-03659652714b/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Гачок для банного халата Grohe Selection (41216KF0)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>41216KF0</vendorCode>
@@ -100946,7 +100956,7 @@
         <param name="Стиль">Класичний</param>
         <param name="Загальна довжина (мм)">160</param>
       </offer>
-      <offer id="26692001" available="false">
+      <offer id="26692001" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-sistema-grohe-tempesta-system-250-cube-z-odnovazhilniy-zmishuvach-nastin-montazhu-26692001</url>
         <price>17226.00</price>
         <currencyId>UAH</currencyId>
@@ -100958,8 +100968,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/7d6033af-dfab-4304-84d3-7fbcbcd9984a/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/7d6033af-dfab-4304-84d3-7fbcbcd9984a/image_03.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душова система Grohe Tempesta System 250 Cube з одноважільний змішувач настін. монтажу (26692001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26692001</vendorCode>
@@ -110080,7 +110090,7 @@
         <param name="Тип монтажу">Врізні</param>
         <param name="Тип виробу">Змішувачі для кухні</param>
       </offer>
-      <offer id="38732SH0" available="false">
+      <offer id="38732SH0" available="true">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/klavishi-zmivu-ta-komplektuyuchi/panel-zmivu-grohe-skate-cosmopolitan-38732sh0</url>
         <price>1599.00</price>
         <currencyId>UAH</currencyId>
@@ -110094,8 +110104,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/9dfbbfb3-7b40-4c20-baa6-9b8972b39e7e/image_06.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/9dfbbfb3-7b40-4c20-baa6-9b8972b39e7e/image_08.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Панель змиву Grohe Skate Cosmopolitan (38732SH0)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>38732SH0</vendorCode>
@@ -110750,6 +110760,7 @@
         <param name="Стиль">Модерн</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Сумісність з комплектуючою">HB9690 HAIBA CRT-007-30 Картридж 30 мм</param>
         <param name="Комплектація">Шланг 150 см, ручна лійка 5 режимів розміром 11х27 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
       </offer>
       <offer id="HB3907" available="false">
@@ -115311,15 +115322,15 @@
         <param name="Покриття">З покриттям</param>
         <param name="Колір">Хром</param>
       </offer>
-      <offer id="40911000" available="false">
+      <offer id="40911000" available="true">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/klavishi-zmivu-ta-komplektuyuchi/reviziyniy-korob-dlya-paneley-zmivu-malogo-rozmiru-grohe-rapid-sl-40911000</url>
         <price>648.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>7f7e428c-ede9-49d4-adc5-3d29a57e91d7</categoryId>
         <picture>https://ol.partners/Products/Photo/2950BDCF-22EA-4068-9B20-7C33B2EF9D0B</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Ревізійний короб для панелей змиву малого розміру Grohe Rapid SL (40911000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>40911000</vendorCode>
@@ -116075,6 +116086,7 @@
         <param name="Колір">Хром</param>
         <param name="Вилив">Короткий вилив</param>
         <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
+        <param name="Сумісність з комплектуючою">HB9691 HAIBA CRT-008-30 Картридж 30 мм</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Особливості">Розміри ручної лійки: 26х10,8 см. Розміри стельової лійки: 20,5х30,5 см. Максимальна висота 135 см. Мінімальна висота 77 см.</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
@@ -116429,7 +116441,7 @@
         <param name="Загальна довжина (мм)">250</param>
         <param name="Довжина виливу (см)">16-20</param>
       </offer>
-      <offer id="UA126112M3" available="true">
+      <offer id="UA126112M3" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/komplekti-zmishuvachiv-dlya-vannoi/nabir-zmishuvachiv-3-v-1-dlya-vanni-grohe-eurosmart-cosmopolitan-ua126112m3</url>
         <price>12582.00</price>
         <currencyId>UAH</currencyId>
@@ -116437,8 +116449,8 @@
         <picture>https://ol.partners/Products/Photo/79C48A76-8A40-4EF5-BCED-A5E374554C8F</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/b77f4395-4de5-42d6-9c61-ff6fb378e9bd/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Набiр змiшувачiв 3 в 1 для ванни Grohe Eurosmart Cosmopolitan (UA126112M3)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>UA126112M3</vendorCode>
@@ -121065,7 +121077,7 @@
         <param name="Довжина виливу (мм)">125</param>
         <param name="Максимальна висота (см)">148</param>
       </offer>
-      <offer id="MP6540" available="false">
+      <offer id="MP6540" available="true">
         <url>https://ol.partners/products/keramika/rakovini/rakovina-nakladna-mixxus-premium-diverse0112-455kh325kh135mm-mp6540</url>
         <price>3125.00</price>
         <currencyId>UAH</currencyId>
@@ -121079,8 +121091,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a00c0689-43f1-4100-ab84-91d2d33829a0/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/a00c0689-43f1-4100-ab84-91d2d33829a0/image_06.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина накладна MIXXUS PREMIUM DIVERSE-0112 455х325х135mm (MP6540)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6540</vendorCode>
@@ -121264,14 +121276,14 @@
         <param name="Стиль">Класичний</param>
         <param name="Тип виливу">Литий</param>
       </offer>
-      <offer id="MI2829" available="false">
+      <offer id="MI2829" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-visokiyimixxus-sus001high-black-z-nerzh-stali-sus304-kolir-chorniy-mi2829</url>
         <price>1268.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>e6149f82-081b-434b-be9a-09042e3129a0</categoryId>
         <picture>https://ol.partners/Products/Photo/1CA50305-027F-4921-B827-7254EC217461</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для умивальника високийиMIXXUS SUS-001-HIGH BLACK з нерж. сталі SUS304 (Колір чорний) (MI2829)</name>
         <description>&lt;![CDATA[]]&gt;</description>
@@ -123193,7 +123205,7 @@
         <param name="Покриття">Нікель</param>
         <param name="Тип ручки">Метелик</param>
       </offer>
-      <offer id="HB0062" available="false">
+      <offer id="HB0062" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-haiba-dominox-140-euro-bronze-kolir-bronza-hb0062</url>
         <price>2915.00</price>
         <currencyId>UAH</currencyId>
@@ -123202,7 +123214,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/44692400-fc5c-42c2-839f-df8c3badd31e/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/44692400-fc5c-42c2-839f-df8c3badd31e/image_02.jpg</picture>
         <vendor>HAIBA</vendor>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для ванни HAIBA DOMINOX 140 EURO BRONZE (Колір бронза) (HB0062)</name>
         <description>&lt;![CDATA[]]&gt;</description>
@@ -127849,7 +127861,7 @@
         <param name="Покриття">З покриттям</param>
         <param name="Матеріал виробу">Нержавіюча сталь</param>
       </offer>
-      <offer id="27513001" available="false">
+      <offer id="27513001" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/gigiyenichniy-dushoviy-nabir-grohe-tempestaf-trigger-spray-27513001</url>
         <price>1782.00</price>
         <currencyId>UAH</currencyId>
@@ -127862,8 +127874,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a391f129-c404-43ec-a795-d6f9d6acde4a/image_06.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/a391f129-c404-43ec-a795-d6f9d6acde4a/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Гігієнічний душовий набір Grohe Tempesta-F Trigger Spray (27513001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>27513001</vendorCode>
@@ -130056,8 +130068,13 @@
         <price>1452.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>65f219e2-1363-4b79-a7af-cedb5a27eeb7</categoryId>
-        <picture>https://ol.partners/Products/Photo/825349B3-14EF-4CFF-9F94-337E6897DECC</picture>
+        <picture>https://ol.partners/Products/Photo/492EEC7B-925F-45AE-BEBE-C94ED2CA6A86</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/1ca69b09-d81c-4e9a-828f-139a7f2abafa/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/1ca69b09-d81c-4e9a-828f-139a7f2abafa/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/1ca69b09-d81c-4e9a-828f-139a7f2abafa/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/1ca69b09-d81c-4e9a-828f-139a7f2abafa/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/1ca69b09-d81c-4e9a-828f-139a7f2abafa/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/1ca69b09-d81c-4e9a-828f-139a7f2abafa/image_04.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>100</stock_quantity>
         <availabilityStatus>Достатньо</availabilityStatus>
@@ -137353,6 +137370,7 @@
         <param name="Матеріал виробу">Кераміка</param>
         <param name="Діаметр картриджа (мм)">26</param>
         <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Сумісність з комплектуючою">HB9581 GAUDI 001 (NUT); HB9583 GAUDI 001 (NUT) BRUSHED GOLD; HB9703 GAUDI 001 (NUT) ROSE GOLD; HB9642 GAUDI 001 (NUT) GRAPHITE; HB9592 GAUDI 001 HIGH (NUT); HB9597 GAUDI 001 HIGH (NUT) BRUSHED GOLD; HB9704 GAUDI 001 HIGH (NUT) ROSE GOLD; HB9596 GAUDI</param>
         <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="MP6464" available="true">
@@ -137622,7 +137640,7 @@
         <param name="Комплектація">Шланг 150 см, лійка розміром 8х20 см, чашки, ексцентрики, гумові прокладки, настінний тримач для лійки</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
-      <offer id="MP6569" available="false">
+      <offer id="MP6569" available="true">
         <url>https://ol.partners/products/keramika/rakovini/rakovina-vrizna-na-stilnitsyu-mixxus-premium-ellipse1601-600kh400kh190mm-pereliv-mp6569</url>
         <price>3497.00</price>
         <currencyId>UAH</currencyId>
@@ -137637,8 +137655,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/71569f77-43ae-4061-b1bf-7ce6631176d5/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/71569f77-43ae-4061-b1bf-7ce6631176d5/image_03.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина врізна на стільницю MIXXUS PREMIUM ELLIPSE-1601 600х400х190mm (перелив) (MP6569)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6569</vendorCode>
@@ -139973,7 +139991,7 @@
         <param name="Модель">NFC.T06FFM-N</param>
         <param name="Гарантійний період (міс)">84</param>
       </offer>
-      <offer id="30567000" available="false">
+      <offer id="30567000" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/odnovazhilniy-zmishuvach-dlya-miyki-grohe-eurosmart-30567000</url>
         <price>7506.00</price>
         <currencyId>UAH</currencyId>
@@ -139988,8 +140006,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/156e25d8-cf49-4a6b-8ee1-98a0f89ae58f/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/156e25d8-cf49-4a6b-8ee1-98a0f89ae58f/image_04.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Одноважільний змішувач для мийки Grohe Eurosmart (30567000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>30567000</vendorCode>
@@ -140836,7 +140854,7 @@
         <param name="Гарантійний період (міс)">120</param>
         <param name="Комплектація">3 кронштейна для кріплення, відведення повітря (кран Маєвського), заглушка, 6 шурупів з дюбелем, 6 пластикових фіксатора-прокладки</param>
       </offer>
-      <offer id="38505KF0" available="false">
+      <offer id="38505KF0" available="true">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/klavishi-zmivu-ta-komplektuyuchi/panel-zmivu-grohe-skate-air-dlya-unitazu-vertikalna-38505kf0</url>
         <price>4199.00</price>
         <currencyId>UAH</currencyId>
@@ -140851,8 +140869,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/984cbb0d-beb0-4bf7-bf53-1d9908bd21f3/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/984cbb0d-beb0-4bf7-bf53-1d9908bd21f3/image_04.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Панель змиву Grohe Skate Air для унітазу вертикальна (38505KF0)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>38505KF0</vendorCode>
@@ -144542,6 +144560,7 @@
         <param name="Вага ящ.">17.3</param>
         <param name="Діаметр підключення (мм)">10</param>
         <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
         <param name="Торгова марка">ZERIX</param>
         <param name="Країна бренду">Чехія</param>
         <param name="Вид виробу">Різне</param>
@@ -151878,7 +151897,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/7d44ca29-6ac7-4bf2-8148-f4c21de5bbda/image_03.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина моноблок MIXXUS PREMIUM QUADRO-1101 410х410х850mm (MP6574)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6574</vendorCode>
@@ -158251,7 +158270,7 @@
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
-      <offer id="23338001" available="true">
+      <offer id="23338001" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-bide/odnovazhilni-zmishuvachi-dlya-bide/odnovazhilniy-zmishuvach-dlya-bide-grohe-bauloop-new-23338001</url>
         <price>4050.00</price>
         <currencyId>UAH</currencyId>
@@ -158261,8 +158280,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a2e4aa6d-d671-4245-b95c-eeb9cbb76b35/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/a2e4aa6d-d671-4245-b95c-eeb9cbb76b35/image_03.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Одноважільний змішувач для біде Grohe BauLoop New (23338001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>23338001</vendorCode>
@@ -158748,15 +158767,15 @@
         <param name="Вид виробу">Бачок до унітазу-компакту</param>
         <param name="Серія">WAVE</param>
       </offer>
-      <offer id="47483000" available="false">
+      <offer id="47483000" available="true">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/kartridzhi-dlya-zmishuvacha/kartridzh-kompaktniy-termostatichniy-grohe-34-47483000</url>
         <price>4374.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>3e262128-1de7-4a09-b68f-82ea7e796adf</categoryId>
         <picture>https://ol.partners/Products/Photo/806F986C-AB06-4E59-B094-6665E44D0C6E</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Картридж компактний термостатичний Grohe 3/4 (47483000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>47483000</vendorCode>
@@ -159563,7 +159582,7 @@
         <param name="Гарантія на корпус змішувача (міс)">12</param>
         <param name="Гарантія на деталі змішувача (міс)">1</param>
       </offer>
-      <offer id="MP6719" available="false">
+      <offer id="MP6719" available="true">
         <url>https://ol.partners/products/keramika/rakovini/rakovina-pidvisnanakladna-mixxus-premium-quadro0204-600kh420kh130mm-otvir-pid-zmishuvach-pereliv-mp6719</url>
         <price>3944.00</price>
         <currencyId>UAH</currencyId>
@@ -159577,8 +159596,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/e5710002-d5d0-4abe-915d-614176b71991/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/e5710002-d5d0-4abe-915d-614176b71991/image_06.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина підвісна-накладна MIXXUS PREMIUM QUADRO-0204 600х420х130mm (отвір під змішувач, перелив) (MP6719)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6719</vendorCode>
@@ -170293,7 +170312,7 @@
         <picture>https://ol.partners/Products/Photo/104CFA88-72F2-4EB7-AA18-6EF43AE71A73</picture>
         <vendor>ZERIX</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Шторка для ванної ZERIX SCT-006-180x180 з поліестеру (Візерунок синьо-білий) (ZX4990)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX4990</vendorCode>
@@ -173687,7 +173706,7 @@
         <param name="Комплектація">Гнучка підводка, аератор, кріпильна гайка</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
-      <offer id="26907003" available="false">
+      <offer id="26907003" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-shtangi-ta-podovzhuvachi/dushoviy-garnitur-grohe-tempesta-cube-110-2-rezhimi-26907003</url>
         <price>3186.00</price>
         <currencyId>UAH</currencyId>
@@ -173700,8 +173719,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/c9078736-aaac-452b-afa3-357c105fa002/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/c9078736-aaac-452b-afa3-357c105fa002/image_02.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Душовий гарнітур Grohe Tempesta Cube 110, 2 режими (26907003)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26907003</vendorCode>
@@ -174944,7 +174963,7 @@
         <param name="Матеріал">Поліпропілен</param>
         <param name="Тип з'єднання">Пайка</param>
       </offer>
-      <offer id="KR5821" available="true">
+      <offer id="KR5821" available="false">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/ustatkuvannya-dlya-montazhu/payalniki-dlya-ppr-trub/komplekt-nasadok-dlya-payalnika-ppr-kolir-siniy-20mm25mm32mm-koer-wsset-kr5821</url>
         <price>945.00</price>
         <currencyId>UAH</currencyId>
@@ -174952,8 +174971,8 @@
         <picture>https://ol.partners/Products/Photo/B852CFF7-4763-4AFD-9C38-B60CF59C27C2</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/c2e63338-ad17-43af-aa5c-d8777df36033/image_02.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Комплект насадок для паяльника PPR (колір синій) 20мм,25мм,32мм KOER WS-SET (KR5821)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5821</vendorCode>
@@ -181228,7 +181247,7 @@
         <param name="Тип монтажу">Врізні</param>
         <param name="Торгова марка">HAIBA</param>
       </offer>
-      <offer id="MP6503" available="false">
+      <offer id="MP6503" available="true">
         <url>https://ol.partners/products/keramika/rakovini/rakovina-nakladna-mixxus-premium-quadro0207-480kh260kh125mm-otvir-pid-zmishuvach-mp6503</url>
         <price>2604.00</price>
         <currencyId>UAH</currencyId>
@@ -181242,8 +181261,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/1f95bffd-232f-4a7f-81a2-54134dbcdfa6/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/1f95bffd-232f-4a7f-81a2-54134dbcdfa6/image_03.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина накладна MIXXUS PREMIUM QUADRO-0207 480х260х125mm (отвір під змішувач) (MP6503)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6503</vendorCode>
@@ -182896,6 +182915,7 @@
         <param name="Довжина виливу (см)">11-15</param>
         <param name="Комплектація">Аератор Neoperl, гнучке підведення з нержавіючої сталі, кріпильна гайка, гумові прокладки</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Сумісність з комплектуючою">HB9692 HAIBA CRT-013-26 Картридж 26 мм</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
       <offer id="KP0195" available="true">
@@ -187108,7 +187128,7 @@
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Гнучка підводка, аератор, кріпильний елемент</param>
       </offer>
-      <offer id="KR4982" available="true">
+      <offer id="KR4982" available="false">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/liyka-dlya-dushu-stelova-koer-kp040105oh-250-mm-kolir-chorniy-kr4982</url>
         <price>884.00</price>
         <currencyId>UAH</currencyId>
@@ -187116,8 +187136,8 @@
         <picture>https://ol.partners/Products/Photo/65DBF678-BBFC-480C-8591-042F5DC5B994</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/bafd4944-c168-4c2f-8fb5-c69f1cf0954b/image_01.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Лійка для душу стельова KOER KP-0401-05-OH, 250 мм (Колір чорний) (KR4982)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR4982</vendorCode>
@@ -187404,7 +187424,7 @@
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Стоп лійка, тримач для лійки</param>
       </offer>
-      <offer id="27598003" available="false">
+      <offer id="27598003" available="true">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/dushoviy-garnitur-grohe-tempesta-110-2-rezhimi-strumenyu-27598003</url>
         <price>2700.00</price>
         <currencyId>UAH</currencyId>
@@ -187412,8 +187432,8 @@
         <picture>https://ol.partners/Products/Photo/523E1185-4C49-4645-B22E-BA451B230158</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/2675cd90-e961-4c29-a1aa-3504abeb02fd/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душовий гарнітур Grohe Tempesta 110, 2 режими струменю (27598003)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>27598003</vendorCode>
@@ -196565,8 +196585,13 @@
         <price>1959.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>65f219e2-1363-4b79-a7af-cedb5a27eeb7</categoryId>
-        <picture>https://ol.partners/Products/Photo/BD76E3F1-870A-4054-985B-EB93AE7D50BE</picture>
+        <picture>https://ol.partners/Products/Photo/62550990-A04A-480F-9095-44B6842206C3</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/5cda55d4-bb98-4776-ae98-d8e43ca62992/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/5cda55d4-bb98-4776-ae98-d8e43ca62992/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/5cda55d4-bb98-4776-ae98-d8e43ca62992/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/5cda55d4-bb98-4776-ae98-d8e43ca62992/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/5cda55d4-bb98-4776-ae98-d8e43ca62992/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/5cda55d4-bb98-4776-ae98-d8e43ca62992/image_05.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>100</stock_quantity>
         <availabilityStatus>Достатньо</availabilityStatus>
@@ -200583,7 +200608,7 @@
         <param name="Тип виливу">Поворотний</param>
       </offer>
       <offer id="MI6575" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-z-reflektornim-vilivom-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-dany-011-nut-reflgrey-z-gnuchkim-vilivom-bez-pidvedennya-kolir-khromviliv-siriy-mi6575</url>
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-na-kukhnyu-z-gnuchkim-silikonovim-vilivom/zmishuvach-dlya-kukhni-mixxus-dany-011-nut-reflgrey-z-gnuchkim-vilivom-bez-pidvedennya-kolir-khromviliv-siriy-mi6575</url>
         <price>838.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>6d731346-5a1f-4c46-b1b9-51049f61a2b2</categoryId>
@@ -207410,6 +207435,7 @@
         <param name="Вага ящ.">20</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Сумісність з комплектуючою">HB9690 HAIBA CRT-007-30 Картридж 30 мм</param>
         <param name="Комплектація">Шланг 150 см, ручна лійка 5 режимів розміром 11х27 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
         <param name="Країна бренду">Китай</param>
         <param name="Група товару">Змішувачі</param>
@@ -224638,8 +224664,14 @@
         <price>2535.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c2f36242-64cb-47db-b8a9-e32c00e667c8</categoryId>
-        <picture>https://ol.partners/Products/Photo/F7A12F5C-60EA-40F2-AE0E-A84CF1E45B80</picture>
+        <picture>https://ol.partners/Products/Photo/C27744FF-B655-4910-AB7B-E9E7812995B4</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/21cbf10a-1f69-4f0c-a242-75b58dc01d66/image_06.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/21cbf10a-1f69-4f0c-a242-75b58dc01d66/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/21cbf10a-1f69-4f0c-a242-75b58dc01d66/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/21cbf10a-1f69-4f0c-a242-75b58dc01d66/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/21cbf10a-1f69-4f0c-a242-75b58dc01d66/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/21cbf10a-1f69-4f0c-a242-75b58dc01d66/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/21cbf10a-1f69-4f0c-a242-75b58dc01d66/image_07.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>100</stock_quantity>
         <availabilityStatus>Достатньо</availabilityStatus>
@@ -225975,7 +226007,7 @@
         <param name="Комплектація">Рушникосушарка, декоративна накладка 2 - 4 шт (взалежності від моделі), декоративний циліндр 2 - 4 шт (взалежності від моделі). Заглушки та саморізи до комплектації не входять.</param>
         <param name="Гарантійний період (міс)">60</param>
       </offer>
-      <offer id="26352000" available="false">
+      <offer id="26352000" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/gigiyenichniy-dushoviy-nabir-grohe-tempestaf-trigger-spray-26352000</url>
         <price>1620.00</price>
         <currencyId>UAH</currencyId>
@@ -225985,8 +226017,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/075ec251-514c-45d3-81a7-c6ddc5493c6e/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/075ec251-514c-45d3-81a7-c6ddc5493c6e/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Гігієнічний душовий набір Grohe Tempesta-F Trigger Spray (26352000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26352000</vendorCode>
@@ -230004,7 +230036,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/2549509d-a3d5-4664-864d-e60e7f232ede/image_15.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Донний клапан для раковини універсальний (з/без переливу) KOER PW-11-01 автоматичний (Click-Clack) (Колір хром) 1 1/4'' (KR5790)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5790</vendorCode>
@@ -230521,7 +230553,7 @@
         <param name="Тип виливу">Поворотний</param>
         <param name="Покриття">З покриттям</param>
       </offer>
-      <offer id="26161003" available="false">
+      <offer id="26161003" available="true">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/ruchniy-dush-grohe-tempesta-110-2-rezhimi-26161003</url>
         <price>1188.00</price>
         <currencyId>UAH</currencyId>
@@ -230533,8 +230565,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a9a1311d-c7b3-4e56-adb1-ddb792602f73/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/a9a1311d-c7b3-4e56-adb1-ddb792602f73/image_02.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Ручний душ Grohe Tempesta 110, 2 режими (26161003)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26161003</vendorCode>
@@ -230946,7 +230978,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/13622bfe-f563-4c2e-8afe-176c20e46741/image_01.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина накладна MIXXUS PREMIUM DIVERSE-0109 500х380х140mm (MP6547)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6547</vendorCode>
@@ -234506,7 +234538,7 @@
         <param name="Довжина виливу (см)">5-10</param>
         <param name="Висота змішувача (см)">10-15</param>
       </offer>
-      <offer id="32917000" available="false">
+      <offer id="32917000" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-grohe-minta-32917000</url>
         <price>10206.00</price>
         <currencyId>UAH</currencyId>
@@ -234519,8 +234551,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/c93a8014-cbdb-4f7f-bb18-073808792c4b/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/c93a8014-cbdb-4f7f-bb18-073808792c4b/image_06.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для кухні Grohe Minta (32917000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>32917000</vendorCode>
@@ -244346,7 +244378,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/4691140c-5eb7-4dec-a5aa-f2c0ec962476/image_05.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина врізна під стільницю MIXXUS PREMIUM STYLE-1701 510х380х200mm (перелив) (MP6567)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6567</vendorCode>
@@ -244784,6 +244816,7 @@
         <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Сумісність з комплектуючою">HB9692 HAIBA CRT-013-26 Картридж 26 мм</param>
         <param name="Комплектація">Аератор Neoperl, гнучка підводка з нержавіючої сталі (450 мм, 1/2"), елемент кріплення, гумові прокладки</param>
         <param name="Висота змішувача (мм)">160</param>
         <param name="Довжина виливу (см)">11-15</param>
@@ -244855,7 +244888,7 @@
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
-      <offer id="27929003" available="false">
+      <offer id="27929003" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-shtangi-ta-podovzhuvachi/dushoviy-garnitur-grohe-tempesta-cube-110-3-rezhimi-27929003</url>
         <price>3510.00</price>
         <currencyId>UAH</currencyId>
@@ -244865,8 +244898,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/d70427c0-e962-4d69-8042-135cc34cbcb1/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/d70427c0-e962-4d69-8042-135cc34cbcb1/image_02.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Душовий гарнітур Grohe Tempesta Cube 110, 3 режими (27929003)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>27929003</vendorCode>
@@ -248850,6 +248883,7 @@
         <param name="Тип виливу">Поворотний</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Сумісність з комплектуючою">HB9690 HAIBA CRT-007-30 Картридж 30 мм</param>
         <param name="Комплектація">Шланг 150 см, ручна лійка 5 режимів розміром 11х27 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
       </offer>
       <offer id="KR3257" available="true">
@@ -249507,7 +249541,12 @@
         <price>1068.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>7bd5f9e6-540a-4542-b449-789ef0743d5f</categoryId>
-        <picture>https://ol.partners/Products/Photo/A04F1ACC-A014-471B-9EE5-D3B49495D1FE</picture>
+        <picture>https://ol.partners/Products/Photo/A2C1914B-73EE-471A-AA4F-A1704BD28C77</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/a096ef7d-6fd2-472e-8121-a6981b54a838/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/a096ef7d-6fd2-472e-8121-a6981b54a838/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/a096ef7d-6fd2-472e-8121-a6981b54a838/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/a096ef7d-6fd2-472e-8121-a6981b54a838/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/a096ef7d-6fd2-472e-8121-a6981b54a838/image_05.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>100</stock_quantity>
         <availabilityStatus>Достатньо</availabilityStatus>
@@ -262062,7 +262101,7 @@
         <param name="Матеріал">Поліпропілен</param>
         <param name="Тип з'єднання">Пайка</param>
       </offer>
-      <offer id="27923003" available="false">
+      <offer id="27923003" available="true">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/ruchniy-dush-grohe-tempesta-110-1-rezhim-27923003</url>
         <price>918.00</price>
         <currencyId>UAH</currencyId>
@@ -262074,8 +262113,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/1289a63c-c1d0-4297-aa61-bd06b1a98810/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/1289a63c-c1d0-4297-aa61-bd06b1a98810/image_02.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Ручний душ Grohe Tempesta 110, 1 режим (27923003)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>27923003</vendorCode>
@@ -262306,6 +262345,7 @@
         <param name="Торгова марка">HAIBA</param>
         <param name="Країна виробник">Китай</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Сумісність з комплектуючою">HB9691 HAIBA CRT-008-30 Картридж 30 мм</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Шланг 150 см, ручна лійка 5 режимів розміром 11х27 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
         <param name="Довжина виливу (мм)">130</param>
@@ -263610,7 +263650,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/b88bf114-a7fc-4a9d-afbc-1ca5d713903d/image_02.jpg</picture>
         <vendor>GROHE</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Система інсталяції для унітазу 3 в 1 Grohe Rapid SL (38721001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>38721001</vendorCode>
@@ -267574,6 +267614,7 @@
         <param name="Особливості">Розміри ручної лійки: 26х11 см. Розміри стельової лійки: 20х30 см. Максимальна висота 138 см. Мінімальна 80 см.</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Сумісність з комплектуючою">HB9691 HAIBA CRT-008-30 Картридж 30 мм</param>
       </offer>
       <offer id="CH6538" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-z-reflektornim-vilivom-dlya-kukhni/zmishuvach-dlya-kukhni-champion-sus011-chrome-reflector-z-reflektornim-vilivom-z-nerzhaviyuchoi-stali-ch6538</url>
@@ -270616,15 +270657,15 @@
         <param name="Країна бренду">Німеччина</param>
         <param name="Діаметр підключення (дюйм)">3/8</param>
       </offer>
-      <offer id="ZX2711" available="false">
+      <offer id="ZX2711" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/yorzhiki-dlya-unitazu/yorzhik-dlya-unitazu-pidlogoviy-zerix-lr9112-kolir-chorniy-zx2711</url>
         <price>298.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>e3c13dd1-d4e2-4de0-b952-8ab15386f73a</categoryId>
         <picture>https://ol.partners/Products/Photo/544618A0-3002-4B17-A65B-F5DFF1CC103C</picture>
         <vendor>ZERIX</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Йоржик для унітазу підлоговий ZERIX LR911-2 (колір чорний) (ZX2711)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX2711</vendorCode>
@@ -272343,8 +272384,13 @@
         <price>1268.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>7bd5f9e6-540a-4542-b449-789ef0743d5f</categoryId>
-        <picture>https://ol.partners/Products/Photo/200698F9-E508-4BC1-825E-DBBE87156CCF</picture>
+        <picture>https://ol.partners/Products/Photo/D164EA1D-6418-48DA-9BBB-3AC8B379FA0C</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/813127d8-e36e-4ae1-bee9-d9b9d7b55d15/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/813127d8-e36e-4ae1-bee9-d9b9d7b55d15/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/813127d8-e36e-4ae1-bee9-d9b9d7b55d15/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/813127d8-e36e-4ae1-bee9-d9b9d7b55d15/image_06.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/813127d8-e36e-4ae1-bee9-d9b9d7b55d15/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/813127d8-e36e-4ae1-bee9-d9b9d7b55d15/image_02.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>100</stock_quantity>
         <availabilityStatus>Достатньо</availabilityStatus>
@@ -275411,7 +275457,7 @@
         <param name="Особливості">Нерозбірне з’єднання без різьбового ущільнювача на PEX-кінці</param>
         <param name="Сумісність з комплектуючою">Для труб PEX із зазначеним зовнішнім діаметром і товщиною стінки; монтаж системним інструментом</param>
       </offer>
-      <offer id="38505SH0" available="false">
+      <offer id="38505SH0" available="true">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/klavishi-zmivu-ta-komplektuyuchi/panel-zmivu-grohe-skate-air-dlya-unitazu-vertikalna-38505sh0</url>
         <price>1459.00</price>
         <currencyId>UAH</currencyId>
@@ -275421,8 +275467,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/3c45243a-cda4-4886-8c43-254a297b4eb7/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/3c45243a-cda4-4886-8c43-254a297b4eb7/image_03.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Панель змиву Grohe Skate Air для унітазу вертикальна (38505SH0)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>38505SH0</vendorCode>
@@ -282838,7 +282884,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/e9f18ccc-7572-4cdb-8db0-bfcc79f08825/image_03.jpg</picture>
         <vendor>GROHE</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Душовий гарнітур Grohe Tempesta Cube 110 з 2 різ. струмені (26748003)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26748003</vendorCode>
@@ -283092,7 +283138,7 @@
         <param name="Комплектація">Шланг 150 см, ручна лійка на 3 режими, тримач для лійки, аератор, ексцентрики, чашки, гумові прокладки</param>
         <param name="Особливості">Розміри стельової лійки - 25 см</param>
       </offer>
-      <offer id="26811001" available="false">
+      <offer id="26811001" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-sistema-grohe-tempesta-system-210-z-termostatom-dlya-nastinnogo-montazhu-26811001</url>
         <price>17226.00</price>
         <currencyId>UAH</currencyId>
@@ -283106,8 +283152,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/3179baa2-b4ea-4202-aade-2d9f33d27616/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/3179baa2-b4ea-4202-aade-2d9f33d27616/image_03.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душова система Grohe Tempesta System 210 з термостатом для настінного монтажу (26811001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26811001</vendorCode>
@@ -295901,6 +295947,7 @@
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Комплектація">Аератор Neoperl, гнучка підводка з нержавіючої сталі, кріпильна шпилька, гумові прокладки</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Сумісність з комплектуючою">HB9692 HAIBA CRT-013-26 Картридж 26 мм</param>
       </offer>
       <offer id="KR5976" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-koer-kb1000907-kolir-grafit-kr5976</url>
@@ -297726,7 +297773,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/be2038fa-2d50-432b-8ad7-09ec3e438d7d/image_03.jpg</picture>
         <vendor>GROHE</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Душова система Grohe Flex Tempesta System 250 Cube із перемикачем настінного монтажу (26694001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26694001</vendorCode>
@@ -300748,6 +300795,7 @@
         <param name="Вид виробу">Ручки для змішувачів</param>
         <param name="Модель">MAGIC</param>
         <param name="Країна бренду">Китай</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
         <param name="Колір">Синій/хром</param>
       </offer>
       <offer id="MI1673" available="true">
@@ -311596,7 +311644,7 @@
         <param name="Торгова марка">KOER</param>
         <param name="Колір">Сірий</param>
       </offer>
-      <offer id="MP6718" available="false">
+      <offer id="MP6718" available="true">
         <url>https://ol.partners/products/keramika/rakovini/rakovina-pidvisnanakladna-mixxus-premium-quadro0203-500kh420kh130mm-otvir-pid-zmishuvach-pereliv-mp6718</url>
         <price>3348.00</price>
         <currencyId>UAH</currencyId>
@@ -311611,8 +311659,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a0166232-131a-4af2-b226-5aa1f92b7baa/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/a0166232-131a-4af2-b226-5aa1f92b7baa/image_03.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина підвісна-накладна MIXXUS PREMIUM QUADRO-0203 500х420х130mm (отвір під змішувач, перелив) (MP6718)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6718</vendorCode>
@@ -313671,7 +313719,7 @@
         <param name="Стиль">Модерн</param>
         <param name="Колір">Чорний матовий</param>
       </offer>
-      <offer id="26673001" available="false">
+      <offer id="26673001" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-sistema-iz-odnovazhilnim-zmishuvachem-nastinnogo-montazhu-grohe-tempesta-system-250-26673001</url>
         <price>17226.00</price>
         <currencyId>UAH</currencyId>
@@ -313679,8 +313727,8 @@
         <picture>https://ol.partners/Products/Photo/A36905A8-9B3D-441B-80B4-2D61564743D4</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/9a4f8432-ab07-4a2c-a5f3-d8fc7df6813c/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душова система із одноважільним змішувачем настінного монтажу Grohe Tempesta System 250 (26673001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26673001</vendorCode>
@@ -322651,6 +322699,7 @@
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Гігієнічна лійка, тримач для лійки, шланг, тримач для туалетного паперу</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Сумісність з комплектуючою">HB9692 HAIBA CRT-013-26 Картридж 26 мм</param>
         <param name="Вид виробу">Змішувачі для гігієнічного душу прихованого монтажу</param>
         <param name="Серія">GAUDI</param>
         <param name="Модель">069</param>
@@ -328786,7 +328835,7 @@
         <param name="Модель">33х500х1000.S</param>
         <param name="Торгова марка">KOER</param>
       </offer>
-      <offer id="HB0352" available="true">
+      <offer id="HB0352" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-haiba-premiere-011-satin-kolir-satin-hb0352</url>
         <price>1310.00</price>
         <currencyId>UAH</currencyId>
@@ -328794,7 +328843,7 @@
         <picture>https://ol.partners/Products/Photo/8BCCB617-186B-43D8-977A-EFDD6FECD21A</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/67554b2f-d51e-4041-af62-951f451e5929/image_01.jpg</picture>
         <vendor>HAIBA</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для кухні HAIBA PREMIERE 011 SATIN (Колір сатин) (HB0352)</name>
         <description>&lt;![CDATA[]]&gt;</description>
@@ -330001,7 +330050,7 @@
         <param name="Упаковка">Термозбіжна плівка та фірмова упаковка</param>
         <param name="Колір">Білий (RAL 9016)</param>
       </offer>
-      <offer id="34567000" available="false">
+      <offer id="34567000" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/termostatichni-zmishuvachi/zmishuvach-dlya-vanni-z-termostatom-grohe-grohtherm-800-34567000</url>
         <price>10746.00</price>
         <currencyId>UAH</currencyId>
@@ -330013,8 +330062,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/76ffa245-4c7a-4b2d-a53f-76815eef3983/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/76ffa245-4c7a-4b2d-a53f-76815eef3983/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для ванни з термостатом Grohe Grohtherm 800 (34567000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>34567000</vendorCode>
@@ -335836,7 +335885,7 @@
         <param name="Особливості">З гнучким силіконовим виливом</param>
         <param name="Довжина виливу (мм)">480</param>
       </offer>
-      <offer id="24178001" available="false">
+      <offer id="24178001" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-z-donnim-klapanom-grohe-essence-24178001</url>
         <price>9666.00</price>
         <currencyId>UAH</currencyId>
@@ -335845,8 +335894,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/fb47a6fa-9124-4ec4-8ff3-7cd5494d9d0a/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/fb47a6fa-9124-4ec4-8ff3-7cd5494d9d0a/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач з донним клапаном Grohe Essence (24178001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>24178001</vendorCode>
@@ -336272,7 +336321,7 @@
         <param name="Покриття">З покриттям</param>
         <param name="Тип виливу">Поворотний</param>
       </offer>
-      <offer id="38732SD0" available="false">
+      <offer id="38732SD0" available="true">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/klavishi-zmivu-ta-komplektuyuchi/panel-smyva-dlya-unitaza-grohe-skate-cosmopolitan-38732sd0</url>
         <price>9990.00</price>
         <currencyId>UAH</currencyId>
@@ -336280,8 +336329,8 @@
         <picture>https://ol.partners/Products/Photo/9F4BDA38-359A-4E5A-ABD9-1A3E509C084B</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/127c4d5b-4ed8-4171-bd9e-a6da9c4aabd3/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Панель смыва для унитаза Grohe Skate Cosmopolitan (38732SD0)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>38732SD0</vendorCode>
@@ -345168,7 +345217,7 @@
         <param name="Розміри (мм)">20</param>
         <param name="D (мм)">28,40</param>
       </offer>
-      <offer id="102167KF00" available="true">
+      <offer id="102167KF00" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/termostatichni-zmishuvachi/termostat-prikhovanogo-montazhu-iz-3-knopkami-keruvannya-grohe-grohtherm-smartcontrol-102167kf00</url>
         <price>48546.00</price>
         <currencyId>UAH</currencyId>
@@ -345176,8 +345225,8 @@
         <picture>https://ol.partners/Products/Photo/DDF66289-3E7A-4444-90AB-05137EF7F34F</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/b6538860-14f5-432b-94dd-f8bf9a027811/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Термостат прихованого монтажу із 3 кнопками керування Grohe Grohtherm SmartControl (102167KF00)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>102167KF00</vendorCode>
@@ -346894,6 +346943,7 @@
         <param name="Висота до виливу (мм)">240</param>
         <param name="Комплектація">Аератор Neoperl, гнучка підводка з нержавіючої сталі (450 мм, 1/2"), гайка кріплення, гумові прокладки</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Сумісність з комплектуючою">HB9692 HAIBA CRT-013-26 Картридж 26 мм</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
       <offer id="SK0010" available="false">
@@ -348061,7 +348111,7 @@
         <param name="Ширина (мм)">70</param>
         <param name="Довжина (мм)">500</param>
       </offer>
-      <offer id="27057000" available="false">
+      <offer id="27057000" available="true">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/shlangove-pidklyuchennya/shlangove-pidklyuchennya-grohe-rainshower-neutral-27057000</url>
         <price>2430.00</price>
         <currencyId>UAH</currencyId>
@@ -348075,8 +348125,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/22ae86f1-be20-4ad2-b20f-ef2c3fb9e39c/image_07.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/22ae86f1-be20-4ad2-b20f-ef2c3fb9e39c/image_05.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Шлангове підключення Grohe Rainshower neutral (27057000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>27057000</vendorCode>
@@ -350034,7 +350084,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/c27f2649-d6df-4110-8634-c88e9a70f751/image_04_Cron_MARS003j.jpg</picture>
         <vendor>CRON</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душова колона зі змішувачем CRON MARS 003-J (Колір хром) (CR0800)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>CR0800</vendorCode>
@@ -357475,6 +357525,7 @@
         <param name="Об'єм ящ.">0.07</param>
         <param name="Вага ящ.">20.5</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Сумісність з комплектуючою">HB9691 HAIBA CRT-008-30 Картридж 30 мм</param>
         <param name="Комплектація">Шланг 150 см, ручна лійка 5 режимів розміром 11х27 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Довжина шланга (см)">150</param>
@@ -358110,6 +358161,10 @@
         <param name="Максимальна температура води (°C)">90</param>
         <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
         <param name="Тип керування">Одноважільні</param>
+        <param name="Сумісність з комплектуючою">HB9691 HAIBA CRT-008-30 Картридж 30 мм</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, тримач для лійки</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Колір">Золото рожеве</param>
         <param name="Покриття">З покриттям</param>
         <param name="Торгова марка">HAIBA</param>
@@ -358123,9 +358178,6 @@
         <param name="Країна бренду">Китай</param>
         <param name="Довжина виливу (мм)">190</param>
         <param name="Довжина виливу (см)">16-20</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, тримач для лійки</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
       <offer id="RO0052" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/kolektori/kolektor-z-vitratomirami-ta-termostatichnimi-klapanami-z-baypasom-roho-r81409-1kh-9-vikh-ro0052</url>
@@ -362645,7 +362697,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/c7b8e014-708c-4861-9ace-ba6d11b8ec9c/image_02.jpg</picture>
         <vendor>GROHE</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Інсталяція для біде Grohe Rapid SL (38553001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>38553001</vendorCode>
@@ -362752,7 +362804,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/131e4ea8-5db3-4cd9-8cd8-508660dad07b/image_03_ZX0428.jpg</picture>
         <vendor>ZERIX</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для ванни Zerix LUN7 135 (ZX0428)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX0428</vendorCode>
@@ -363788,6 +363840,7 @@
         <param name="Діаметр картриджа (мм)">30</param>
         <param name="Картридж чи кран букса">Картридж</param>
         <param name="Матеріал виробу">Кераміка</param>
+        <param name="Сумісність з комплектуючою">HB9593 GAUDI 006 (EURO); HB9598 GAUDI 006 (EURO) BRUSHED GOLD; HB9705 GAUDI 006 (EURO) ROSE GOLD</param>
         <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="KR5775" available="true">
@@ -369094,6 +369147,7 @@
         <param name="Тип виробу">Змішувачі для умивальника</param>
         <param name="Тип монтажу">Врізні</param>
         <param name="Модель">001</param>
+        <param name="Сумісність з комплектуючою">HB9692 HAIBA CRT-013-26 Картридж 26 мм</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Комплектація">Аератор Neoperl, гнучка підводка з нержавіючої сталі (450 мм, 1/2"), елемент кріплення, гумові прокладки</param>
@@ -371781,6 +371835,7 @@
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки.</param>
         <param name="Особливості">Розміри ручної лійки: 26х10,8 см. Розміри стельової лійки: 20,5х30,5 см. Максимальна висота 135 см. Мінімальна висота 77 см.</param>
+        <param name="Сумісність з комплектуючою">HB9691 HAIBA CRT-008-30 Картридж 30 мм</param>
       </offer>
       <offer id="KP2614" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/zyednannya-dlya-trub-z-polipropilenu/khrestovina-prokhidna-koer-k0261pro-20-ppr-kp2614</url>
@@ -372431,7 +372486,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/2d96388d-d8c8-41b7-8dc4-58db8faf7972/image_02.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина врізна під стільницю MIXXUS PREMIUM ELLIPSE-1701 570х385х205mm (перелив) (MP6566)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6566</vendorCode>
@@ -374925,8 +374980,13 @@
         <price>1375.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>7bd5f9e6-540a-4542-b449-789ef0743d5f</categoryId>
-        <picture>https://ol.partners/Products/Photo/630C6403-7CE5-459C-8622-12847043527D</picture>
+        <picture>https://ol.partners/Products/Photo/3E31A21B-52B0-4D59-B9F7-766541414A22</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/d7a83e74-2d47-4621-8772-97aa8a707fef/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/d7a83e74-2d47-4621-8772-97aa8a707fef/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/d7a83e74-2d47-4621-8772-97aa8a707fef/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/d7a83e74-2d47-4621-8772-97aa8a707fef/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/d7a83e74-2d47-4621-8772-97aa8a707fef/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/d7a83e74-2d47-4621-8772-97aa8a707fef/image_06.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>100</stock_quantity>
         <availabilityStatus>Достатньо</availabilityStatus>
@@ -376102,6 +376162,7 @@
         <param name="Колір">Хром</param>
         <param name="Покриття">З покриттям</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Сумісність з комплектуючою">HB9691 HAIBA CRT-008-30 Картридж 30 мм</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
       <offer id="MI8223" available="true">
@@ -387708,7 +387769,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/772a59d0-8d49-4bcc-a886-b02e9814e746/image_02.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина моноблок MIXXUS PREMIUM DIVERSE-1101 MARBLE 460х380х840mm (отвір під змішувач, перелив) (MP6575)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6575</vendorCode>
@@ -388874,7 +388935,7 @@
         <param name="Кількість чаш (шт)">1</param>
         <param name="Комплектація">Мийка, сифон, кріплення, ущільнювальна стрічка, сітка</param>
       </offer>
-      <offer id="31574SD1" available="false">
+      <offer id="31574SD1" available="true">
         <url>https://ol.partners/products/miyki-dlya-kukhni/vrizni-miyki/miyka-dlya-kukhni-iz-nerzhaviyuchoi-stali-grohe-k700u-31574sd1</url>
         <price>16686.00</price>
         <currencyId>UAH</currencyId>
@@ -388890,8 +388951,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a0d71351-eaab-414f-8868-b905c0bbb716/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/a0d71351-eaab-414f-8868-b905c0bbb716/image_08.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Мийка для кухні із нержавіючої сталі Grohe K700U (31574SD1)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>31574SD1</vendorCode>
@@ -396314,7 +396375,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/f99aab49-3e61-4783-8a8a-c0b2acf1ca8b/image_01.jpg</picture>
         <vendor>MIXXUS</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Чаша унітазу-компакту без сидіння MIXXUS BEVEL-0404-T3 BOWL 400x360x660 система змиву TORNADO 3.0 (MI8351)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI8351</vendorCode>
@@ -399687,7 +399748,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/d1bba0c4-cef7-4af3-92fd-6ff7dfe02f78/image_05.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Раковина меблева MIXXUS PREMIUM STYLE-1503 800х480х190mm (отвір під змішувач, перелив) (MP6500)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MP6500</vendorCode>
@@ -399874,7 +399935,7 @@
         <param name="Тип виливу">Поворотний</param>
         <param name="Колір">Нержавіюча сталь</param>
       </offer>
-      <offer id="26670001" available="false">
+      <offer id="26670001" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-sistema-z-termostatom-dlya-nastinnogo-montazhu-grohe-tempesta-system-250-26670001</url>
         <price>19170.00</price>
         <currencyId>UAH</currencyId>
@@ -399885,8 +399946,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/5e972161-d339-4f3e-ad1d-f2ab5577af69/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/5e972161-d339-4f3e-ad1d-f2ab5577af69/image_03.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душова система з термостатом для настінного монтажу Grohe Tempesta System 250 (26670001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26670001</vendorCode>
@@ -402056,6 +402117,7 @@
         <param name="Покриття">З покриттям</param>
         <param name="Колір">Золото рожеве</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Сумісність з комплектуючою">HB9692 HAIBA CRT-013-26 Картридж 26 мм</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Аератор Neoperl, гнучке підведення з нержавіючої сталі, кріпильна гайка, гумові прокладки</param>
       </offer>
@@ -406545,7 +406607,7 @@
         <param name="Тип виливу">Литий</param>
         <param name="Покриття">З покриттям</param>
       </offer>
-      <offer id="27924003" available="false">
+      <offer id="27924003" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-shtangi-ta-podovzhuvachi/dushoviy-garnitur-grohe-tempesta-110-1-rezhim-strumenyu-27924003</url>
         <price>2970.00</price>
         <currencyId>UAH</currencyId>
@@ -406556,8 +406618,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/04e8703a-cb7d-4053-b67a-03d073dfec5c/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/04e8703a-cb7d-4053-b67a-03d073dfec5c/image_02.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душовий гарнітур Grohe Tempesta 110, 1 режим струменю (27924003)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>27924003</vendorCode>
@@ -411092,7 +411154,7 @@
         <param name="Торгова марка">KOER</param>
         <param name="Колір">Сталевий</param>
       </offer>
-      <offer id="34830000" available="false">
+      <offer id="34830000" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/termostatichni-zmishuvachi/termostat-dlya-vanni-grohe-grohtherm-1000-performance-34830000</url>
         <price>14310.00</price>
         <currencyId>UAH</currencyId>
@@ -411102,8 +411164,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/0f0398b2-2f4a-4c78-9275-2a588f40ff7f/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/0f0398b2-2f4a-4c78-9275-2a588f40ff7f/image_02.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Термостат для ванни Grohe Grohtherm 1000 Performance (34830000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>34830000</vendorCode>
@@ -412931,7 +412993,7 @@
         <param name="Колір">Білий</param>
         <param name="Розташування (орієнтація)">Універсальне</param>
       </offer>
-      <offer id="26404000" available="false">
+      <offer id="26404000" available="true">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/dushoviy-nabir-z-trimachem-dlya-prikhovanogo-montazhu-grouphoria-cosmopolitan-26404000</url>
         <price>4482.00</price>
         <currencyId>UAH</currencyId>
@@ -412939,8 +413001,8 @@
         <picture>https://ol.partners/Products/Photo/2015CCF8-1F05-4AE4-A03B-A3E5FF92558C</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/1036af3f-7832-46d8-97c2-65dc0d0f6042/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душовий набір з тримачем для прихованого монтажу Grouphoria Cosmopolitan (26404000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26404000</vendorCode>
@@ -415515,7 +415577,7 @@
         <param name="Тип ручки">Важіль</param>
         <param name="Колір">Сталевий</param>
       </offer>
-      <offer id="26691001" available="false">
+      <offer id="26691001" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-sistema-nastinnogo-montazhu-z-termostatom-dlya-vanni-grohe-tempesta-system-250-cube-26691001</url>
         <price>28566.00</price>
         <currencyId>UAH</currencyId>
@@ -415526,8 +415588,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/30e95e26-c7df-4d0c-bf40-8ee05db3a1fe/image_01.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/30e95e26-c7df-4d0c-bf40-8ee05db3a1fe/image_02.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душова система настінного монтажу з термостатом для ванни Grohe Tempesta System 250 Cube (26691001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>26691001</vendorCode>
@@ -416616,6 +416678,7 @@
         <param name="Картридж чи кран букса">Картридж</param>
         <param name="Матеріал виробу">Кераміка</param>
         <param name="Діаметр картриджа (мм)">30</param>
+        <param name="Сумісність з комплектуючою">HB9594 GAUDI 009 (EURO); HB9599 GAUDI 009 (EURO) BRUSHED GOLD; HB9707 GAUDI 009 (EURO) ROSE GOLD; HB9644 GAUDI 003 (INNER); HB9595 GAUDI 009 (INNER); HB9702 GAUDI 009 (INNER) BRUSHED GOLD; HB9706 GAUDI 009 (INNER) ROSE GOLD; HB9645 GAUDI 003-J; HB958</param>
         <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="EP4055" available="true">
@@ -417907,7 +417970,7 @@
         <param name="Розміри (мм)">30x30</param>
         <param name="Покриття">Без покриття</param>
       </offer>
-      <offer id="34558000" available="false">
+      <offer id="34558000" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/termostatichni-zmishuvachi/termostat-dlya-dushu-grohe-grohtherm-800-34558000</url>
         <price>8046.00</price>
         <currencyId>UAH</currencyId>
@@ -417919,8 +417982,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/8b539503-dbd5-45bf-a1c9-c252866b3e95/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/8b539503-dbd5-45bf-a1c9-c252866b3e95/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Термостат для душу Grohe Grohtherm 800 (34558000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>34558000</vendorCode>
@@ -428354,7 +428417,7 @@
         <param name="G1 (дюйм)">1/2</param>
         <param name="G2 (дюйм)">1/2</param>
       </offer>
-      <offer id="38732KF0" available="false">
+      <offer id="38732KF0" available="true">
         <url>https://ol.partners/products/instalyatsii-ta-klavishi/klavishi-zmivu-ta-komplektuyuchi/panel-zmivu-grohe-skate-cosmopolitan-dlya-unitazu-38732kf0</url>
         <price>4499.00</price>
         <currencyId>UAH</currencyId>
@@ -428373,8 +428436,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/5db4db1c-f46c-4673-970e-36c07362a06e/image_07.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/5db4db1c-f46c-4673-970e-36c07362a06e/image_12.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Панель змиву Grohe Skate Cosmopolitan для унітазу (38732KF0)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>38732KF0</vendorCode>
@@ -431196,7 +431259,7 @@
         <param name="Покриття">Немає</param>
         <param name="Колір">Латунний</param>
       </offer>
-      <offer id="SS2791" available="true">
+      <offer id="SS2791" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-sus011-beige-z-nerzh-stali-sus304-kolir-bezheviy-ss2791</url>
         <price>1037.00</price>
         <currencyId>UAH</currencyId>
@@ -431204,8 +431267,8 @@
         <picture>https://ol.partners/Products/Photo/78B6A63F-C5CD-4BE1-B5AE-ADA2CA92F0B9</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/797ec6ef-c55a-4dce-9147-429541fe2051/image_01.jpg</picture>
         <vendor>MIXXUS</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для кухні MIXXUS SUS-011 BEIGE з нерж. сталі SUS304 (Колір бежевий) (SS2791)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>SS2791</vendorCode>
@@ -433377,6 +433440,7 @@
         <param name="Країна виробник">Китай</param>
         <param name="Тип виробу">Душові колони</param>
         <param name="Серія">KANT</param>
+        <param name="Група товару">Змішувачі</param>
         <param name="Вид виробу">Душові колони на 3 режими</param>
         <param name="Країна бренду">Китай</param>
         <param name="Торгова марка">HAIBA</param>
@@ -434880,7 +434944,7 @@
         <param name="Вилив">Короткий вилив</param>
         <param name="Колір">Хром</param>
       </offer>
-      <offer id="32168000" available="false">
+      <offer id="32168000" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-z-visuvnim-vilivom-dlya-kukhni/zmishuvach-dlya-kukhni-z-visuvnim-vilivom-grohe-minta-32168000</url>
         <price>13230.00</price>
         <currencyId>UAH</currencyId>
@@ -434896,8 +434960,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/cbe8dc74-8cb8-4c26-9347-dd5615f64345/image_06.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/cbe8dc74-8cb8-4c26-9347-dd5615f64345/image_07.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для кухні з висувним виливом Grohe Minta (32168000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>32168000</vendorCode>
@@ -435528,6 +435592,7 @@
         <param name="Модель">MAGIC</param>
         <param name="Вид виробу">Ручки для змішувачів</param>
         <param name="Торгова марка">HAIBA</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
         <param name="Країна бренду">Китай</param>
         <param name="Тип виробу">Комплектуючі для змішувачів</param>
         <param name="Країна виробник">Китай</param>
@@ -438859,7 +438924,7 @@
         <param name="Колір">Хром</param>
         <param name="Ширина (мм)">230</param>
       </offer>
-      <offer id="25250001" available="false">
+      <offer id="25250001" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/odnovazhilniy-zmishuvach-dlya-vanni-grohe-essence-25250001</url>
         <price>13230.00</price>
         <currencyId>UAH</currencyId>
@@ -438867,8 +438932,8 @@
         <picture>https://ol.partners/Products/Photo/A3C0526B-7747-4132-A54E-8AF71CA09D24</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/4d4465fa-d97d-4848-aac0-9ebf16b66d7c/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Одноважільний змішувач для ванни Grohe Essence (25250001)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>25250001</vendorCode>
@@ -451252,7 +451317,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/a82077cd-492b-4f16-90ed-b1d988ca50a9/image_04.jpg</picture>
         <vendor>GROHE</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Панель змиву Grohe Skate Cosmopolitan для унітазу (38732000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>38732000</vendorCode>
