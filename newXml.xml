@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-30 04:59">
+<yml_catalog date="2026-12-31 05:02">
   <shop>
     <name>O&amp;L</name>
     <company>O&amp;L</company>
@@ -11820,7 +11820,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/6c800b30-f735-4e5f-b65d-8f37363194f7/image_18.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Двері у нішу розсувні KOER SR SD01-120x200-TR-01 прозоре скло EASY CLEAN 8мм хром (KR5376)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5376</vendorCode>
@@ -52013,7 +52013,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/1ac34fd2-7171-451c-972a-25ec0f70b7e4/image_04.jpg</picture>
         <vendor>ZERIX</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для умивальника Zerix PAN-B 181 (ZX0185)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>ZX0185</vendorCode>
@@ -100368,7 +100368,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/6b5a82b1-0e92-414c-bddd-076211b3ff2f/image_08.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Душова колона з термостатичним змішувачем KOER KI-53017-02, 2 функції, з нерж. сталі SUS304 (Колір нержавійка) (KR5547)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5547</vendorCode>
@@ -116441,7 +116441,7 @@
         <param name="Загальна довжина (мм)">250</param>
         <param name="Довжина виливу (см)">16-20</param>
       </offer>
-      <offer id="UA126112M3" available="false">
+      <offer id="UA126112M3" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/komplekti-zmishuvachiv-dlya-vannoi/nabir-zmishuvachiv-3-v-1-dlya-vanni-grohe-eurosmart-cosmopolitan-ua126112m3</url>
         <price>12582.00</price>
         <currencyId>UAH</currencyId>
@@ -116449,8 +116449,8 @@
         <picture>https://ol.partners/Products/Photo/79C48A76-8A40-4EF5-BCED-A5E374554C8F</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/b77f4395-4de5-42d6-9c61-ff6fb378e9bd/image_01.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Набiр змiшувачiв 3 в 1 для ванни Grohe Eurosmart Cosmopolitan (UA126112M3)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>UA126112M3</vendorCode>
@@ -150638,7 +150638,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/81843559-7ca5-43f2-91b1-6ad998f6f090/image_01.jpg</picture>
         <vendor>HAIBA</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для кухні HAIBA DOMINOX 273 BRONZE (Колір бронза) (HB0082)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>HB0082</vendorCode>
@@ -158767,15 +158767,15 @@
         <param name="Вид виробу">Бачок до унітазу-компакту</param>
         <param name="Серія">WAVE</param>
       </offer>
-      <offer id="47483000" available="true">
+      <offer id="47483000" available="false">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/kartridzhi-dlya-zmishuvacha/kartridzh-kompaktniy-termostatichniy-grohe-34-47483000</url>
         <price>4374.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>3e262128-1de7-4a09-b68f-82ea7e796adf</categoryId>
         <picture>https://ol.partners/Products/Photo/806F986C-AB06-4E59-B094-6665E44D0C6E</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Картридж компактний термостатичний Grohe 3/4 (47483000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>47483000</vendorCode>
@@ -174963,7 +174963,7 @@
         <param name="Матеріал">Поліпропілен</param>
         <param name="Тип з'єднання">Пайка</param>
       </offer>
-      <offer id="KR5821" available="false">
+      <offer id="KR5821" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/ustatkuvannya-dlya-montazhu/payalniki-dlya-ppr-trub/komplekt-nasadok-dlya-payalnika-ppr-kolir-siniy-20mm25mm32mm-koer-wsset-kr5821</url>
         <price>945.00</price>
         <currencyId>UAH</currencyId>
@@ -174971,8 +174971,8 @@
         <picture>https://ol.partners/Products/Photo/B852CFF7-4763-4AFD-9C38-B60CF59C27C2</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/c2e63338-ad17-43af-aa5c-d8777df36033/image_02.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Комплект насадок для паяльника PPR (колір синій) 20мм,25мм,32мм KOER WS-SET (KR5821)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5821</vendorCode>
@@ -180130,7 +180130,7 @@
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Гнучка підводка, аератор, кріпильна гайка</param>
       </offer>
-      <offer id="HB0720" available="false">
+      <offer id="HB0720" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/politsi-u-vannu/politsya-dlya-vannoi-kimnati-sklyana-haiba-hb1807-hb0720</url>
         <price>456.00</price>
         <currencyId>UAH</currencyId>
@@ -180139,8 +180139,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/b2b4baca-4b68-41c7-8af4-86b8672a960b/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/b2b4baca-4b68-41c7-8af4-86b8672a960b/image_01.jpg</picture>
         <vendor>HAIBA</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Полиця для ванної кімнати скляна Haiba HB1807 (HB0720)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>HB0720</vendorCode>
@@ -255362,7 +255362,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/0c312566-eb16-4da3-944b-180c16581691/image_07.jpg</picture>
         <vendor>HAIBA</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Душова колона зі змішувачем HAIBA KUBUS 009-J BRUSHED GOLD (Колір матове золото) (HB9627)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>HB9627</vendorCode>
@@ -279527,7 +279527,7 @@
         <param name="Модель">KR.243-20</param>
         <param name="Діаметр підключення (дюйм)">3/4</param>
       </offer>
-      <offer id="MI6951" available="true">
+      <offer id="MI6951" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-na-kukhnyu-z-gnuchkim-silikonovim-vilivom/zmishuvach-dlya-kukhni-mixxus-premium-spring-017-black-z-vilivom-pruzhina-kolir-chorniy-mi6951</url>
         <price>1421.00</price>
         <currencyId>UAH</currencyId>
@@ -279541,8 +279541,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/dd867a96-a904-4c72-a4f3-9fe8909c5e61/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/dd867a96-a904-4c72-a4f3-9fe8909c5e61/image_01.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для кухні MIXXUS PREMIUM SPRING 017 BLACK з виливом пружина (Колір чорний) (MI6951)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI6951</vendorCode>
@@ -336171,7 +336171,7 @@
         <picture>https://ol.partners/Products/Photo/9E1DF910-816C-4CB2-9D0F-34F322DA2134</picture>
         <vendor>CRON</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Змішувач для біде CRON MAGIC 002 (Колір хром) (CR0144)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>CR0144</vendorCode>
@@ -348111,7 +348111,7 @@
         <param name="Ширина (мм)">70</param>
         <param name="Довжина (мм)">500</param>
       </offer>
-      <offer id="27057000" available="true">
+      <offer id="27057000" available="false">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/shlangove-pidklyuchennya/shlangove-pidklyuchennya-grohe-rainshower-neutral-27057000</url>
         <price>2430.00</price>
         <currencyId>UAH</currencyId>
@@ -348125,8 +348125,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/22ae86f1-be20-4ad2-b20f-ef2c3fb9e39c/image_07.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/22ae86f1-be20-4ad2-b20f-ef2c3fb9e39c/image_05.jpg</picture>
         <vendor>GROHE</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Шлангове підключення Grohe Rainshower neutral (27057000)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>27057000</vendorCode>
@@ -357677,7 +357677,7 @@
         <picture>https://cdn.olinfrastructure.com/productfile/d0f0fbef-291c-433b-8a55-1ba860ab5d96/image_01.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <availabilityStatus>Достатньо</availabilityStatus>
         <name>Бак розширювальний Koer BV19 для системи опалення (вертикальний) 19л 3/4" EPDM  (KB0014)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KB0014</vendorCode>
@@ -386984,7 +386984,7 @@
         <param name="Ширина (мм)">365</param>
         <param name="Висота (мм)">375</param>
       </offer>
-      <offer id="EP6243" available="true">
+      <offer id="EP6243" available="false">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/fitingi/rizbovi-zyednannya/zghinamerikanka-vr-25x34f-ppr-europroduct-eps0130-ep6243</url>
         <price>92.00</price>
         <currencyId>UAH</currencyId>
@@ -386994,8 +386994,8 @@
         <picture>https://cdn.olinfrastructure.com/productfile/102f9818-51c6-40d0-bfdb-6d4cbe8b64c8/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/102f9818-51c6-40d0-bfdb-6d4cbe8b64c8/image_03.jpg</picture>
         <vendor>EUROPRODUCT</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Згін-американка ВР 25x3/4F" PPR EUROPRODUCT EP.S0130 (EP6243)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP6243</vendorCode>
